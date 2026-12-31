@@ -1,0 +1,60 @@
+name: Base de leyes
+
+on:
+  schedule:
+    - cron: "23 15 * * *"          # 9:23 en el centro de México
+  workflow_dispatch:
+    inputs:
+      aceptar:
+        description: "Claves de las leyes por revisar que ya se revisaron, separadas por espacios (por ejemplo: LFT LISR)"
+        required: false
+        default: ""
+  pull_request:                    # en una propuesta de cambio se prueba todo, pero no se guarda nada
+    paths: ["base/**", "scripts/r1_catalogo.py", "scripts/r3_articulos.py", ".github/workflows/base.yml"]
+
+permissions:
+  contents: write
+  issues: write
+  pages: write
+
+concurrency: base-de-leyes-${{ github.ref }}
+
+jobs:
+  actualizar:
+    runs-on: ubuntu-24.04          # fija la versión de pdftotext: otra podría acomodar distinto el texto
+    timeout-minutes: 30
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GH_REPO: ${{ github.repository }}
+    steps:
+      - uses: actions/checkout@v4
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq poppler-utils && pdftotext -v 2>&1 | head -1
+      - name: Probar las reglas
+        run: python3 base/prueba.py
+      - name: Revisar la Cámara y el Diario Oficial
+        id: revisar
+        env:
+          ACEPTAR: ${{ inputs.aceptar }}
+        run: |
+          set -o pipefail
+          read -ra claves <<< "$ACEPTAR"
+          python3 base/actualizar.py ${claves:+--aceptar "${claves[@]}"} | tee salida.txt
+      - name: Guardar
+        if: ${{ !cancelled() && steps.revisar.outcome != 'skipped' && github.ref == 'refs/heads/main' }}
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add base/estado.json base/leyes base/cambios
+          git diff --cached --quiet && exit 0
+          git commit -qm "Base de leyes: revisión del $(TZ=America/Mexico_City date +%F)" -m "$(cat salida.txt)"
+          for i in 1 2 3; do git push && break; git pull --rebase -q; done
+          gh api -X POST "repos/$GH_REPO/pages/builds" --silent || echo "::warning::No se pudo pedir que se publique la página"
+      - name: Avisar
+        if: ${{ failure() && github.event_name != 'pull_request' }}
+        run: |
+          titulo="La base de leyes necesita revisión"
+          { echo "La revisión diaria encontró algo que no publicó o no pudo consultar:"; echo; echo '```'; grep -E "^(POR REVISAR|ERROR)" salida.txt || echo "El programa se detuvo antes de terminar."; echo '```'
+            echo; echo "[Ver la corrida]($GITHUB_SERVER_URL/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID)"
+            echo; echo "Si un texto por revisar es correcto, ve a **Actions → Base de leyes → Run workflow** y escribe su clave. Los errores de conexión suelen resolverse solos al día siguiente."; } > aviso.md
+          n=$(gh issue list --state open --search "in:title \"$titulo\"" --json number --jq '.[0].number // empty')
+          if [ -n "$n" ]; then gh issue comment "$n" --body-file aviso.md; else gh issue create --title "$titulo" --body-file aviso.md; fi

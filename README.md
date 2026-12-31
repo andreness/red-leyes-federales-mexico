@@ -25,6 +25,25 @@ Si alguna ley se reformó desde el corte, el resultado puede cambiar. Los progra
 
 ---
 
+# Base de leyes: qué cambió
+
+**[Ver los cambios](https://andreness.github.io/red-leyes-federales-mexico/base/)**. Una revisión diaria compara las leyes federales con lo que publican la Cámara de Diputados y el Diario Oficial, y guarda cada artículo antes y después de su reforma. El historial empieza el 3 de marzo de 2026, fecha de la última compilación completa que ofrece la Cámara.
+
+- **Publicado en el DOF, texto pendiente:** el decreto ya salió, pero la Cámara aún no lo integra a la ley.
+- **Texto actualizado:** la Cámara ya cambió su archivo; se muestra qué se quitó y qué se agregó.
+- **Por revisar:** si algo no cuadra (un artículo desaparece sin constancia, cambian muchos sin nota de reforma o el archivo es más viejo), se conserva la copia anterior y se abre un aviso en Issues. Cuando una persona confirma que el texto es correcto, se publica desde **Actions → Base de leyes → Run workflow** con la clave de la ley.
+
+**Límites:** no es un texto oficial. Los decretos pendientes se detectan sobre todo por su título: comparado con la relación de 2026 de la Cámara hasta el 18 de diciembre, el programa encontró 58 de 65 cambios; los demás aparecen cuando la Cámara actualiza la ley. Las sentencias de la Suprema Corte se señalan solo si el índice de la Cámara las advierte, sin analizar qué artículos afectan. No incluye reglamentos ni leyes estatales.
+
+Los datos están en `base/leyes/CLAVE.json` (texto vigente por artículo y transitorios), `base/cambios/` (antes y después) y `base/estado.json` (qué se revisó y cuándo). Para correrla se necesita Python 3.12 y `pdftotext` de Poppler:
+
+```bash
+python base/prueba.py
+python base/actualizar.py
+```
+
+---
+
 # Mapa de remisiones: Constitución y Ley de Amparo
 
 **Borrador, no validado jurídicamente.** Reúne las citas entre la Constitución (CPEUM) y la Ley de Amparo (LAmp), comprueba con Lean 4 si cada destino existe y está vigente, y deja las dudas a disposición de abogados. Corte: 23 de diciembre de 2026.
