@@ -2,7 +2,7 @@
 
 **Borrador, no validado jurídicamente.** Dibuja en forma de ramas las 321 leyes del sitio de la Cámara de Diputados y las 28,214 conexiones que hay entre sus artículos.
 
-Para usarla, descarga `mapa/red.html` y ábrelo con doble clic. No necesita Internet ni instalar nada.
+**[Abrir el mapa en el navegador](https://andreness.github.io/red-leyes-federales-mexico/)**. También puedes descargar `mapa/red.html` y abrirlo con doble clic; así no necesita Internet ni instalar nada.
 
 - **Rojo, comprobado en el texto (442):** se cita algo derogado, abrogado, invalidado o que no aparece. El texto dice de qué ley habla y dos lecturas del PDF coinciden.
 - **Ámbar, por confirmar (475):** hay señales de un problema, pero falta algo. Incluye las 33 dudas del mapa a detalle de la Constitución y la Ley de Amparo.
