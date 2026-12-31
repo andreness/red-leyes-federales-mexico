@@ -110,6 +110,7 @@ Artículo 2.- El juez resolverá dentro de los plazos siguientes, contados desde
 
                                                     CAPÍTULO SEGUNDO
                                                     De los recursos
+                                                                              Denominación del Capítulo reformada DOF 05-05-2026
 
 Artículo 3.- (Se deroga).
                                                                                           Artículo derogado DOF 01-02-2026

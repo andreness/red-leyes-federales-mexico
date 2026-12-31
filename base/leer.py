@@ -99,14 +99,14 @@ def articulos(L):
         if not s:
             return
         if act is not None and (r3.RE_NOTA.match(s) or RE_NOTA.match(s)):
-            act["notas"].append(s)
+            (act if pend is None else divs[pend])["notas"].append(s)  # después de un «Capítulo…» la nota es del capítulo, no del artículo anterior
             return
         d = r3.RE_DIV.match(s)
         if d and len(s) < 260 and not s.endswith((";", ",")) and (medio or d.group(1).isupper() or sangria >= 10 and d.group(1)[0].isupper() and len(s) < 90):
             niv = r3.NIVEL[r3.llano(d.group(1))]
             while pila and divs[pila[-1]]["nivel"] >= niv:
                 pila.pop()
-            divs.append({"tipo": d.group(1).capitalize(), "num": d.group(2), "nombre": d.group(3).strip(), "nivel": niv, "padre": pila[-1] if pila else -1})
+            divs.append({"tipo": d.group(1).capitalize(), "num": d.group(2), "nombre": d.group(3).strip(), "nivel": niv, "padre": pila[-1] if pila else -1, "notas": []})
             pila.append(len(divs) - 1)
             pend = pila[-1]
             aparta()
@@ -190,7 +190,7 @@ def lee(pdf, clave):
 
     ini = min(r3.encabezados(cuerpo)[0])
     falta = palabras("\n".join(l for _, l in cuerpo[ini:]))
-    falta -= palabras("\n".join([x for a in arts for x in (*a["p"], *a["notas"], *a["rotulos"])] + [f"{d['tipo']} {d['num']} {d['nombre']}" for d in divs]))
+    falta -= palabras("\n".join([x for a in arts for x in (*a["p"], *a["notas"], *a["rotulos"])] + [" ".join([d["tipo"], d["num"], d["nombre"], *d["notas"]]) for d in divs]))
     falta = {p: n for p, n in falta.items() if len(p) > 1 and not re.match(r"\d", p) and r3.llano(p) not in ENCABEZADO}
     return {"id": clave, "reforma": reforma,
             "articulos": [{"et": a["et"], "lugar": lugar(a["div"]), "texto": "\n".join(a["p"]), "rotulos": a["rotulos"], "derogado": derogado(a), "dof": fecha_nota(a["notas"])} for a in arts],

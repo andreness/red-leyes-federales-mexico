@@ -35,6 +35,8 @@ Si alguna ley se reformó desde el corte, el resultado puede cambiar. Los progra
 
 **Límites:** no es un texto oficial. Los decretos pendientes se detectan sobre todo por su título: comparado con la relación de 2026 de la Cámara hasta el 18 de diciembre, el programa encontró 58 de 65 cambios; los demás aparecen cuando la Cámara actualiza la ley. Las sentencias de la Suprema Corte se señalan solo si el índice de la Cámara las advierte, sin analizar qué artículos afectan. No incluye reglamentos ni leyes estatales.
 
+`base/supabase.sql` arma una copia en Postgres (Supabase) para buscar en todas las leyes y cruzar datos; se actualiza sola a partir de estos archivos.
+
 Los datos están en `base/leyes/CLAVE.json` (texto vigente por artículo y transitorios), `base/cambios/` (antes y después) y `base/estado.json` (qué se revisó y cuándo). Para correrla se necesita Python 3.12 y `pdftotext` de Poppler:
 
 ```bash
