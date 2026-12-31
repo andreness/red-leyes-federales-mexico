@@ -63,6 +63,8 @@ def main():
         raise SystemExit(__doc__)
     if "--red" in sys.argv:
         for p in RED:
+            if p[1] == "r6_lean.py" and not (RAIZ / "lean/build/Carga.olean").exists():  # copia nueva: falta la base de Lean
+                corre(*next(x for x in PASOS if x[1] == "e4_lean.py"))
             if not ("--sin-alterar" in sys.argv and "--alterar" in p):
                 corre(*p)
         print("Listo. Abre «Red de leyes» o mapa/red.html.")
