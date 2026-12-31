@@ -1,0 +1,126 @@
+<!DOCTYPE html>
+<html lang="es"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Qué cambió en las leyes federales</title>
+<style>
+:root{color-scheme:light;--s:#fff;--p:#f5f7f7;--p2:#e9eeee;--t:#142226;--t2:#526167;--l:#d5dddf;--b:#84929a;--sel:#0b62c4;--amb:#8a5c00;--ambbg:#fdf2d9;--no:#a32424;--nobg:#fbe5e3;--si:#0f6b45;--sibg:#dcf3e7}
+@media(prefers-color-scheme:dark){:root{color-scheme:dark;--s:#141b1e;--p:#0f1517;--p2:#212b2f;--t:#e6edee;--t2:#a3b2b7;--l:#2e3a3f;--b:#6d7d84;--sel:#72aef5;--amb:#f4bb3d;--ambbg:#3a2f14;--no:#ff9d98;--nobg:#472322;--si:#7fdcae;--sibg:#173a2a}}
+*{box-sizing:border-box}
+body{font:16px/1.5 "Segoe UI",system-ui,sans-serif;color:var(--t);background:var(--p);margin:0;padding:28px 20px 80px}
+.hoja{max-width:940px;margin:0 auto}
+h1,h2,h3,p,ul{margin:0}h1{font-size:28px;line-height:1.2;font-weight:650;text-wrap:balance}h2{font-size:20px;line-height:1.3;font-weight:650;margin-top:44px}h3{font-size:15px;font-weight:650;margin:20px 0 6px}
+a{color:var(--sel)}:focus-visible{outline:2px solid var(--sel);outline-offset:2px;border-radius:3px}
+.t2{color:var(--t2)}.ch{font-size:14px}.sub{margin-top:6px;color:var(--t2);max-width:72ch}
+.aviso{background:var(--ambbg);border-radius:8px;padding:12px 14px;margin-top:18px}
+input{font:inherit;color:inherit;width:100%;max-width:420px;padding:8px 11px;border:1px solid var(--b);border-radius:6px;background:var(--s);margin-top:14px}
+.lista{list-style:none;padding:0;margin-top:14px;border-top:1px solid var(--l)}
+.lista>li{border-bottom:1px solid var(--l)}
+.fila{display:grid;grid-template-columns:104px minmax(0,1fr);gap:4px 18px;padding:13px 0}
+.fecha{color:var(--t2);font-variant-numeric:tabular-nums;white-space:nowrap}
+summary{cursor:pointer;list-style:none}summary::-webkit-details-marker{display:none}
+summary .nombre{font-weight:600}summary .nombre:after{content:"";display:inline-block;width:7px;height:7px;margin-left:9px;border:solid var(--b);border-width:0 2px 2px 0;transform:rotate(45deg) translateY(-3px)}details[open]>summary .nombre:after{transform:rotate(225deg) translate(-3px,-1px)}
+summary:hover .nombre{color:var(--sel)}
+.dentro{padding:0 0 22px 122px}
+.art{background:var(--s);border:1px solid var(--l);border-radius:8px;margin-top:8px}
+.art>summary{padding:9px 14px;display:flex;flex-wrap:wrap;gap:2px 12px;align-items:baseline}
+.texto{padding:4px 18px 16px;font:16.5px/1.6 Constantia,Cambria,Georgia,serif;font-variant-numeric:lining-nums;overflow-wrap:anywhere}
+.texto p{margin:0 0 .7em}.texto .igual{font:14px/1.4 "Segoe UI",system-ui,sans-serif;color:var(--t2)}
+del{background:var(--nobg);color:var(--no);border-radius:2px;text-decoration-thickness:1px}ins{background:var(--sibg);color:var(--si);border-radius:2px;text-decoration-thickness:1px;text-underline-offset:3px}
+.vigor{border-left:3px solid var(--b);padding-left:14px;margin:8px 0;max-width:74ch}
+.vigor p+p{margin-top:6px}
+.leyes{display:grid;gap:2px;padding:0;list-style:none;margin-top:4px}
+@media(max-width:640px){body{padding:20px 14px 60px}h1{font-size:24px}.fila{grid-template-columns:1fr}.dentro{padding-left:0}.texto{padding:4px 14px 12px}input{max-width:none}}
+@media print{input{display:none}body{background:none}}
+</style></head><body><div class="hoja">
+<header><h1>Qué cambió en las leyes federales</h1><p class="sub" id="estado">Abriendo…</p></header>
+<main id="todo" hidden>
+<div class="aviso" id="revisar" hidden></div>
+<section><h2>Publicado en el Diario Oficial, texto pendiente</h2>
+<p class="sub">Estos decretos ya se publicaron, pero la Cámara de Diputados aún no los integra al texto de la ley. Mientras tanto, la fuente es el decreto.</p>
+<ul class="lista" id="pend"></ul></section>
+<section><h2>Texto actualizado por la Cámara de Diputados</h2>
+<p class="sub">Abre una ley para comparar cada artículo antes y después: <del>lo que se quitó</del> y <ins>lo que se agregó</ins>.</p>
+<input type="search" id="busca" placeholder="Buscar una ley" aria-label="Buscar una ley">
+<ul class="lista" id="cambios"></ul><p class="sub" id="nada" hidden>Ninguna ley con cambios coincide con la búsqueda.</p></section>
+<section><h2>Leyes con sentencias o declaratorias de invalidez</h2>
+<p class="sub">Una sentencia de la Suprema Corte puede dejar sin efecto un artículo aunque su texto siga igual. El índice de la Cámara lo advierte en estas leyes. Aquí no se analiza qué artículos afecta.</p>
+<ul class="lista" id="corte"></ul></section>
+<section><h2>Límites</h2><p class="sub">Es una herramienta de consulta, no un texto oficial. La fecha de cada artículo es la de la nota de reforma que trae el PDF de la Cámara; la entrada en vigor puede ser otra y depende de los transitorios del decreto. No incluye reglamentos, normas oficiales ni leyes estatales. Los decretos pendientes se detectan por su título y alguno puede faltar. Antes de citar, confirma el texto en el PDF de la Cámara o en el Diario Oficial.</p>
+<p class="sub"><a href="../mapa/red.html">Ver el mapa de conexiones entre las leyes</a></p></section>
+</main></div>
+<script>
+"use strict";
+const $=s=>document.querySelector(s),MES="ene feb mar abr may jun jul ago sep oct nov dic".split(" ");
+const e=(t,a,...h)=>{const x=document.createElement(t);for(const k in a||{})k==="class"?x.className=a[k]:x.setAttribute(k,a[k]);x.append(...h.flat().filter(v=>v!=null&&v!==""));return x};
+const f=d=>d?`${+d.slice(8,10)} ${MES[d.slice(5,7)-1]} ${d.slice(0,4)}`:"sin fecha";
+const n=(c,uno,varios)=>`${c.toLocaleString("es-MX")} ${c===1?uno:varios}`;
+const titulo=s=>s.replace(/^(LEY|C[ÓO]DIGO|CONSTITUCI[ÓO]N|REGLAMENTO|ESTATUTO|ORDENANZA|PRESUPUESTO|DECRETO)\b/,m=>m[0]+m.slice(1).toLowerCase());
+const llano=s=>s.normalize("NFD").replace(/[\u0300-\u036f]/g,"").toLowerCase();
+const trae=async u=>{const r=await fetch(u,{cache:"no-cache"});if(!r.ok)throw Error(`${u}: ${r.status}`);return r.json()};
+const enlace=(u,t)=>/^https:\/\/([\w-]+\.)*(gob\.mx)\//.test(u)?e("a",{href:u,rel:"noopener"},t):t;
+
+/* diferencia: subsecuencia común más larga. -> [[tipo, lista]] con tipo 0 igual, -1 quitado, 1 agregado; null si es demasiado grande */
+function dif(a,b,tope){
+  let i=0,j=0;while(i<a.length&&i<b.length&&a[i]===b[i])i++;
+  while(j<a.length-i&&j<b.length-i&&a[a.length-1-j]===b[b.length-1-j])j++;
+  const A=a.slice(i,a.length-j),B=b.slice(i,b.length-j),w=B.length+1,out=[],pon=(t,x)=>{const u=out[out.length-1];u&&u[0]===t?u[1].push(x):out.push([t,[x]])};
+  if(A.length*B.length>tope)return null;
+  const M=new Uint32Array((A.length+1)*w);
+  for(let x=A.length-1;x>=0;x--)for(let y=B.length-1;y>=0;y--)M[x*w+y]=A[x]===B[y]?M[(x+1)*w+y+1]+1:Math.max(M[(x+1)*w+y],M[x*w+y+1]);
+  a.slice(0,i).forEach(x=>pon(0,x));
+  let x=0,y=0;while(x<A.length||y<B.length){if(x<A.length&&y<B.length&&A[x]===B[y]){pon(0,A[x]);x++;y++}else if(y>=B.length||x<A.length&&M[(x+1)*w+y]>=M[x*w+y+1])pon(-1,A[x++]);else pon(1,B[y++])}
+  a.slice(a.length-j).forEach(x=>pon(0,x));return out}
+const parrafo=(t,s)=>e("p",{},t?e(t<0?"del":"ins",{},s):s);
+function palabras(a,b){
+  const d=dif(a.split(/(\s+)/),b.split(/(\s+)/),6e6);
+  if(!d)return[parrafo(-1,a),parrafo(1,b)];
+  const igual=d.filter(x=>!x[0]).flatMap(x=>x[1]).filter(x=>x.trim()).length;
+  if(igual<.3*Math.min(a.split(/\s+/).length,b.split(/\s+/).length))return[parrafo(-1,a),parrafo(1,b)];
+  return[e("p",{},d.map(([t,x])=>t?e(t<0?"del":"ins",{},x.join("")):x.join("")))]}
+function compara(antes,despues){
+  if(antes==null)return despues.split("\n").map(p=>parrafo(1,p));
+  if(despues==null)return antes.split("\n").map(p=>parrafo(-1,p));
+  const d=dif(antes.split("\n"),despues.split("\n"),6e6);
+  if(!d)return[e("p",{class:"igual"},"El cambio es demasiado extenso para mostrarlo aquí. Consulta el PDF de la ley.")];
+  const out=[];
+  for(let i=0;i<d.length;i++){const[t,x]=d[i];
+    if(!t){if(x.length<3)x.forEach(p=>out.push(parrafo(0,p)));else{const v=e("details",{class:"igual"},e("summary",{},`${n(x.length,"párrafo","párrafos")} sin cambios`));v.addEventListener("toggle",()=>{if(v.children.length===1)v.append(...x.map(p=>parrafo(0,p)))});out.push(v,e("p",{}))}}
+    else if(t<0&&d[i+1]&&d[i+1][0]>0){const y=d[++i][1],m=Math.max(x.length,y.length);for(let k=0;k<m;k++)out.push(...(x[k]==null?[parrafo(1,y[k])]:y[k]==null?[parrafo(-1,x[k])]:palabras(x[k],y[k])))}
+    else x.forEach(p=>out.push(parrafo(t,p)))}
+  return out}
+
+const TIPO={modificado:"modificado",nuevo:"nuevo",derogado:"derogado",desaparece:"ya no aparece"};
+function articulo(a){
+  const c=e("div",{class:"texto"}),x=e("details",{class:"art"},e("summary",{},e("b",{class:"nombre"},`Artículo ${a.et}`),e("span",{class:"t2 ch"},TIPO[a.tipo]+(a.con_nota?`, DOF ${f(a.dof)}`:", sin nota de reforma en el PDF: puede ser una corrección o un cambio de formato"))),c);
+  x.addEventListener("toggle",()=>{if(x.open&&!c.children.length)c.append(...compara(a.antes,a.despues))});return x}
+async function detalle(c,v,caja){
+  const p=v&&enlace(v.url,"PDF de la Cámara");
+  if(c.nueva&&!c.articulos.length){caja.append(e("p",{class:"ch"},"Es una ley que no estaba en la copia anterior. ",p));return}
+  const d=await trae("cambios/"+encodeURIComponent(c.archivo));
+  caja.append(e("p",{class:"ch t2"},c.desde?`Compara el texto oficial del ${f(c.desde)} con el del ${f(c.detectado)}. `:`Cambio detectado el ${f(c.detectado)}. `,p));
+  const dec=d.transitorios.filter(t=>t.titulo||t.vigor.length);
+  if(dec.length)caja.append(e("h3",{},dec.length===1?"Decreto y entrada en vigor":"Decretos y entrada en vigor"),...dec.map(t=>e("div",{class:"vigor ch"},e("p",{},e("b",{},`DOF ${f(t.publicado)}. `),t.titulo),t.vigor.map(q=>e("p",{class:"t2"},q)))));
+  if(d.articulos.length)caja.append(e("h3",{},"Artículos"),...d.articulos.map(articulo))}
+
+function cambio(c,v){
+  const k={};c.articulos.forEach(a=>k[a[1]]=(k[a[1]]||0)+1);
+  const res=c.nueva?"Ley nueva":[["modificado","modificado","modificados"],["nuevo","nuevo","nuevos"],["derogado","derogado","derogados"],["desaparece","ya no aparece","ya no aparecen"]].filter(t=>k[t[0]]).map(t=>n(k[t[0]],t[1],t[2])).join(", ")||"Sin cambios en los artículos; cambian los transitorios";
+  const caja=e("div",{class:"dentro"}),x=e("details",{},e("summary",{class:"fila"},e("span",{class:"fecha"},f([c.reforma,...c.decretos].filter(Boolean).sort().pop())),e("span",{},e("span",{class:"nombre"},titulo(c.nombre)),e("br"),e("span",{class:"t2 ch"},res))),caja);
+  x.addEventListener("toggle",async()=>{if(x.open&&!caja.children.length){const m=e("p",{class:"ch t2"},"Abriendo…");caja.append(m);try{await detalle(c,v,caja);m.remove()}catch(err){m.textContent="No se pudo abrir el detalle. Revisa tu conexión y vuelve a cargar la página."}}});
+  return e("li",{"data-n":llano(c.nombre)},x)}
+
+(async()=>{try{
+  const[S,C]=await Promise.all([trae("estado.json"),trae("cambios/indice.json")]),L=S.leyes,nom=k=>L[k]?titulo(L[k].nombre):k;
+  const vig=Object.values(L).filter(v=>v.vigente).length,horas=(Date.now()-new Date(S.revisado))/36e5;
+  $("#estado").textContent=`Última revisión: ${f(S.revisado)}, ${S.revisado.slice(11,16)} (hora del centro). ${n(vig,"ley","leyes")} en el índice de la Cámara de Diputados. El historial empieza el ${f(S.historial_desde)}.`;
+  const av=[];if(horas>72)av.push(`La revisión diaria no ha corrido desde hace ${Math.floor(horas/24)} días: puede haber cambios que aquí no aparecen.`);
+  if(S.errores.length)av.push(`En la última revisión no se pudo consultar: ${S.errores.map(x=>x.split(":")[0]).map(k=>k==="DOF"?"el Diario Oficial":nom(k)).join("; ")}.`);
+  const rev=Object.entries(S.por_revisar);if(rev.length)av.push(`Hay textos nuevos que no se publican hasta que una persona los revise: ${rev.map(([k])=>nom(k)).join("; ")}. Se conserva la copia anterior.`);
+  if(av.length){$("#revisar").hidden=false;$("#revisar").append(...av.map(t=>e("p",{},t)))}
+  $("#pend").append(...(S.decretos.length?S.decretos.map(d=>e("li",{class:"fila"},e("span",{class:"fecha"},f(d.fecha)),e("div",{},enlace(d.url,d.titulo),e("ul",{class:"leyes ch t2"},d.nuevas.map(x=>e("li",{},`Ley nueva: ${x}`)),d.faltan.map(k=>e("li",{},(d.abroga.includes(k)?"Se abroga: ":"")+nom(k))))))):[e("li",{class:"fila"},e("span"),e("span",{},"Ninguno."))]));
+  const fecha=c=>[c.reforma,...c.decretos].filter(Boolean).sort().pop()||"";
+  $("#cambios").append(...C.sort((a,b)=>fecha(b).localeCompare(fecha(a))).map(c=>cambio(c,L[c.ley])));
+  $("#corte").append(...Object.values(L).filter(v=>v.vigente&&/sentencia|invalidez/i.test(v.ficha)).map(v=>e("li",{class:"fila"},e("span"),e("div",{},enlace(v.url,titulo(v.nombre)),e("div",{class:"ch t2"},v.ficha.replace(/(\d\d)\/(\d\d)\/(\d{4})/g,(_,d,m,a)=>f(`${a}-${m}-${d}`)).replace(/\s+([),.])/g,"$1").replace(/\(\s+/g,"("))))));
+  $("#busca").addEventListener("input",ev=>{const q=llano(ev.target.value).split(/\s+/).filter(Boolean);let v=0;for(const li of $("#cambios").children){li.hidden=!q.every(p=>li.dataset.n.includes(p));v+=!li.hidden}$("#nada").hidden=v>0});
+  $("#todo").hidden=false;
+}catch(err){$("#estado").textContent="No se pudieron abrir los datos. Esta página necesita un servidor: ábrela desde GitHub Pages, no con doble clic.";console.error(err)}})();
+</script></body></html>

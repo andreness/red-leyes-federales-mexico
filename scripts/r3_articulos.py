@@ -123,9 +123,8 @@ def corta_cuerpo(L):
     return len(L)
 
 
-def una(ley):
-    L = lineas((TXT / f"{ley}.a.txt").read_text("utf-8"))
-    L = L[:corta_cuerpo(L)]
+def encabezados(L):
+    """-> ({línea: (etiqueta, fin del encabezado)}, etiquetas repetidas)"""
     cands = []
     for i, (pag, l) in enumerate(L):
         if RE_CAB1.match(l) and (m := RE_CAB.match(l)):
@@ -148,6 +147,13 @@ def una(ley):
             continue
         vistos.add(et)
         elegidos[i] = (et, fin)
+    return elegidos, dup
+
+
+def una(ley):
+    L = lineas((TXT / f"{ley}.a.txt").read_text("utf-8"))
+    L = L[:corta_cuerpo(L)]
+    elegidos, dup = encabezados(L)
     divs, arts, pila, act, bloque, pend = [], [], [], None, [], None
 
     def cierra():

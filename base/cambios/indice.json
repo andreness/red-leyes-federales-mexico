@@ -1,0 +1,3478 @@
+[
+ {
+  "ley": "LFDA",
+  "nombre": "LEY Federal del Derecho de Autor",
+  "detectado": "2026-12-31",
+  "reforma_anterior": "2026-01-15",
+  "reforma": "2026-12-18",
+  "nueva": false,
+  "desde": "2026-03-03",
+  "archivo": "2026-12-31_LFDA.json",
+  "articulos": [
+   [
+    "9 Bis",
+    "nuevo",
+    true
+   ],
+   [
+    "10",
+    "modificado",
+    true
+   ],
+   [
+    "47",
+    "modificado",
+    true
+   ],
+   [
+    "73",
+    "modificado",
+    true
+   ],
+   [
+    "74",
+    "modificado",
+    true
+   ],
+   [
+    "75",
+    "modificado",
+    true
+   ],
+   [
+    "87",
+    "modificado",
+    true
+   ],
+   [
+    "102",
+    "modificado",
+    true
+   ],
+   [
+    "114 Octies",
+    "modificado",
+    true
+   ],
+   [
+    "114 Nonies",
+    "nuevo",
+    true
+   ],
+   [
+    "116",
+    "modificado",
+    true
+   ],
+   [
+    "118",
+    "modificado",
+    true
+   ],
+   [
+    "120",
+    "modificado",
+    true
+   ],
+   [
+    "121",
+    "modificado",
+    true
+   ],
+   [
+    "163",
+    "modificado",
+    true
+   ],
+   [
+    "173",
+    "modificado",
+    true
+   ],
+   [
+    "189",
+    "modificado",
+    true
+   ],
+   [
+    "217",
+    "modificado",
+    true
+   ],
+   [
+    "217 Bis",
+    "nuevo",
+    true
+   ],
+   [
+    "218",
+    "modificado",
+    true
+   ],
+   [
+    "231",
+    "modificado",
+    true
+   ],
+   [
+    "232",
+    "modificado",
+    true
+   ],
+   [
+    "232 Septies",
+    "nuevo",
+    true
+   ]
+  ],
+  "decretos": [
+   "2026-05-14",
+   "2026-12-18"
+  ]
+ },
+ {
+  "ley": "PEF_2027",
+  "nombre": "PRESUPUESTO de Egresos de la Federación para el Ejercicio Fiscal 2027",
+  "detectado": "2026-12-31",
+  "reforma_anterior": null,
+  "reforma": "2026-11-27",
+  "nueva": true,
+  "desde": "2026-03-03",
+  "archivo": "2026-12-31_PEF_2027.json",
+  "articulos": [],
+  "decretos": []
+ },
+ {
+  "ley": "LIE",
+  "nombre": "LEY de Inversión Extranjera",
+  "detectado": "2026-12-31",
+  "reforma_anterior": "2024-05-27",
+  "reforma": "2026-11-19",
+  "nueva": false,
+  "desde": "2026-03-03",
+  "archivo": "2026-12-31_LIE.json",
+  "articulos": [
+   [
+    "23",
+    "modificado",
+    true
+   ],
+   [
+    "27",
+    "modificado",
+    true
+   ],
+   [
+    "28",
+    "modificado",
+    true
+   ],
+   [
+    "29",
+    "modificado",
+    true
+   ],
+   [
+    "30",
+    "derogado",
+    true
+   ],
+   [
+    "30 Bis",
+    "nuevo",
+    true
+   ],
+   [
+    "30 Ter",
+    "nuevo",
+    true
+   ],
+   [
+    "30 Quater",
+    "nuevo",
+    true
+   ],
+   [
+    "30 Quinquies",
+    "nuevo",
+    true
+   ],
+   [
+    "30 Sexies",
+    "nuevo",
+    true
+   ],
+   [
+    "38",
+    "modificado",
+    true
+   ]
+  ],
+  "decretos": [
+   "2026-11-19"
+  ]
+ },
+ {
+  "ley": "LISR",
+  "nombre": "LEY del Impuesto sobre la Renta",
+  "detectado": "2026-12-31",
+  "reforma_anterior": "2024-04-01",
+  "reforma": "2026-11-13",
+  "nueva": false,
+  "desde": "2026-03-03",
+  "archivo": "2026-12-31_LISR.json",
+  "articulos": [
+   [
+    "22",
+    "modificado",
+    true
+   ],
+   [
+    "25",
+    "modificado",
+    true
+   ],
+   [
+    "27",
+    "modificado",
+    true
+   ],
+   [
+    "28",
+    "modificado",
+    true
+   ],
+   [
+    "36",
+    "modificado",
+    true
+   ],
+   [
+    "59",
+    "derogado",
+    true
+   ],
+   [
+    "60",
+    "derogado",
+    true
+   ],
+   [
+    "61",
+    "derogado",
+    true
+   ],
+   [
+    "62",
+    "derogado",
+    true
+   ],
+   [
+    "63",
+    "derogado",
+    true
+   ],
+   [
+    "64",
+    "derogado",
+    true
+   ],
+   [
+    "65",
+    "derogado",
+    true
+   ],
+   [
+    "66",
+    "derogado",
+    true
+   ],
+   [
+    "67",
+    "derogado",
+    true
+   ],
+   [
+    "68",
+    "derogado",
+    true
+   ],
+   [
+    "69",
+    "derogado",
+    true
+   ],
+   [
+    "70",
+    "derogado",
+    true
+   ],
+   [
+    "71",
+    "derogado",
+    true
+   ],
+   [
+    "74",
+    "modificado",
+    true
+   ],
+   [
+    "77",
+    "modificado",
+    true
+   ],
+   [
+    "78",
+    "modificado",
+    true
+   ],
+   [
+    "78-A",
+    "nuevo",
+    true
+   ],
+   [
+    "78-B",
+    "nuevo",
+    true
+   ],
+   [
+    "78-C",
+    "nuevo",
+    true
+   ],
+   [
+    "78-D",
+    "nuevo",
+    true
+   ],
+   [
+    "78-E",
+    "nuevo",
+    true
+   ],
+   [
+    "78-F",
+    "nuevo",
+    true
+   ],
+   [
+    "113-E",
+    "modificado",
+    true
+   ],
+   [
+    "113-F",
+    "modificado",
+    true
+   ],
+   [
+    "113-H",
+    "modificado",
+    true
+   ],
+   [
+    "147",
+    "modificado",
+    true
+   ],
+   [
+    "153",
+    "modificado",
+    true
+   ],
+   [
+    "206",
+    "modificado",
+    true
+   ],
+   [
+    "209",
+    "modificado",
+    true
+   ],
+   [
+    "214",
+    "modificado",
+    true
+   ]
+  ],
+  "decretos": [
+   "2026-11-13",
+   "2025-01-21"
+  ]
+ },
+ {
+  "ley": "LIF_2027",
+  "nombre": "LEY de Ingresos de la Federación para el Ejercicio Fiscal de 2027",
+  "detectado": "2026-12-31",
+  "reforma_anterior": null,
+  "reforma": "2026-11-13",
+  "nueva": true,
+  "desde": "2026-03-03",
+  "archivo": "2026-12-31_LIF_2027.json",
+  "articulos": [],
+  "decretos": []
+ },
+ {
+  "ley": "LGT",
+  "nombre": "LEY General de Turismo",
+  "detectado": "2026-12-31",
+  "reforma_anterior": "2025-11-14",
+  "reforma": "2026-11-13",
+  "nueva": false,
+  "desde": "2026-03-03",
+  "archivo": "2026-12-31_LGT.json",
+  "articulos": [
+   [
+    "58",
+    "modificado",
+    true
+   ]
+  ],
+  "decretos": [
+   "2026-11-13"
+  ]
+ },
+ {
+  "ley": "LFPPI",
+  "nombre": "LEY Federal de Protección a la Propiedad Industrial",
+  "detectado": "2026-12-31",
+  "reforma_anterior": "2026-01-15",
+  "reforma": "2026-11-13",
+  "nueva": false,
+  "desde": "2026-03-03",
+  "archivo": "2026-12-31_LFPPI.json",
+  "articulos": [
+   [
+    "2",
+    "modificado",
+    true
+   ],
+   [
+    "4",
+    "modificado",
+    true
+   ],
+   [
+    "5",
+    "modificado",
+    true
+   ],
+   [
+    "7",
+    "modificado",
+    true
+   ],
+   [
+    "9",
+    "modificado",
+    true
+   ],
+   [
+    "10",
+    "modificado",
+    true
+   ],
+   [
+    "14",
+    "modificado",
+    true
+   ],
+   [
+    "16",
+    "modificado",
+    true
+   ],
+   [
+    "17",
+    "modificado",
+    true
+   ],
+   [
+    "20",
+    "modificado",
+    true
+   ],
+   [
+    "24",
+    "modificado",
+    true
+   ],
+   [
+    "25",
+    "modificado",
+    true
+   ],
+   [
+    "26",
+    "modificado",
+    true
+   ],
+   [
+    "27",
+    "modificado",
+    true
+   ],
+   [
+    "30",
+    "modificado",
+    true
+   ],
+   [
+    "31",
+    "modificado",
+    true
+   ],
+   [
+    "32",
+    "modificado",
+    true
+   ],
+   [
+    "33",
+    "modificado",
+    true
+   ],
+   [
+    "34",
+    "modificado",
+    true
+   ],
+   [
+    "35",
+    "modificado",
+    true
+   ],
+   [
+    "36",
+    "modificado",
+    true
+   ],
+   [
+    "37",
+    "modificado",
+    true
+   ],
+   [
+    "38",
+    "modificado",
+    true
+   ],
+   [
+    "39",
+    "modificado",
+    true
+   ],
+   [
+    "40 Bis",
+    "nuevo",
+    true
+   ],
+   [
+    "42",
+    "modificado",
+    true
+   ],
+   [
+    "46",
+    "modificado",
+    true
+   ],
+   [
+    "47",
+    "modificado",
+    true
+   ],
+   [
+    "49",
+    "modificado",
+    true
+   ],
+   [
+    "52",
+    "modificado",
+    true
+   ],
+   [
+    "56",
+    "modificado",
+    true
+   ],
+   [
+    "57",
+    "modificado",
+    true
+   ],
+   [
+    "60",
+    "modificado",
+    true
+   ],
+   [
+    "64",
+    "modificado",
+    true
+   ],
+   [
+    "67",
+    "modificado",
+    true
+   ],
+   [
+    "68",
+    "modificado",
+    true
+   ],
+   [
+    "69",
+    "modificado",
+    true
+   ],
+   [
+    "74",
+    "modificado",
+    true
+   ],
+   [
+    "76",
+    "modificado",
+    true
+   ],
+   [
+    "79",
+    "modificado",
+    true
+   ],
+   [
+    "82",
+    "modificado",
+    true
+   ],
+   [
+    "83",
+    "modificado",
+    true
+   ],
+   [
+    "84",
+    "modificado",
+    true
+   ],
+   [
+    "85",
+    "modificado",
+    true
+   ],
+   [
+    "89",
+    "modificado",
+    true
+   ],
+   [
+    "90",
+    "modificado",
+    true
+   ],
+   [
+    "92",
+    "modificado",
+    true
+   ],
+   [
+    "94",
+    "modificado",
+    true
+   ],
+   [
+    "96",
+    "modificado",
+    true
+   ],
+   [
+    "98",
+    "modificado",
+    true
+   ],
+   [
+    "99",
+    "modificado",
+    true
+   ],
+   [
+    "100",
+    "modificado",
+    true
+   ],
+   [
+    "101",
+    "modificado",
+    true
+   ],
+   [
+    "102",
+    "modificado",
+    true
+   ],
+   [
+    "103",
+    "modificado",
+    true
+   ],
+   [
+    "105 Bis",
+    "nuevo",
+    true
+   ],
+   [
+    "106",
+    "modificado",
+    true
+   ],
+   [
+    "107",
+    "modificado",
+    true
+   ],
+   [
+    "108",
+    "modificado",
+    true
+   ],
+   [
+    "109",
+    "modificado",
+    true
+   ],
+   [
+    "110",
+    "modificado",
+    true
+   ],
+   [
+    "111",
+    "modificado",
+    true
+   ],
+   [
+    "111 Bis",
+    "nuevo",
+    true
+   ],
+   [
+    "113",
+    "modificado",
+    true
+   ],
+   [
+    "113 Bis",
+    "nuevo",
+    true
+   ],
+   [
+    "114",
+    "modificado",
+    true
+   ],
+   [
+    "117",
+    "modificado",
+    true
+   ],
+   [
+    "119",
+    "modificado",
+    true
+   ],
+   [
+    "121",
+    "modificado",
+    true
+   ],
+   [
+    "122",
+    "modificado",
+    true
+   ],
+   [
+    "125",
+    "modificado",
+    true
+   ],
+   [
+    "129",
+    "modificado",
+    true
+   ],
+   [
+    "130",
+    "modificado",
+    true
+   ],
+   [
+    "132",
+    "modificado",
+    true
+   ],
+   [
+    "133",
+    "modificado",
+    true
+   ],
+   [
+    "134",
+    "modificado",
+    true
+   ],
+   [
+    "135",
+    "modificado",
+    true
+   ],
+   [
+    "136 Bis",
+    "nuevo",
+    true
+   ],
+   [
+    "137",
+    "modificado",
+    true
+   ],
+   [
+    "138",
+    "modificado",
+    true
+   ],
+   [
+    "139",
+    "modificado",
+    true
+   ],
+   [
+    "140",
+    "modificado",
+    true
+   ],
+   [
+    "141",
+    "modificado",
+    true
+   ],
+   [
+    "143",
+    "modificado",
+    true
+   ],
+   [
+    "144",
+    "modificado",
+    true
+   ],
+   [
+    "146",
+    "modificado",
+    true
+   ],
+   [
+    "148",
+    "modificado",
+    true
+   ],
+   [
+    "149",
+    "modificado",
+    true
+   ],
+   [
+    "150",
+    "modificado",
+    true
+   ],
+   [
+    "151",
+    "modificado",
+    true
+   ],
+   [
+    "153",
+    "modificado",
+    true
+   ],
+   [
+    "154",
+    "modificado",
+    true
+   ],
+   [
+    "155",
+    "modificado",
+    true
+   ],
+   [
+    "156",
+    "modificado",
+    true
+   ],
+   [
+    "157",
+    "modificado",
+    true
+   ],
+   [
+    "162",
+    "modificado",
+    true
+   ],
+   [
+    "163",
+    "modificado",
+    true
+   ],
+   [
+    "165",
+    "modificado",
+    true
+   ],
+   [
+    "167",
+    "modificado",
+    true
+   ],
+   [
+    "169",
+    "modificado",
+    true
+   ],
+   [
+    "172",
+    "modificado",
+    true
+   ],
+   [
+    "173",
+    "modificado",
+    true
+   ],
+   [
+    "174",
+    "modificado",
+    true
+   ],
+   [
+    "175",
+    "modificado",
+    true
+   ],
+   [
+    "178",
+    "modificado",
+    true
+   ],
+   [
+    "181",
+    "modificado",
+    true
+   ],
+   [
+    "183",
+    "modificado",
+    true
+   ],
+   [
+    "186",
+    "modificado",
+    true
+   ],
+   [
+    "188",
+    "modificado",
+    true
+   ],
+   [
+    "192",
+    "modificado",
+    true
+   ],
+   [
+    "194",
+    "modificado",
+    true
+   ],
+   [
+    "195",
+    "modificado",
+    true
+   ],
+   [
+    "196",
+    "modificado",
+    true
+   ],
+   [
+    "203",
+    "derogado",
+    true
+   ],
+   [
+    "209",
+    "modificado",
+    true
+   ],
+   [
+    "214",
+    "modificado",
+    true
+   ],
+   [
+    "217",
+    "modificado",
+    true
+   ],
+   [
+    "221",
+    "modificado",
+    true
+   ],
+   [
+    "223",
+    "modificado",
+    true
+   ],
+   [
+    "225",
+    "modificado",
+    true
+   ],
+   [
+    "226",
+    "modificado",
+    true
+   ],
+   [
+    "227",
+    "modificado",
+    true
+   ],
+   [
+    "228",
+    "modificado",
+    true
+   ],
+   [
+    "229",
+    "modificado",
+    true
+   ],
+   [
+    "229 Bis",
+    "nuevo",
+    true
+   ],
+   [
+    "230",
+    "modificado",
+    true
+   ],
+   [
+    "231",
+    "modificado",
+    true
+   ],
+   [
+    "233",
+    "modificado",
+    true
+   ],
+   [
+    "234",
+    "modificado",
+    true
+   ],
+   [
+    "235",
+    "modificado",
+    true
+   ],
+   [
+    "237",
+    "modificado",
+    true
+   ],
+   [
+    "239",
+    "modificado",
+    true
+   ],
+   [
+    "240",
+    "modificado",
+    true
+   ],
+   [
+    "241",
+    "modificado",
+    true
+   ],
+   [
+    "242",
+    "modificado",
+    true
+   ],
+   [
+    "243",
+    "modificado",
+    true
+   ],
+   [
+    "244",
+    "modificado",
+    true
+   ],
+   [
+    "245",
+    "modificado",
+    true
+   ],
+   [
+    "246",
+    "modificado",
+    true
+   ],
+   [
+    "247",
+    "modificado",
+    true
+   ],
+   [
+    "248",
+    "modificado",
+    true
+   ],
+   [
+    "249",
+    "modificado",
+    true
+   ],
+   [
+    "250",
+    "modificado",
+    true
+   ],
+   [
+    "251",
+    "modificado",
+    true
+   ],
+   [
+    "253",
+    "modificado",
+    true
+   ],
+   [
+    "254",
+    "modificado",
+    true
+   ],
+   [
+    "257 Bis",
+    "nuevo",
+    true
+   ],
+   [
+    "257 Ter",
+    "nuevo",
+    true
+   ],
+   [
+    "258",
+    "modificado",
+    true
+   ],
+   [
+    "261",
+    "modificado",
+    true
+   ],
+   [
+    "262",
+    "modificado",
+    true
+   ],
+   [
+    "268",
+    "modificado",
+    true
+   ],
+   [
+    "274",
+    "modificado",
+    true
+   ],
+   [
+    "276",
+    "modificado",
+    true
+   ],
+   [
+    "278",
+    "modificado",
+    true
+   ],
+   [
+    "279",
+    "modificado",
+    true
+   ],
+   [
+    "280",
+    "modificado",
+    true
+   ],
+   [
+    "281",
+    "modificado",
+    true
+   ],
+   [
+    "282",
+    "modificado",
+    true
+   ],
+   [
+    "283",
+    "modificado",
+    true
+   ],
+   [
+    "286",
+    "modificado",
+    true
+   ],
+   [
+    "287",
+    "modificado",
+    true
+   ],
+   [
+    "290",
+    "modificado",
+    true
+   ],
+   [
+    "291",
+    "modificado",
+    true
+   ],
+   [
+    "292",
+    "modificado",
+    true
+   ],
+   [
+    "293",
+    "modificado",
+    true
+   ],
+   [
+    "294",
+    "modificado",
+    true
+   ],
+   [
+    "295",
+    "modificado",
+    true
+   ],
+   [
+    "300",
+    "modificado",
+    true
+   ],
+   [
+    "301",
+    "modificado",
+    true
+   ],
+   [
+    "302",
+    "modificado",
+    true
+   ],
+   [
+    "304",
+    "modificado",
+    true
+   ],
+   [
+    "307",
+    "modificado",
+    true
+   ],
+   [
+    "308",
+    "modificado",
+    true
+   ],
+   [
+    "309",
+    "modificado",
+    true
+   ],
+   [
+    "312",
+    "modificado",
+    true
+   ],
+   [
+    "316",
+    "modificado",
+    true
+   ],
+   [
+    "318",
+    "modificado",
+    true
+   ],
+   [
+    "319",
+    "modificado",
+    true
+   ],
+   [
+    "320",
+    "modificado",
+    true
+   ],
+   [
+    "321",
+    "modificado",
+    true
+   ],
+   [
+    "323",
+    "modificado",
+    true
+   ],
+   [
+    "324",
+    "modificado",
+    true
+   ],
+   [
+    "325",
+    "modificado",
+    true
+   ],
+   [
+    "326",
+    "modificado",
+    true
+   ],
+   [
+    "327 Bis",
+    "nuevo",
+    true
+   ],
+   [
+    "327 Ter",
+    "nuevo",
+    true
+   ],
+   [
+    "327 Quater",
+    "nuevo",
+    true
+   ],
+   [
+    "328",
+    "modificado",
+    true
+   ],
+   [
+    "330",
+    "modificado",
+    true
+   ],
+   [
+    "331",
+    "modificado",
+    true
+   ],
+   [
+    "332",
+    "modificado",
+    true
+   ],
+   [
+    "333",
+    "modificado",
+    true
+   ],
+   [
+    "334",
+    "modificado",
+    true
+   ],
+   [
+    "335",
+    "modificado",
+    true
+   ],
+   [
+    "336",
+    "modificado",
+    true
+   ],
+   [
+    "338",
+    "modificado",
+    true
+   ],
+   [
+    "339",
+    "modificado",
+    true
+   ],
+   [
+    "340",
+    "modificado",
+    true
+   ],
+   [
+    "342",
+    "modificado",
+    true
+   ],
+   [
+    "343",
+    "modificado",
+    true
+   ],
+   [
+    "344",
+    "modificado",
+    true
+   ],
+   [
+    "345",
+    "modificado",
+    true
+   ],
+   [
+    "346",
+    "modificado",
+    true
+   ],
+   [
+    "349",
+    "modificado",
+    true
+   ],
+   [
+    "350",
+    "modificado",
+    true
+   ],
+   [
+    "353",
+    "modificado",
+    true
+   ],
+   [
+    "356",
+    "modificado",
+    true
+   ],
+   [
+    "357",
+    "modificado",
+    true
+   ],
+   [
+    "359",
+    "modificado",
+    true
+   ],
+   [
+    "360",
+    "modificado",
+    true
+   ],
+   [
+    "361",
+    "modificado",
+    true
+   ],
+   [
+    "362",
+    "modificado",
+    true
+   ],
+   [
+    "365",
+    "modificado",
+    true
+   ],
+   [
+    "367",
+    "modificado",
+    true
+   ],
+   [
+    "368",
+    "modificado",
+    true
+   ],
+   [
+    "369",
+    "modificado",
+    true
+   ],
+   [
+    "372",
+    "modificado",
+    true
+   ],
+   [
+    "374",
+    "modificado",
+    true
+   ],
+   [
+    "375",
+    "modificado",
+    true
+   ],
+   [
+    "376",
+    "modificado",
+    true
+   ],
+   [
+    "377",
+    "modificado",
+    true
+   ],
+   [
+    "386",
+    "modificado",
+    true
+   ],
+   [
+    "388",
+    "modificado",
+    true
+   ],
+   [
+    "392",
+    "modificado",
+    true
+   ],
+   [
+    "394",
+    "modificado",
+    true
+   ],
+   [
+    "395",
+    "modificado",
+    true
+   ],
+   [
+    "396",
+    "modificado",
+    true
+   ],
+   [
+    "397",
+    "modificado",
+    true
+   ],
+   [
+    "398",
+    "modificado",
+    true
+   ],
+   [
+    "402",
+    "modificado",
+    true
+   ],
+   [
+    "403 Bis",
+    "nuevo",
+    true
+   ],
+   [
+    "404",
+    "modificado",
+    true
+   ],
+   [
+    "405",
+    "derogado",
+    true
+   ],
+   [
+    "406",
+    "modificado",
+    true
+   ],
+   [
+    "406 Bis",
+    "nuevo",
+    true
+   ],
+   [
+    "406 Ter",
+    "nuevo",
+    true
+   ],
+   [
+    "406 Quater",
+    "nuevo",
+    true
+   ],
+   [
+    "406 Quinquies",
+    "nuevo",
+    true
+   ],
+   [
+    "406 Sexies",
+    "nuevo",
+    true
+   ],
+   [
+    "407",
+    "modificado",
+    true
+   ],
+   [
+    "409",
+    "modificado",
+    true
+   ],
+   [
+    "410",
+    "modificado",
+    true
+   ]
+  ],
+  "decretos": [
+   "2026-04-03",
+   "2026-11-13"
+  ]
+ },
+ {
+  "ley": "LFD",
+  "nombre": "LEY Federal de Derechos",
+  "detectado": "2026-12-31",
+  "reforma_anterior": "2025-11-07",
+  "reforma": "2026-11-13",
+  "nueva": false,
+  "desde": "2026-03-03",
+  "archivo": "2026-12-31_LFD.json",
+  "articulos": [
+   [
+    "8",
+    "modificado",
+    true
+   ],
+   [
+    "18-A",
+    "modificado",
+    true
+   ],
+   [
+    "22",
+    "modificado",
+    true
+   ],
+   [
+    "25",
+    "modificado",
+    true
+   ],
+   [
+    "29-B",
+    "modificado",
+    true
+   ],
+   [
+    "29-F",
+    "modificado",
+    true
+   ],
+   [
+    "31-B",
+    "modificado",
+    true
+   ],
+   [
+    "86-A",
+    "modificado",
+    true
+   ],
+   [
+    "149",
+    "modificado",
+    false
+   ],
+   [
+    "173-C",
+    "modificado",
+    true
+   ],
+   [
+    "174-M 2",
+    "nuevo",
+    true
+   ],
+   [
+    "174-M 3",
+    "nuevo",
+    true
+   ],
+   [
+    "184",
+    "modificado",
+    true
+   ],
+   [
+    "192",
+    "modificado",
+    true
+   ],
+   [
+    "192-A",
+    "modificado",
+    true
+   ],
+   [
+    "192-E",
+    "modificado",
+    true
+   ],
+   [
+    "194-F",
+    "modificado",
+    true
+   ],
+   [
+    "194-K",
+    "modificado",
+    true
+   ],
+   [
+    "194-L",
+    "modificado",
+    true
+   ],
+   [
+    "194-M",
+    "modificado",
+    true
+   ],
+   [
+    "194-N 1",
+    "modificado",
+    true
+   ],
+   [
+    "194-N 2",
+    "modificado",
+    true
+   ],
+   [
+    "194-O",
+    "modificado",
+    true
+   ],
+   [
+    "195",
+    "modificado",
+    true
+   ],
+   [
+    "195-A",
+    "modificado",
+    true
+   ],
+   [
+    "195-C",
+    "modificado",
+    true
+   ],
+   [
+    "195-G",
+    "modificado",
+    true
+   ],
+   [
+    "195-I",
+    "modificado",
+    true
+   ],
+   [
+    "195-K 2",
+    "modificado",
+    true
+   ],
+   [
+    "195-K 9",
+    "modificado",
+    true
+   ],
+   [
+    "195-K 10",
+    "modificado",
+    true
+   ],
+   [
+    "195-L",
+    "modificado",
+    false
+   ],
+   [
+    "195-T",
+    "modificado",
+    true
+   ],
+   [
+    "195-Z 11",
+    "modificado",
+    true
+   ],
+   [
+    "195-Z 32",
+    "modificado",
+    true
+   ],
+   [
+    "198",
+    "modificado",
+    true
+   ],
+   [
+    "223 Bis",
+    "modificado",
+    false
+   ],
+   [
+    "225",
+    "modificado",
+    true
+   ],
+   [
+    "232-B",
+    "modificado",
+    true
+   ],
+   [
+    "232-C",
+    "modificado",
+    true
+   ],
+   [
+    "232-D",
+    "modificado",
+    true
+   ],
+   [
+    "236",
+    "modificado",
+    true
+   ],
+   [
+    "239",
+    "modificado",
+    true
+   ],
+   [
+    "244",
+    "modificado",
+    true
+   ],
+   [
+    "244-B",
+    "modificado",
+    true
+   ],
+   [
+    "244-E",
+    "modificado",
+    true
+   ],
+   [
+    "244-E 1",
+    "derogado",
+    true
+   ],
+   [
+    "244-G",
+    "modificado",
+    true
+   ],
+   [
+    "244-I",
+    "modificado",
+    true
+   ],
+   [
+    "244-J",
+    "modificado",
+    true
+   ],
+   [
+    "278-A",
+    "modificado",
+    true
+   ],
+   [
+    "288",
+    "modificado",
+    true
+   ],
+   [
+    "288-A 1",
+    "modificado",
+    true
+   ],
+   [
+    "288-A 2",
+    "modificado",
+    true
+   ],
+   [
+    "289",
+    "modificado",
+    true
+   ]
+  ],
+  "decretos": [
+   "2026-11-13"
+  ]
+ },
+ {
+  "ley": "CPF",
+  "nombre": "CÓDIGO Penal Federal",
+  "detectado": "2026-12-31",
+  "reforma_anterior": "2025-11-28",
+  "reforma": "2026-11-13",
+  "nueva": false,
+  "desde": "2026-03-03",
+  "archivo": "2026-12-31_CPF.json",
+  "articulos": [
+   [
+    "11 Bis",
+    "modificado",
+    true
+   ],
+   [
+    "199 Sextus",
+    "modificado",
+    false
+   ],
+   [
+    "260",
+    "modificado",
+    true
+   ],
+   [
+    "266 Bis",
+    "modificado",
+    true
+   ],
+   [
+    "424",
+    "modificado",
+    true
+   ],
+   [
+    "424 Bis",
+    "modificado",
+    true
+   ],
+   [
+    "424 Ter",
+    "modificado",
+    true
+   ],
+   [
+    "424 Quater",
+    "nuevo",
+    true
+   ],
+   [
+    "425",
+    "modificado",
+    true
+   ],
+   [
+    "426",
+    "modificado",
+    true
+   ],
+   [
+    "427",
+    "modificado",
+    true
+   ],
+   [
+    "427 Bis",
+    "modificado",
+    true
+   ],
+   [
+    "427 Ter",
+    "modificado",
+    true
+   ],
+   [
+    "427 Quater",
+    "modificado",
+    true
+   ],
+   [
+    "427 Quinquies",
+    "modificado",
+    true
+   ],
+   [
+    "428",
+    "modificado",
+    true
+   ],
+   [
+    "428 Bis",
+    "nuevo",
+    true
+   ],
+   [
+    "429",
+    "modificado",
+    true
+   ],
+   [
+    "430",
+    "nuevo",
+    true
+   ],
+   [
+    "431",
+    "nuevo",
+    true
+   ],
+   [
+    "432",
+    "nuevo",
+    true
+   ],
+   [
+    "433",
+    "nuevo",
+    true
+   ],
+   [
+    "434",
+    "nuevo",
+    true
+   ]
+  ],
+  "decretos": [
+   "2026-03-13",
+   "2026-11-13"
+  ]
+ },
+ {
+  "ley": "LEDPDE",
+  "nombre": "LEY de Economía Digital para Pagos Digitales y Electrónicos",
+  "detectado": "2026-12-31",
+  "reforma_anterior": null,
+  "reforma": "2026-11-04",
+  "nueva": true,
+  "desde": "2026-03-03",
+  "archivo": "2026-12-31_LEDPDE.json",
+  "articulos": [],
+  "decretos": []
+ },
+ {
+  "ley": "LGFACR",
+  "nombre": "LEY General para el Fortalecimiento y Armonización Catastral y Registral",
+  "detectado": "2026-12-31",
+  "reforma_anterior": null,
+  "reforma": "2026-10-23",
+  "nueva": true,
+  "desde": "2026-03-03",
+  "archivo": "2026-12-31_LGFACR.json",
+  "articulos": [],
+  "decretos": []
+ },
+ {
+  "ley": "LADUA",
+  "nombre": "LEY Aduanera",
+  "detectado": "2026-12-31",
+  "reforma_anterior": "2025-11-19",
+  "reforma": "2026-10-23",
+  "nueva": false,
+  "desde": "2026-03-03",
+  "archivo": "2026-12-31_LADUA.json",
+  "articulos": [
+   [
+    "144",
+    "modificado",
+    true
+   ],
+   [
+    "151",
+    "modificado",
+    true
+   ],
+   [
+    "153",
+    "modificado",
+    true
+   ],
+   [
+    "154",
+    "modificado",
+    true
+   ],
+   [
+    "167-N",
+    "modificado",
+    false
+   ],
+   [
+    "177",
+    "modificado",
+    true
+   ],
+   [
+    "185",
+    "modificado",
+    true
+   ],
+   [
+    "191",
+    "modificado",
+    true
+   ],
+   [
+    "193",
+    "modificado",
+    false
+   ]
+  ],
+  "decretos": [
+   "2026-10-23"
+  ]
+ },
+ {
+  "ley": "CPEUM",
+  "nombre": "CONSTITUCIÓN Política de los Estados Unidos Mexicanos",
+  "detectado": "2026-12-31",
+  "reforma_anterior": "2026-03-03",
+  "reforma": "2026-10-07",
+  "nueva": false,
+  "desde": "2026-03-03",
+  "archivo": "2026-12-31_CPEUM.json",
+  "articulos": [
+   [
+    "35",
+    "modificado",
+    true
+   ],
+   [
+    "41",
+    "modificado",
+    true
+   ],
+   [
+    "73",
+    "modificado",
+    true
+   ],
+   [
+    "82",
+    "modificado",
+    true
+   ],
+   [
+    "94",
+    "modificado",
+    true
+   ],
+   [
+    "96",
+    "modificado",
+    true
+   ],
+   [
+    "98",
+    "modificado",
+    true
+   ],
+   [
+    "100",
+    "modificado",
+    true
+   ],
+   [
+    "115",
+    "modificado",
+    true
+   ],
+   [
+    "116",
+    "modificado",
+    true
+   ],
+   [
+    "122",
+    "modificado",
+    true
+   ],
+   [
+    "127",
+    "modificado",
+    true
+   ],
+   [
+    "134",
+    "modificado",
+    true
+   ]
+  ],
+  "decretos": [
+   "2026-04-10",
+   "2026-04-23",
+   "2026-05-06",
+   "2026-06-02",
+   "2026-06-02",
+   "2026-10-07"
+  ]
+ },
+ {
+  "ley": "LFPCA",
+  "nombre": "LEY Federal de Procedimiento Contencioso Administrativo",
+  "detectado": "2026-12-31",
+  "reforma_anterior": "2025-11-14",
+  "reforma": "2026-06-09",
+  "nueva": false,
+  "desde": "2026-03-03",
+  "archivo": "2026-12-31_LFPCA.json",
+  "articulos": [
+   [
+    "1",
+    "modificado",
+    true
+   ],
+   [
+    "2",
+    "modificado",
+    true
+   ],
+   [
+    "3",
+    "modificado",
+    true
+   ],
+   [
+    "4",
+    "modificado",
+    true
+   ],
+   [
+    "5",
+    "modificado",
+    true
+   ],
+   [
+    "6",
+    "modificado",
+    true
+   ],
+   [
+    "6 Bis",
+    "nuevo",
+    true
+   ],
+   [
+    "7",
+    "modificado",
+    true
+   ],
+   [
+    "7 Bis",
+    "modificado",
+    true
+   ],
+   [
+    "8",
+    "modificado",
+    true
+   ],
+   [
+    "9",
+    "modificado",
+    true
+   ],
+   [
+    "10",
+    "modificado",
+    true
+   ],
+   [
+    "11",
+    "modificado",
+    true
+   ],
+   [
+    "12",
+    "modificado",
+    true
+   ],
+   [
+    "13",
+    "modificado",
+    true
+   ],
+   [
+    "14",
+    "modificado",
+    true
+   ],
+   [
+    "15",
+    "modificado",
+    true
+   ],
+   [
+    "16",
+    "modificado",
+    true
+   ],
+   [
+    "17",
+    "modificado",
+    true
+   ],
+   [
+    "17 Bis",
+    "nuevo",
+    true
+   ],
+   [
+    "18",
+    "modificado",
+    true
+   ],
+   [
+    "19",
+    "modificado",
+    true
+   ],
+   [
+    "20",
+    "modificado",
+    true
+   ],
+   [
+    "21",
+    "modificado",
+    true
+   ],
+   [
+    "21 Bis",
+    "nuevo",
+    true
+   ],
+   [
+    "22",
+    "modificado",
+    true
+   ],
+   [
+    "23",
+    "modificado",
+    true
+   ],
+   [
+    "24",
+    "modificado",
+    true
+   ],
+   [
+    "24 Bis",
+    "modificado",
+    true
+   ],
+   [
+    "25",
+    "modificado",
+    true
+   ],
+   [
+    "26",
+    "modificado",
+    true
+   ],
+   [
+    "27",
+    "modificado",
+    true
+   ],
+   [
+    "28",
+    "modificado",
+    true
+   ],
+   [
+    "28 Bis",
+    "modificado",
+    true
+   ],
+   [
+    "29",
+    "modificado",
+    true
+   ],
+   [
+    "30",
+    "modificado",
+    true
+   ],
+   [
+    "31",
+    "modificado",
+    true
+   ],
+   [
+    "32",
+    "modificado",
+    true
+   ],
+   [
+    "33",
+    "modificado",
+    true
+   ],
+   [
+    "34",
+    "modificado",
+    true
+   ],
+   [
+    "35",
+    "modificado",
+    true
+   ],
+   [
+    "36",
+    "modificado",
+    true
+   ],
+   [
+    "37",
+    "modificado",
+    true
+   ],
+   [
+    "38",
+    "modificado",
+    true
+   ],
+   [
+    "39",
+    "modificado",
+    true
+   ],
+   [
+    "40",
+    "modificado",
+    true
+   ],
+   [
+    "41",
+    "modificado",
+    true
+   ],
+   [
+    "42",
+    "modificado",
+    true
+   ],
+   [
+    "43",
+    "modificado",
+    true
+   ],
+   [
+    "44",
+    "modificado",
+    true
+   ],
+   [
+    "45",
+    "modificado",
+    true
+   ],
+   [
+    "46",
+    "modificado",
+    true
+   ],
+   [
+    "47",
+    "modificado",
+    true
+   ],
+   [
+    "48",
+    "modificado",
+    true
+   ],
+   [
+    "49",
+    "modificado",
+    true
+   ],
+   [
+    "50",
+    "modificado",
+    true
+   ],
+   [
+    "50-A",
+    "modificado",
+    true
+   ],
+   [
+    "51",
+    "modificado",
+    true
+   ],
+   [
+    "52",
+    "modificado",
+    true
+   ],
+   [
+    "53",
+    "modificado",
+    true
+   ],
+   [
+    "55",
+    "modificado",
+    true
+   ],
+   [
+    "56",
+    "modificado",
+    true
+   ],
+   [
+    "57",
+    "modificado",
+    true
+   ],
+   [
+    "58",
+    "modificado",
+    true
+   ],
+   [
+    "58-B",
+    "modificado",
+    true
+   ],
+   [
+    "58-C",
+    "modificado",
+    true
+   ],
+   [
+    "58-G",
+    "modificado",
+    true
+   ],
+   [
+    "58-H",
+    "modificado",
+    true
+   ],
+   [
+    "58-J",
+    "modificado",
+    true
+   ],
+   [
+    "58-K",
+    "modificado",
+    true
+   ],
+   [
+    "58-L",
+    "modificado",
+    true
+   ],
+   [
+    "58-M",
+    "modificado",
+    true
+   ],
+   [
+    "58-N",
+    "modificado",
+    true
+   ],
+   [
+    "58-O",
+    "modificado",
+    true
+   ],
+   [
+    "58-Q",
+    "modificado",
+    true
+   ],
+   [
+    "58-R",
+    "modificado",
+    true
+   ],
+   [
+    "58-S",
+    "modificado",
+    true
+   ],
+   [
+    "58 1",
+    "modificado",
+    true
+   ],
+   [
+    "58 2",
+    "modificado",
+    true
+   ],
+   [
+    "58 3",
+    "modificado",
+    true
+   ],
+   [
+    "58 4",
+    "modificado",
+    true
+   ],
+   [
+    "58 5",
+    "modificado",
+    true
+   ],
+   [
+    "58 6",
+    "modificado",
+    true
+   ],
+   [
+    "58 7",
+    "modificado",
+    true
+   ],
+   [
+    "58 8",
+    "modificado",
+    true
+   ],
+   [
+    "58 9",
+    "modificado",
+    true
+   ],
+   [
+    "58 10",
+    "modificado",
+    true
+   ],
+   [
+    "58 12",
+    "modificado",
+    true
+   ],
+   [
+    "58 13",
+    "modificado",
+    true
+   ],
+   [
+    "58 15",
+    "modificado",
+    true
+   ],
+   [
+    "58 16",
+    "modificado",
+    true
+   ],
+   [
+    "58 17",
+    "modificado",
+    true
+   ],
+   [
+    "58 18",
+    "modificado",
+    true
+   ],
+   [
+    "58 19",
+    "modificado",
+    true
+   ],
+   [
+    "58 20",
+    "modificado",
+    true
+   ],
+   [
+    "58 21",
+    "modificado",
+    true
+   ],
+   [
+    "58 22",
+    "modificado",
+    true
+   ],
+   [
+    "58 23",
+    "modificado",
+    true
+   ],
+   [
+    "58 25",
+    "modificado",
+    true
+   ],
+   [
+    "58 28",
+    "modificado",
+    true
+   ],
+   [
+    "59",
+    "modificado",
+    true
+   ],
+   [
+    "60",
+    "modificado",
+    true
+   ],
+   [
+    "61",
+    "modificado",
+    true
+   ],
+   [
+    "62",
+    "modificado",
+    true
+   ],
+   [
+    "63",
+    "modificado",
+    true
+   ],
+   [
+    "64",
+    "modificado",
+    true
+   ],
+   [
+    "65",
+    "modificado",
+    true
+   ],
+   [
+    "66",
+    "modificado",
+    true
+   ],
+   [
+    "67",
+    "modificado",
+    true
+   ],
+   [
+    "68",
+    "modificado",
+    true
+   ],
+   [
+    "72",
+    "modificado",
+    true
+   ],
+   [
+    "73",
+    "modificado",
+    true
+   ],
+   [
+    "75",
+    "modificado",
+    true
+   ],
+   [
+    "77",
+    "modificado",
+    true
+   ],
+   [
+    "78",
+    "modificado",
+    true
+   ],
+   [
+    "79",
+    "modificado",
+    true
+   ]
+  ],
+  "decretos": [
+   "2026-06-09"
+  ]
+ },
+ {
+  "ley": "LGIPE",
+  "nombre": "LEY General de Instituciones y Procedimientos Electorales",
+  "detectado": "2026-12-31",
+  "reforma_anterior": "2024-10-14",
+  "reforma": "2026-06-02",
+  "nueva": false,
+  "desde": "2026-03-03",
+  "archivo": "2026-12-31_LGIPE.json",
+  "articulos": [
+   [
+    "42",
+    "modificado",
+    true
+   ],
+   [
+    "200 Bis",
+    "nuevo",
+    true
+   ],
+   [
+    "200 Ter",
+    "nuevo",
+    true
+   ],
+   [
+    "200 Quater",
+    "nuevo",
+    true
+   ]
+  ],
+  "decretos": [
+   "2026-06-02"
+  ]
+ },
+ {
+  "ley": "LFCA",
+  "nombre": "LEY Federal de Cine y el Audiovisual",
+  "detectado": "2026-12-31",
+  "reforma_anterior": null,
+  "reforma": "2026-05-22",
+  "nueva": true,
+  "desde": "2026-03-03",
+  "archivo": "2026-12-31_LFCA.json",
+  "articulos": [],
+  "decretos": []
+ },
+ {
+  "ley": "LGCG",
+  "nombre": "LEY General de Contabilidad Gubernamental",
+  "detectado": "2026-12-31",
+  "reforma_anterior": "2025-07-16",
+  "reforma": "2026-05-14",
+  "nueva": false,
+  "desde": "2026-03-03",
+  "archivo": "2026-12-31_LGCG.json",
+  "articulos": [
+   [
+    "67",
+    "modificado",
+    true
+   ]
+  ],
+  "decretos": [
+   "2026-05-14"
+  ]
+ },
+ {
+  "ley": "LFT",
+  "nombre": "LEY Federal del Trabajo",
+  "detectado": "2026-12-31",
+  "reforma_anterior": "2026-01-15",
+  "reforma": "2026-05-14",
+  "nueva": false,
+  "desde": "2026-03-03",
+  "archivo": "2026-12-31_LFT.json",
+  "articulos": [
+   [
+    "58",
+    "modificado",
+    true
+   ],
+   [
+    "59",
+    "modificado",
+    true
+   ],
+   [
+    "61",
+    "modificado",
+    true
+   ],
+   [
+    "66",
+    "modificado",
+    true
+   ],
+   [
+    "67",
+    "modificado",
+    true
+   ],
+   [
+    "68",
+    "modificado",
+    true
+   ],
+   [
+    "69",
+    "modificado",
+    true
+   ],
+   [
+    "71",
+    "modificado",
+    true
+   ],
+   [
+    "132",
+    "modificado",
+    true
+   ],
+   [
+    "283 Quater",
+    "nuevo",
+    true
+   ],
+   [
+    "304",
+    "modificado",
+    true
+   ],
+   [
+    "305 Bis",
+    "nuevo",
+    true
+   ],
+   [
+    "307",
+    "modificado",
+    true
+   ],
+   [
+    "308",
+    "modificado",
+    true
+   ],
+   [
+    "309",
+    "modificado",
+    true
+   ],
+   [
+    "310",
+    "modificado",
+    true
+   ],
+   [
+    "385",
+    "modificado",
+    false
+   ],
+   [
+    "590-D",
+    "modificado",
+    false
+   ],
+   [
+    "994",
+    "modificado",
+    true
+   ]
+  ],
+  "decretos": [
+   "2026-05-01",
+   "2026-05-01",
+   "2026-05-14"
+  ]
+ },
+ {
+  "ley": "LFRCF",
+  "nombre": "LEY de Fiscalización y Rendición de Cuentas de la Federación",
+  "detectado": "2026-12-31",
+  "reforma_anterior": "2021-05-20",
+  "reforma": "2026-05-14",
+  "nueva": false,
+  "desde": "2026-03-03",
+  "archivo": "2026-12-31_LFRCF.json",
+  "articulos": [
+   [
+    "10",
+    "modificado",
+    true
+   ],
+   [
+    "12 Bis",
+    "nuevo",
+    true
+   ],
+   [
+    "17",
+    "modificado",
+    true
+   ],
+   [
+    "22",
+    "modificado",
+    true
+   ],
+   [
+    "40",
+    "modificado",
+    true
+   ],
+   [
+    "41",
+    "modificado",
+    true
+   ],
+   [
+    "47",
+    "modificado",
+    true
+   ],
+   [
+    "59",
+    "modificado",
+    true
+   ],
+   [
+    "61",
+    "modificado",
+    true
+   ],
+   [
+    "62",
+    "modificado",
+    true
+   ],
+   [
+    "65",
+    "modificado",
+    true
+   ],
+   [
+    "66",
+    "modificado",
+    false
+   ],
+   [
+    "66 Bis",
+    "nuevo",
+    true
+   ],
+   [
+    "67",
+    "modificado",
+    true
+   ],
+   [
+    "71",
+    "modificado",
+    true
+   ],
+   [
+    "87",
+    "modificado",
+    true
+   ],
+   [
+    "89",
+    "modificado",
+    true
+   ],
+   [
+    "90",
+    "modificado",
+    true
+   ],
+   [
+    "91",
+    "modificado",
+    true
+   ],
+   [
+    "92",
+    "modificado",
+    true
+   ],
+   [
+    "94",
+    "modificado",
+    true
+   ],
+   [
+    "95",
+    "modificado",
+    true
+   ],
+   [
+    "100",
+    "modificado",
+    true
+   ],
+   [
+    "102",
+    "modificado",
+    true
+   ],
+   [
+    "104",
+    "modificado",
+    true
+   ]
+  ],
+  "decretos": [
+   "2026-05-14",
+   "2026-05-15"
+  ]
+ },
+ {
+  "ley": "LOAPF",
+  "nombre": "LEY Orgánica de la Administración Pública Federal",
+  "detectado": "2026-12-31",
+  "reforma_anterior": "2025-07-16",
+  "reforma": "2026-05-07",
+  "nueva": false,
+  "desde": "2026-03-03",
+  "archivo": "2026-12-31_LOAPF.json",
+  "articulos": [
+   [
+    "36",
+    "modificado",
+    true
+   ],
+   [
+    "40",
+    "modificado",
+    true
+   ]
+  ],
+  "decretos": [
+   "2026-05-01",
+   "2026-05-07"
+  ]
+ },
+ {
+  "ley": "LCE",
+  "nombre": "LEY de Comercio Exterior",
+  "detectado": "2026-12-31",
+  "reforma_anterior": "2006-12-21",
+  "reforma": "2026-05-01",
+  "nueva": false,
+  "desde": "2026-03-03",
+  "archivo": "2026-12-31_LCE.json",
+  "articulos": [
+   [
+    "15",
+    "modificado",
+    true
+   ]
+  ],
+  "decretos": [
+   "2026-05-01"
+  ]
+ },
+ {
+  "ley": "LVIV",
+  "nombre": "LEY de Vivienda",
+  "detectado": "2026-12-31",
+  "reforma_anterior": "2026-01-15",
+  "reforma": "2026-04-29",
+  "nueva": false,
+  "desde": "2026-03-03",
+  "archivo": "2026-12-31_LVIV.json",
+  "articulos": [
+   [
+    "1",
+    "modificado",
+    true
+   ],
+   [
+    "2",
+    "modificado",
+    true
+   ],
+   [
+    "3",
+    "modificado",
+    true
+   ],
+   [
+    "4",
+    "modificado",
+    true
+   ],
+   [
+    "5",
+    "modificado",
+    true
+   ],
+   [
+    "6",
+    "modificado",
+    true
+   ],
+   [
+    "7",
+    "modificado",
+    true
+   ],
+   [
+    "16",
+    "modificado",
+    true
+   ],
+   [
+    "19",
+    "modificado",
+    true
+   ],
+   [
+    "23",
+    "modificado",
+    true
+   ],
+   [
+    "34",
+    "modificado",
+    true
+   ],
+   [
+    "48",
+    "modificado",
+    true
+   ],
+   [
+    "56",
+    "modificado",
+    true
+   ],
+   [
+    "62",
+    "modificado",
+    true
+   ],
+   [
+    "73",
+    "modificado",
+    true
+   ],
+   [
+    "77",
+    "modificado",
+    true
+   ],
+   [
+    "82",
+    "modificado",
+    true
+   ]
+  ],
+  "decretos": [
+   "2026-04-29"
+  ]
+ },
+ {
+  "ley": "LFPRH",
+  "nombre": "LEY Federal de Presupuesto y Responsabilidad Hacendaria",
+  "detectado": "2026-12-31",
+  "reforma_anterior": "2025-07-16",
+  "reforma": "2026-04-09",
+  "nueva": false,
+  "desde": "2026-03-03",
+  "archivo": "2026-12-31_LFPRH.json",
+  "articulos": [
+   [
+    "2",
+    "modificado",
+    true
+   ],
+   [
+    "9 Bis",
+    "nuevo",
+    true
+   ],
+   [
+    "16",
+    "modificado",
+    true
+   ],
+   [
+    "17",
+    "modificado",
+    true
+   ],
+   [
+    "21",
+    "modificado",
+    true
+   ],
+   [
+    "32",
+    "modificado",
+    true
+   ],
+   [
+    "35 Bis",
+    "nuevo",
+    true
+   ],
+   [
+    "50",
+    "modificado",
+    true
+   ],
+   [
+    "54",
+    "modificado",
+    true
+   ],
+   [
+    "108",
+    "modificado",
+    true
+   ]
+  ],
+  "decretos": [
+   "2026-04-09"
+  ]
+ },
+ {
+  "ley": "LFIIEDB",
+  "nombre": "LEY para el Fomento de la Inversión en Infraestructura Estratégica para el Desarrollo con Bienestar",
+  "detectado": "2026-12-31",
+  "reforma_anterior": null,
+  "reforma": "2026-04-09",
+  "nueva": true,
+  "desde": "2026-03-03",
+  "archivo": "2026-12-31_LFIIEDB.json",
+  "articulos": [],
+  "decretos": []
+ },
+ {
+  "ley": "CFF",
+  "nombre": "CÓDIGO Fiscal de la Federación",
+  "detectado": "2026-12-31",
+  "reforma_anterior": "2025-11-14",
+  "reforma": "2026-04-09",
+  "nueva": false,
+  "desde": "2026-03-03",
+  "archivo": "2026-12-31_CFF.json",
+  "articulos": [
+   [
+    "141",
+    "modificado",
+    true
+   ]
+  ],
+  "decretos": [
+   "2026-04-09"
+  ]
+ },
+ {
+  "ley": "LIGIE_2022",
+  "nombre": "LEY de los Impuestos Generales de Importación y de Exportación",
+  "detectado": "2026-12-31",
+  "reforma_anterior": "2025-12-29",
+  "reforma": "2025-12-29",
+  "nueva": false,
+  "desde": "2026-03-03",
+  "archivo": "2026-12-31_LIGIE_2022.json",
+  "articulos": [
+   [
+    "1",
+    "modificado",
+    false
+   ]
+  ],
+  "decretos": [
+   "2026-04-23",
+   "2026-10-13"
+  ]
+ },
+ {
+  "ley": "CCOM",
+  "nombre": "CÓDIGO de Comercio",
+  "detectado": "2026-12-31",
+  "reforma_anterior": "2025-11-14",
+  "reforma": "2025-11-14",
+  "nueva": false,
+  "desde": "2026-03-03",
+  "archivo": "2026-12-31_CCOM.json",
+  "articulos": [
+   [
+    "1067 Bis",
+    "modificado",
+    true
+   ],
+   [
+    "1253",
+    "modificado",
+    true
+   ],
+   [
+    "1339",
+    "modificado",
+    true
+   ],
+   [
+    "1340",
+    "modificado",
+    true
+   ],
+   [
+    "1390 Bis 33",
+    "modificado",
+    true
+   ]
+  ],
+  "decretos": [
+   "2026-02-18"
+  ]
+ }
+]

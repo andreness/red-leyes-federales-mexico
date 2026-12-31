@@ -1,0 +1,128 @@
+"""Pruebas de las reglas que deciden qué se publica.  python base/prueba.py"""
+import copy
+import datetime as dt
+import sys
+import unittest
+from pathlib import Path
+
+BASE = Path(__file__).resolve().parent
+sys.path[:0] = [str(BASE), str(BASE.parent / "scripts")]
+import actualizar as ac  # noqa: E402
+import dof  # noqa: E402
+import leer  # noqa: E402
+
+
+def art(et, texto, nota=None, derogado=False):
+    return {"et": et, "lugar": "", "texto": texto, "rotulos": [], "derogado": derogado, "dof": nota}
+
+
+def ley(arts, reforma="2025-01-01", sin_lugar=0):
+    return {"id": "X", "nombre": "LEY X", "reforma": reforma, "articulos": arts, "transitorios": [], "sin_lugar": sin_lugar}
+
+
+VIEJA = ley([art(str(i), f"Texto del artículo {i}.") for i in range(1, 41)])
+
+
+class Comparar(unittest.TestCase):
+    def cambia(self, reforma="2026-01-01", **arts):
+        n = copy.deepcopy(VIEJA) | {"reforma": reforma}
+        n["articulos"] = [arts.get("a" + a["et"], a) for a in n["articulos"]]
+        n["articulos"] = [a for a in n["articulos"] if a]
+        d = ac.compara(VIEJA, n)
+        return d, ac.motivos(VIEJA, n, d)
+
+    def test_sin_cambios(self):
+        self.assertEqual(self.cambia(), ([], []))
+
+    def test_espacios_no_cuentan(self):
+        self.assertEqual(self.cambia(a3=art("3", "Texto  del artículo\n3 ."))[0], [])
+
+    def test_reforma_con_nota(self):
+        d, por = self.cambia(a3=art("3", "Texto nuevo.", "2026-01-01"))
+        self.assertEqual([(x["et"], x["tipo"], x["con_nota"], x["antes"], x["despues"]) for x in d], [("3", "modificado", True, "Texto del artículo 3.", "Texto nuevo.")])
+        self.assertEqual(por, [])
+
+    def test_derogado(self):
+        d, por = self.cambia(a3=art("3", "(Se deroga).", "2026-01-01", True))
+        self.assertEqual((d[0]["tipo"], por), ("derogado", []))
+
+    def test_desaparece_se_detiene(self):
+        d, por = self.cambia(a3=None)
+        self.assertEqual(d[0]["tipo"], "desaparece")
+        self.assertIn("desaparecen", por[0])
+
+    def test_muchos_sin_nota_se_detiene(self):
+        por = self.cambia(**{f"a{i}": art(str(i), "Otro.") for i in range(1, 8)})[1]
+        self.assertIn("sin nota de reforma", por[0])
+
+    def test_pdf_mas_viejo_se_detiene(self):
+        self.assertIn("más vieja", self.cambia(reforma="2020-01-01")[1][0])
+
+    def test_texto_sin_lugar_se_detiene(self):
+        n = ley(VIEJA["articulos"], sin_lugar=21)
+        self.assertIn("no quedaron", ac.motivos(VIEJA, n, [])[0])
+
+    def test_no_es_pdf(self):
+        with self.assertRaises(ValueError):
+            ac.procesa({"id": "X", "nombre": "LEY X"}, b"<html>Mantenimiento</html>", {}, "2026-01-01")
+
+
+class Diario(unittest.TestCase):
+    LEYES = [{"id": "LGS", "nombre": "LEY General de Salud"}, {"id": "LAmp", "nombre": "LEY de Amparo, Reglamentaria de los artículos 103 y 107 de la Constitución Política de los Estados Unidos Mexicanos"},
+             {"id": "CPEUM", "nombre": "CONSTITUCIÓN Política de los Estados Unidos Mexicanos"}, {"id": "LFC", "nombre": "LEY Federal de Cinematografía"}]
+
+    def dia(self, titulo, contenido=""):
+        def pide(url):
+            return {"Nota": {"cadenaContenido": contenido}} if "/nota/" in url else {"messageCode": 200, "NotasMatutinas": [{"codNota": 1, "titulo": titulo}]}
+        return [(x["leyes"], x["abroga"], x["nuevas"]) for x in dof.del_dia(dt.date(2026, 1, 1), self.LEYES, pide)]
+
+    def test_titulos(self):
+        for titulo, espera in (
+            ("Decreto por el que se reforma el artículo 3 de la Ley General de Salud.", [(["LGS"], [], [])]),
+            ("Decreto por el que se reforma el Reglamento de la Ley General de Salud en Materia de Publicidad.", []),
+            ("Decreto por el que se reforma el artículo 5 de la Ley de Amparo, Reglamentaria de los artículos 103 y 107 de la Constitución Política de los Estados Unidos Mexicanos.", [(["LAmp"], [], [])]),
+            ("Decreto por el que se expide la Ley Federal de Cine y el Audiovisual, y se abroga la Ley Federal de Cinematografía.", [(["LFC"], ["LFC"], ["Ley Federal de Cine y el Audiovisual"])]),
+            ("Acuerdo por el que se da a conocer el calendario de la Ley General de Salud.", []),
+        ):
+            with self.subTest(titulo):
+                self.assertEqual(self.dia(titulo), espera)
+
+    def test_titulo_sin_ley(self):
+        t = "Decreto por el que se reforman diversas disposiciones en materia de vacunación."
+        self.assertEqual(self.dia(t, "<p>Artículo Primero.- Se reforma el artículo 2 de la Ley General de Salud, para quedar como sigue:</p>"), [(["LGS"], [], [])])
+
+    def test_pendiente_hasta_que_la_camara_lo_integra(self):
+        x = {"fecha": "2026-02-01"}
+        self.assertFalse(ac.refleja({"reforma": "2025-01-01", "decretos": ["2025-01-01"]}, x))
+        self.assertTrue(ac.refleja({"reforma": "2025-01-01", "decretos": ["2025-01-01", "2026-02-01"]}, x))
+        self.assertTrue(ac.refleja({"reforma": "2026-03-01", "decretos": []}, x))
+
+
+class Leer(unittest.TestCase):
+    PAG = """Artículo 1.- Esta ley es de orden público.
+
+Artículo 2.- El juez resolverá dentro de los plazos siguientes, contados desde el día en que reciba el expediente completo:
+
+   I. Tres días, y
+
+   II. Cinco días.
+                                                                                          Fracción reformada DOF 01-02-2026
+
+                                                    CAPÍTULO SEGUNDO
+                                                    De los recursos
+                                                                              Denominación del Capítulo reformada DOF 05-05-2026
+
+Artículo 3.- (Se deroga).
+                                                                                          Artículo derogado DOF 01-02-2026
+"""
+
+    def test_separa_articulos(self):
+        divs, A = leer.articulos([(1, l) for l in self.PAG.split("\n")])
+        self.assertEqual([a["et"] for a in A], ["1", "2", "3"])
+        self.assertEqual(A[1]["p"][1:], ["I. Tres días, y", "II. Cinco días."])
+        self.assertEqual([leer.fecha_nota(a["notas"]) for a in A], [None, "2026-02-01", "2026-02-01"])
+        self.assertEqual((divs[0]["nombre"], leer.derogado(A[2]), leer.derogado(A[1])), ("De los recursos", True, False))
+
+
+if __name__ == "__main__":
+    unittest.main()
