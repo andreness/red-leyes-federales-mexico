@@ -1,0 +1,4 @@
+{
+ "_uso": "Raíces que se buscan en la oración de cada cita. Encontrar la palabra no prueba que el destino esté derogado: el script distingue si la derogación recae en el destino, si es una fórmula general o si habla de otra cosa. Lo que decide es la marca de la fuente.",
+ "raices": ["derog", "abrog"]
+}

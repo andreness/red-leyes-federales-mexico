@@ -1,0 +1,90 @@
+# Red de leyes federales de México
+
+**Borrador, no validado jurídicamente.** Dibuja en forma de ramas las 321 leyes del sitio de la Cámara de Diputados y las 28,214 conexiones que hay entre sus artículos.
+
+Para usarla, descarga `mapa/red.html` y ábrelo con doble clic. No necesita Internet ni instalar nada.
+
+- **Rojo, comprobado en el texto (442):** se cita algo derogado, abrogado, invalidado o que no aparece. El texto dice de qué ley habla y dos lecturas del PDF coinciden.
+- **Ámbar, por confirmar (475):** hay señales de un problema, pero falta algo. Incluye las 33 dudas del mapa a detalle de la Constitución y la Ley de Amparo.
+- **Gris:** sin problemas encontrados.
+
+«Comprobado» se refiere al texto, no a su efecto legal; eso lo decide un abogado. En la sección Problemas cada caso se puede confirmar, descartar o anotar. Las respuestas se guardan en el navegador y se pueden exportar.
+
+**Límites:** solo el cuerpo de cada ley, sin transitorios ni jurisprudencia; las conexiones llegan hasta el artículo; no hay reglamentos ni leyes estatales; la agrupación por materias es propia, no oficial.
+
+**Qué probó Lean en la red:** cada cita es literal, cada destino existe, cada problema en rojo apunta a algo marcado como derogado o ausente de la lista, y los totales son correctos. No prueba que los PDF se hayan leído bien ni que se haya entendido a qué ley se refiere cada frase.
+
+Para rehacerla se necesita Python 3.12, Lean 4 y `pdftotext`. Los PDF de las leyes (unos 250 MB) no están en el repositorio; el primer comando los descarga del sitio de la Cámara de Diputados:
+
+```powershell
+python -X utf8 scripts/r1_catalogo.py
+python ejecutar.py --red
+```
+
+Si alguna ley se reformó desde el corte, el resultado puede cambiar. Los programas son `scripts/r1` a `r7` y los datos están en `datos/red/`.
+
+---
+
+# Mapa de remisiones: Constitución y Ley de Amparo
+
+**Borrador, no validado jurídicamente.** Reúne las citas entre la Constitución (CPEUM) y la Ley de Amparo (LAmp), comprueba con Lean 4 si cada destino existe y está vigente, y deja las dudas a disposición de abogados. Corte: 23 de diciembre de 2026.
+
+## Usarlo
+
+Abre `mapa/mapa.html` con doble clic. No necesita Internet ni instalar nada.
+
+- **Mapa completo:** toca un artículo para leerlo y tócalo otra vez para abrir sus fracciones y párrafos.
+- **Conexiones:** muestra quién cita al artículo elegido y a quién cita él.
+- **Casos por revisar:** cada caso trae el texto literal, la historia que consta en la fuente, la pregunta, la consecuencia posible y una corrección posible.
+- **Señalar una duda:** está debajo de cada cita, en las pestañas Texto y Citas.
+
+## Revisar entre varias personas
+
+1. Cada abogado escribe su nombre arriba, contesta los casos y elige «Guardar respuestas en archivo».
+2. Quien coordina junta los archivos con «Reunir respuestas».
+3. Dos respuestas iguales resuelven el caso. Si son distintas, decide una tercera persona.
+
+Las respuestas se guardan solo en el navegador de cada quien hasta que se exportan. La página no enseña la opinión ajena antes de dar la propia, pero el archivo exportado se puede abrir y leer: conviene que cada persona lo mande solo a quien coordina.
+
+## Repetir todo
+
+```powershell
+python ejecutar.py
+```
+
+Tarda unos cinco minutos. Con `--sin-dof` no consulta el Diario Oficial, y con `--sin-alterar` omite la prueba más lenta. Se necesita Python 3.12, Lean 4 y `pdftotext`.
+
+## Qué está probado
+
+Lean prueba que:
+
+- los identificadores son únicos;
+- cada fragmento aparece literal en su origen;
+- cada destino marcado como existente existe;
+- cada remisión tiene el estado que le corresponde según los datos.
+
+**Lean no prueba** que la ley haya querido citar ese destino, que el programa haya encontrado todas las citas ni que el PDF oficial esté libre de errores.
+
+## Límites conocidos
+
+- Solo está el texto vigente. Los transitorios antiguos se comparan con el texto de hoy.
+- No se sabe cuántas citas se omitieron: falta revisar a mano los 20 artículos de `revision/muestra.html`.
+- De la muestra de 100 citas se revisaron 48, todas de la Constitución.
+- Un párrafo citado por número puede existir y tratar ya de otro tema. Una regla avisa cuando se agregaron párrafos antes de él, pero no cubre fracciones, incisos ni transitorios.
+
+## Carpetas
+
+| Carpeta | Contenido |
+|---|---|
+| `fuentes/` | PDF oficiales sin modificar, con dirección, fecha y huella |
+| `parametros/` | Reglas que se pueden cambiar sin tocar el programa |
+| `scripts/` | Programas de cada etapa |
+| `datos/` | Nodos, remisiones, clasificación y reportes |
+| `lean/` | Definiciones y pruebas |
+| `revision/` | Expedientes (`casos.json`) y muestra para revisar a mano |
+| `mapa/` | La herramienta |
+| `lib/` | Cytoscape.js 3.35.1 y su licencia |
+
+## Créditos
+
+El código es propio. El método se inspira en [alandaitch/auditoria-previsional](https://github.com/alandaitch/auditoria-previsional), sin copiar su código. El mapa se dibuja con [Cytoscape.js](https://js.cytoscape.org), de licencia MIT.

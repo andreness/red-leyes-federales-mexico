@@ -1,0 +1,1294 @@
+{
+ "CPEUM": {
+  "lineas_sin_posicion": [],
+  "encabezados": [
+   {
+    "pag": 1,
+    "texto": "Título Primero"
+   },
+   {
+    "pag": 1,
+    "texto": "Capítulo I De los Derechos Humanos y sus Garantías"
+   },
+   {
+    "pag": 44,
+    "texto": "Capítulo II De los Mexicanos"
+   },
+   {
+    "pag": 45,
+    "texto": "Capítulo III De los Extranjeros"
+   },
+   {
+    "pag": 46,
+    "texto": "Capítulo IV De los Ciudadanos Mexicanos"
+   },
+   {
+    "pag": 51,
+    "texto": "Título Segundo"
+   },
+   {
+    "pag": 51,
+    "texto": "Capítulo I De la Soberanía Nacional y de la Forma de Gobierno"
+   },
+   {
+    "pag": 61,
+    "texto": "Capítulo II De las Partes Integrantes de la Federación y del Territorio Nacional"
+   },
+   {
+    "pag": 62,
+    "texto": "Título Tercero"
+   },
+   {
+    "pag": 62,
+    "texto": "Capítulo I De la División de Poderes"
+   },
+   {
+    "pag": 62,
+    "texto": "Capítulo II Del Poder Legislativo"
+   },
+   {
+    "pag": 62,
+    "texto": "Sección I De la Elección e Instalación del Congreso"
+   },
+   {
+    "pag": 68,
+    "texto": "Sección II De la Iniciativa y Formación de las Leyes"
+   },
+   {
+    "pag": 70,
+    "texto": "Sección III De las Facultades del Congreso"
+   },
+   {
+    "pag": 83,
+    "texto": "Sección IV De la Comisión Permanente"
+   },
+   {
+    "pag": 84,
+    "texto": "Sección V De la Fiscalización Superior de la Federación"
+   },
+   {
+    "pag": 87,
+    "texto": "Capítulo III Del Poder Ejecutivo"
+   },
+   {
+    "pag": 93,
+    "texto": "Capítulo IV Del Poder Judicial"
+   },
+   {
+    "pag": 118,
+    "texto": "Título Cuarto De las Responsabilidades de los Servidores Públicos, Particulares Vinculados con Faltas Administrativas Graves o Hechos de Corrupción, y Patrimonial del Estado."
+   },
+   {
+    "pag": 123,
+    "texto": "Título Quinto De los Estados de la Federación y de la Ciudad de México"
+   },
+   {
+    "pag": 145,
+    "texto": "Título Sexto Del Trabajo y de la Previsión Social"
+   },
+   {
+    "pag": 157,
+    "texto": "Título Séptimo Prevenciones Generales"
+   },
+   {
+    "pag": 161,
+    "texto": "Título Octavo De las Reformas de la Constitución"
+   },
+   {
+    "pag": 162,
+    "texto": "Título Noveno De la Inviolabilidad de la Constitución"
+   }
+  ],
+  "notas_de_encabezado": [
+   {
+    "pag": 1,
+    "nota": "Denominación del Capítulo reformada DOF 10-06-2011",
+    "encabezado": "Título Primero / Capítulo I De los Derechos Humanos y sus Garantías"
+   },
+   {
+    "pag": 84,
+    "nota": "Sección adicionada DOF 30-07-1999",
+    "encabezado": "Título Tercero / Capítulo II Del Poder Legislativo / Sección V De la Fiscalización Superior de la Federación"
+   },
+   {
+    "pag": 118,
+    "nota": "Denominación del Título reformada DOF 28-12-1982, 14-06-2002, 27-05-2015",
+    "encabezado": "Título Cuarto De las Responsabilidades de los Servidores Públicos, Particulares Vinculados con Faltas Administrativas Graves o Hechos de Corrupción, y Patrimonial del Estado."
+   },
+   {
+    "pag": 123,
+    "nota": "Denominación del Título reformada DOF 25-10-1993, 29-01-2016",
+    "encabezado": "Título Quinto De los Estados de la Federación y de la Ciudad de México"
+   }
+  ],
+  "saltos_dudosos": [
+   {
+    "pag": 4,
+    "decision": "separado",
+    "x_final": 280,
+    "antes": "culturales con respeto a los preceptos de esta Constitución.",
+    "despues": "Las personas indígenas tienen, en todo tiempo, el derecho a "
+   },
+   {
+    "pag": 33,
+    "decision": "separado",
+    "x_final": 463,
+    "antes": "nta de Gobierno, la duración y escalonamiento de su encargo.",
+    "despues": "Los miembros de la Junta de Gobierno sólo podrán ser removid"
+   },
+   {
+    "pag": 37,
+    "decision": "unido",
+    "x_final": 539,
+    "antes": "neros sobre la tierra y de cada ejidatario sobre su parcela.",
+    "despues": "Asimismo establecerá los procedimientos por los cuales ejida"
+   },
+   {
+    "pag": 39,
+    "decision": "separado",
+    "x_final": 148,
+    "antes": "ímites señalados en las fracciones IV y XV de este artículo.",
+    "despues": "El excedente deberá ser fraccionado y enajenado por el propi"
+   },
+   {
+    "pag": 77,
+    "decision": "separado",
+    "x_final": 350,
+    "antes": "a que se refiere el párrafo tercero de la presente fracción.",
+    "despues": "Los Magistrados de la Sala Superior serán designados por el "
+   },
+   {
+    "pag": 96,
+    "decision": "separado",
+    "x_final": 296,
+    "antes": "ntre sus integrantes a la persona que coordine sus trabajos.",
+    "despues": "Las personas coordinadoras de los tres Comités integrarán un"
+   },
+   {
+    "pag": 115,
+    "decision": "separado",
+    "x_final": 246,
+    "antes": " autoridad que dicte el fallo, o en juicios del orden común.",
+    "despues": "En los juicios civiles del orden federal las sentencias podr"
+   },
+   {
+    "pag": 117,
+    "decision": "separado",
+    "x_final": 493,
+    "antes": " que decida el criterio que debe prevalecer como precedente.",
+    "despues": "Cuando los Plenos Regionales sustenten criterios contradicto"
+   },
+   {
+    "pag": 120,
+    "decision": "separado",
+    "x_final": 455,
+    "antes": " Combate a la Corrupción a que se refiere esta Constitución.",
+    "despues": "Los entes públicos estatales y municipales, así como del Dis"
+   },
+   {
+    "pag": 135,
+    "decision": "separado",
+    "x_final": 451,
+    "antes": ", cuando el desarrollo económico y social lo haga necesario.",
+    "despues": "Los Estados estarán facultados para celebrar esos convenios "
+   },
+   {
+    "pag": 139,
+    "decision": "separado",
+    "x_final": 351,
+    "antes": "adas por las dos terceras partes de los diputados presentes.",
+    "despues": "Asimismo, corresponde a la Legislatura de la Ciudad de Méxic"
+   },
+   {
+    "pag": 144,
+    "decision": "separado",
+    "x_final": 331,
+    "antes": " facultades que expresamente les confiere esta Constitución.",
+    "despues": "El Gobierno de la Ciudad de México, dado su carácter de Capi"
+   },
+   {
+    "pag": 166,
+    "decision": "separado",
+    "x_final": 126,
+    "antes": " febrero de mil novecientos diez y siete.- AGUIRRE BERLANGA.",
+    "despues": "Al Ciudadano ……"
+   },
+   {
+    "pag": 376,
+    "decision": "separado",
+    "x_final": 448,
+    "antes": "ciones adquiridos en dicha institución de seguridad pública.",
+    "despues": "Lo anterior, genera la certeza jurídica de que la asignación"
+   }
+  ],
+  "nivel_dudoso": [
+   {
+    "pag": 17,
+    "asignado_a": "CPEUM.art6.apB.frV",
+    "texto": "El organismo público contará con un Consejo Ciudadano con el objeto de",
+    "x": 107,
+    "pila": [
+     [
+      "CPEUM.art6",
+      null,
+      null
+     ],
+     [
+      "CPEUM.art6.apB",
+      85,
+      null
+     ],
+     [
+      "CPEUM.art6.apB.frV",
+      85,
+      107
+     ]
+    ]
+   },
+   {
+    "pag": 17,
+    "asignado_a": "CPEUM.art6.apB.frV",
+    "texto": "El Presidente del organismo público será designado, a propuesta del Ej",
+    "x": 107,
+    "pila": [
+     [
+      "CPEUM.art6",
+      null,
+      null
+     ],
+     [
+      "CPEUM.art6.apB",
+      85,
+      null
+     ],
+     [
+      "CPEUM.art6.apB.frV",
+      85,
+      107
+     ]
+    ]
+   },
+   {
+    "pag": 17,
+    "asignado_a": "CPEUM.art6.apB.frV",
+    "texto": "El Presidente del organismo presentará anualmente a los Poderes Ejecut",
+    "x": 107,
+    "pila": [
+     [
+      "CPEUM.art6",
+      null,
+      null
+     ],
+     [
+      "CPEUM.art6.apB",
+      85,
+      null
+     ],
+     [
+      "CPEUM.art6.apB.frV",
+      85,
+      107
+     ]
+    ]
+   },
+   {
+    "pag": 54,
+    "asignado_a": "CPEUM.art41.frIII.apA",
+    "texto": "Los partidos políticos y los candidatos en ningún momento podrán contr",
+    "x": 129,
+    "pila": [
+     [
+      "CPEUM.art41",
+      null,
+      null
+     ],
+     [
+      "CPEUM.art41.frIII",
+      85,
+      107
+     ],
+     [
+      "CPEUM.art41.frIII.apA",
+      129,
+      129
+     ],
+     [
+      "CPEUM.art41.frIII.apA.incG",
+      129,
+      150
+     ]
+    ]
+   },
+   {
+    "pag": 54,
+    "asignado_a": "CPEUM.art41.frIII.apA",
+    "texto": "Ninguna otra persona física o moral, sea a título propio o por cuenta ",
+    "x": 129,
+    "pila": [
+     [
+      "CPEUM.art41",
+      null,
+      null
+     ],
+     [
+      "CPEUM.art41.frIII",
+      85,
+      107
+     ],
+     [
+      "CPEUM.art41.frIII.apA",
+      129,
+      129
+     ]
+    ]
+   },
+   {
+    "pag": 54,
+    "asignado_a": "CPEUM.art41.frIII.apA",
+    "texto": "Las disposiciones contenidas en los dos párrafos anteriores deberán se",
+    "x": 129,
+    "pila": [
+     [
+      "CPEUM.art41",
+      null,
+      null
+     ],
+     [
+      "CPEUM.art41.frIII",
+      85,
+      107
+     ],
+     [
+      "CPEUM.art41.frIII.apA",
+      129,
+      129
+     ]
+    ]
+   },
+   {
+    "pag": 55,
+    "asignado_a": "CPEUM.art41.frIII.apB",
+    "texto": "Cuando a juicio del Instituto Nacional Electoral el tiempo total en ra",
+    "x": 129,
+    "pila": [
+     [
+      "CPEUM.art41",
+      null,
+      null
+     ],
+     [
+      "CPEUM.art41.frIII",
+      85,
+      107
+     ],
+     [
+      "CPEUM.art41.frIII.apB",
+      129,
+      129
+     ],
+     [
+      "CPEUM.art41.frIII.apB.incC",
+      129,
+      150
+     ]
+    ]
+   },
+   {
+    "pag": 55,
+    "asignado_a": "CPEUM.art41.frIII.apC",
+    "texto": "Durante el tiempo que comprendan las campañas electorales federales y ",
+    "x": 129,
+    "pila": [
+     [
+      "CPEUM.art41",
+      null,
+      null
+     ],
+     [
+      "CPEUM.art41.frIII",
+      85,
+      107
+     ],
+     [
+      "CPEUM.art41.frIII.apC",
+      129,
+      129
+     ]
+    ]
+   },
+   {
+    "pag": 56,
+    "asignado_a": "CPEUM.art41.frV.apA",
+    "texto": "El Instituto Nacional Electoral será autoridad en la materia, independ",
+    "x": 129,
+    "pila": [
+     [
+      "CPEUM.art41",
+      null,
+      null
+     ],
+     [
+      "CPEUM.art41.frV",
+      85,
+      107
+     ],
+     [
+      "CPEUM.art41.frV.apA",
+      129,
+      129
+     ]
+    ]
+   },
+   {
+    "pag": 56,
+    "asignado_a": "CPEUM.art41.frV.apA",
+    "texto": "Las sesiones de todos los órganos colegiados de dirección serán públic",
+    "x": 129,
+    "pila": [
+     [
+      "CPEUM.art41",
+      null,
+      null
+     ],
+     [
+      "CPEUM.art41.frV",
+      85,
+      107
+     ],
+     [
+      "CPEUM.art41.frV.apA",
+      129,
+      129
+     ]
+    ]
+   },
+   {
+    "pag": 56,
+    "asignado_a": "CPEUM.art41.frV.apA",
+    "texto": "El Instituto contará con una oficialía electoral investida de fé públi",
+    "x": 129,
+    "pila": [
+     [
+      "CPEUM.art41",
+      null,
+      null
+     ],
+     [
+      "CPEUM.art41.frV",
+      85,
+      107
+     ],
+     [
+      "CPEUM.art41.frV.apA",
+      129,
+      129
+     ]
+    ]
+   },
+   {
+    "pag": 56,
+    "asignado_a": "CPEUM.art41.frV.apA",
+    "texto": "El consejero Presidente y los consejeros electorales durarán en su car",
+    "x": 129,
+    "pila": [
+     [
+      "CPEUM.art41",
+      null,
+      null
+     ],
+     [
+      "CPEUM.art41.frV",
+      85,
+      107
+     ],
+     [
+      "CPEUM.art41.frV.apA",
+      129,
+      129
+     ]
+    ]
+   },
+   {
+    "pag": 57,
+    "asignado_a": "CPEUM.art41.frV.apA",
+    "texto": "De darse la falta absoluta del consejero Presidente o de cualquiera de",
+    "x": 129,
+    "pila": [
+     [
+      "CPEUM.art41",
+      null,
+      null
+     ],
+     [
+      "CPEUM.art41.frV",
+      85,
+      107
+     ],
+     [
+      "CPEUM.art41.frV.apA",
+      129,
+      129
+     ],
+     [
+      "CPEUM.art41.frV.apA.incE",
+      129,
+      150
+     ]
+    ]
+   },
+   {
+    "pag": 57,
+    "asignado_a": "CPEUM.art41.frV.apA",
+    "texto": "El consejero Presidente y los consejeros electorales no podrán tener o",
+    "x": 129,
+    "pila": [
+     [
+      "CPEUM.art41",
+      null,
+      null
+     ],
+     [
+      "CPEUM.art41.frV",
+      85,
+      107
+     ],
+     [
+      "CPEUM.art41.frV.apA",
+      129,
+      129
+     ]
+    ]
+   },
+   {
+    "pag": 57,
+    "asignado_a": "CPEUM.art41.frV.apA",
+    "texto": "El titular del órgano interno de control del Instituto será designado ",
+    "x": 129,
+    "pila": [
+     [
+      "CPEUM.art41",
+      null,
+      null
+     ],
+     [
+      "CPEUM.art41.frV",
+      85,
+      107
+     ],
+     [
+      "CPEUM.art41.frV.apA",
+      129,
+      129
+     ]
+    ]
+   },
+   {
+    "pag": 57,
+    "asignado_a": "CPEUM.art41.frV.apA",
+    "texto": "El Secretario Ejecutivo será nombrado con el voto de las dos terceras ",
+    "x": 129,
+    "pila": [
+     [
+      "CPEUM.art41",
+      null,
+      null
+     ],
+     [
+      "CPEUM.art41.frV",
+      85,
+      107
+     ],
+     [
+      "CPEUM.art41.frV.apA",
+      129,
+      129
+     ]
+    ]
+   },
+   {
+    "pag": 57,
+    "asignado_a": "CPEUM.art41.frV.apA",
+    "texto": "La ley establecerá los requisitos que deberán reunir para su designaci",
+    "x": 129,
+    "pila": [
+     [
+      "CPEUM.art41",
+      null,
+      null
+     ],
+     [
+      "CPEUM.art41.frV",
+      85,
+      107
+     ],
+     [
+      "CPEUM.art41.frV.apA",
+      129,
+      129
+     ]
+    ]
+   },
+   {
+    "pag": 58,
+    "asignado_a": "CPEUM.art41.frV.apA",
+    "texto": "Los consejeros del Poder Legislativo serán propuestos por los grupos p",
+    "x": 129,
+    "pila": [
+     [
+      "CPEUM.art41",
+      null,
+      null
+     ],
+     [
+      "CPEUM.art41.frV",
+      85,
+      107
+     ],
+     [
+      "CPEUM.art41.frV.apA",
+      129,
+      129
+     ]
+    ]
+   },
+   {
+    "pag": 58,
+    "asignado_a": "CPEUM.art41.frV.apB",
+    "texto": "El Instituto Nacional Electoral asumirá mediante convenio con las auto",
+    "x": 129,
+    "pila": [
+     [
+      "CPEUM.art41",
+      null,
+      null
+     ],
+     [
+      "CPEUM.art41.frV",
+      85,
+      107
+     ],
+     [
+      "CPEUM.art41.frV.apB",
+      129,
+      129
+     ],
+     [
+      "CPEUM.art41.frV.apB.incC",
+      129,
+      150
+     ]
+    ]
+   },
+   {
+    "pag": 59,
+    "asignado_a": "CPEUM.art41.frV.apB",
+    "texto": "La fiscalización de las finanzas de los partidos políticos y de las ca",
+    "x": 129,
+    "pila": [
+     [
+      "CPEUM.art41",
+      null,
+      null
+     ],
+     [
+      "CPEUM.art41.frV",
+      85,
+      107
+     ],
+     [
+      "CPEUM.art41.frV.apB",
+      129,
+      129
+     ]
+    ]
+   },
+   {
+    "pag": 59,
+    "asignado_a": "CPEUM.art41.frV.apB",
+    "texto": "En caso de que el Instituto Nacional Electoral delegue la función de f",
+    "x": 129,
+    "pila": [
+     [
+      "CPEUM.art41",
+      null,
+      null
+     ],
+     [
+      "CPEUM.art41.frV",
+      85,
+      107
+     ],
+     [
+      "CPEUM.art41.frV.apB",
+      129,
+      129
+     ]
+    ]
+   },
+   {
+    "pag": 59,
+    "asignado_a": "CPEUM.art41.frV.apC",
+    "texto": "En los supuestos que establezca la ley y con la aprobación de una mayo",
+    "x": 129,
+    "pila": [
+     [
+      "CPEUM.art41",
+      null,
+      null
+     ],
+     [
+      "CPEUM.art41.frV",
+      85,
+      107
+     ],
+     [
+      "CPEUM.art41.frV.apC",
+      129,
+      129
+     ],
+     [
+      "CPEUM.art41.frV.apC.num11",
+      128,
+      null
+     ]
+    ]
+   },
+   {
+    "pag": 60,
+    "asignado_a": "CPEUM.art41.frV.apC",
+    "texto": "Corresponde al Instituto Nacional Electoral designar y remover a los i",
+    "x": 129,
+    "pila": [
+     [
+      "CPEUM.art41",
+      null,
+      null
+     ],
+     [
+      "CPEUM.art41.frV",
+      85,
+      107
+     ],
+     [
+      "CPEUM.art41.frV.apC",
+      129,
+      129
+     ],
+     [
+      "CPEUM.art41.frV.apC.incC",
+      129,
+      150
+     ]
+    ]
+   },
+   {
+    "pag": 73,
+    "asignado_a": "CPEUM.art73.frXXI",
+    "texto": "En las materias concurrentes previstas en esta Constitución, las leyes",
+    "x": 125,
+    "pila": [
+     [
+      "CPEUM.art73",
+      null,
+      null
+     ],
+     [
+      "CPEUM.art73.frXXI",
+      85,
+      null
+     ]
+    ]
+   }
+  ],
+  "notas_sin_nivel": [
+   {
+    "pag": 47,
+    "nota": "Apartado reformado DOF 20-12-2019",
+    "asignada_a": "CPEUM.art35.frVIII.num3.p1"
+   },
+   {
+    "pag": 48,
+    "nota": "Apartado reformado DOF 10-02-2014, 20-12-2019",
+    "asignada_a": "CPEUM.art35.frVIII.num4.p3"
+   },
+   {
+    "pag": 48,
+    "nota": "Apartado reformado DOF 20-12-2019",
+    "asignada_a": "CPEUM.art35.frVIII.num5.p1"
+   },
+   {
+    "pag": 48,
+    "nota": "Apartado reformado DOF 10-02-2014",
+    "asignada_a": "CPEUM.art35.frVIII.num6.p1"
+   },
+   {
+    "pag": 69,
+    "nota": "Inciso reformado DOF 17-08-2011",
+    "asignada_a": "CPEUM.art72.apB.p1"
+   },
+   {
+    "pag": 70,
+    "nota": "Inciso reformado DOF 24-11-1923",
+    "asignada_a": "CPEUM.art72.apJ.p2"
+   },
+   {
+    "pag": 168,
+    "nota": "Reforma DOF 22-08-1996: Derogó del artículo el entonces párrafo segundo",
+    "asignada_a": "CPEUM.dec1993-09-03-2.tr3.p1"
+   }
+  ],
+  "marcas_con_sic": [
+   {
+    "en": "CPEUM.art72",
+    "literal": "I (sic DOF 24-11-1923).",
+    "id_usa": "J",
+    "pag": 70
+   },
+   {
+    "en": "CPEUM.art123.apB",
+    "literal": "XI (sic 05-12-1960).",
+    "id_usa": "IX",
+    "pag": 155
+   }
+  ],
+  "segundas_listas": [
+   {
+    "en": "CPEUM.art96",
+    "clase": "fracción",
+    "cuelga_de": "CPEUM.art96.p3",
+    "pag": 97
+   },
+   {
+    "en": "CPEUM.dec2019-05-15.tr9",
+    "clase": "numeral",
+    "cuelga_de": "CPEUM.dec2019-05-15.tr9.p4",
+    "pag": 349
+   },
+   {
+    "en": "CPEUM.dec2024-09-15.tr2",
+    "clase": "inciso",
+    "cuelga_de": "CPEUM.dec2024-09-15.tr2.p6",
+    "pag": 378
+   }
+  ],
+  "notas_del_editor": [],
+  "conservacion": {
+   "caracteres_leidos": 928296,
+   "caracteres_segunda_lectura": 928296,
+   "misma_cuenta_de_caracteres_en_ambas_lecturas": true,
+   "diferencia_entre_lecturas": {},
+   "en_nodos": 850265,
+   "en_notas": 41235,
+   "en_encabezados_y_titulos": 36796,
+   "perdidos": {},
+   "sobrantes": {}
+  },
+  "quitado": {
+   "líneas de encabezado": 1664,
+   "líneas de pie": 416
+  },
+  "paginas": 416,
+  "cuenta": {
+   "ley": 1,
+   "preámbulo": 1,
+   "párrafo": 3572,
+   "artículo": 136,
+   "apartado": 51,
+   "fracción": 571,
+   "inciso": 337,
+   "numeral": 157,
+   "decreto": 166,
+   "transitorio": 633,
+   "formalidades": 160,
+   "resolutivo": 165
+  },
+  "derogados": [
+   "CPEUM.art3.frII.incD",
+   "CPEUM.art3.frIII",
+   "CPEUM.art3.frIX",
+   "CPEUM.art26.apC",
+   "CPEUM.art27.frX",
+   "CPEUM.art27.frXI",
+   "CPEUM.art27.frXII",
+   "CPEUM.art27.frXIII",
+   "CPEUM.art27.frXIV",
+   "CPEUM.art27.frXVI",
+   "CPEUM.art73.frII",
+   "CPEUM.art73.frIV",
+   "CPEUM.art73.frVI",
+   "CPEUM.art73.frXV",
+   "CPEUM.art76.frIX",
+   "CPEUM.art76.frXII",
+   "CPEUM.art78.frI",
+   "CPEUM.art78.frV",
+   "CPEUM.art89.frXVIII",
+   "CPEUM.art89.frXIX",
+   "CPEUM.art95.frII",
+   "CPEUM.art105.frI.incE",
+   "CPEUM.art105.frI.incF",
+   "CPEUM.art105.frII.incE",
+   "CPEUM.art105.frII.incH",
+   "CPEUM.art107.frXIV",
+   "CPEUM.art107.frXVIII",
+   "CPEUM.art115.frIX",
+   "CPEUM.art115.frX",
+   "CPEUM.art117.frII",
+   "CPEUM.dec1917-02-05.tr18",
+   "CPEUM.dec1917-02-05.tr19"
+  ]
+ },
+ "LAmp": {
+  "lineas_sin_posicion": [],
+  "encabezados": [
+   {
+    "pag": 1,
+    "texto": "TÍTULO PRIMERO Reglas Generales"
+   },
+   {
+    "pag": 1,
+    "texto": "CAPÍTULO I Disposiciones Fundamentales"
+   },
+   {
+    "pag": 3,
+    "texto": "CAPÍTULO II Capacidad y Personería"
+   },
+   {
+    "pag": 8,
+    "texto": "CAPÍTULO III Plazos"
+   },
+   {
+    "pag": 10,
+    "texto": "CAPÍTULO IV Notificaciones"
+   },
+   {
+    "pag": 16,
+    "texto": "CAPÍTULO V Competencia"
+   },
+   {
+    "pag": 16,
+    "texto": "Sección Primera Reglas de Competencia"
+   },
+   {
+    "pag": 18,
+    "texto": "Sección Segunda Conflictos Competenciales"
+   },
+   {
+    "pag": 20,
+    "texto": "CAPÍTULO VI Impedimentos, Excusas y Recusaciones"
+   },
+   {
+    "pag": 23,
+    "texto": "CAPÍTULO VII Improcedencia"
+   },
+   {
+    "pag": 26,
+    "texto": "CAPÍTULO VIII Sobreseimiento"
+   },
+   {
+    "pag": 27,
+    "texto": "CAPÍTULO IX Incidentes"
+   },
+   {
+    "pag": 27,
+    "texto": "Sección Primera Nulidad de Notificaciones"
+   },
+   {
+    "pag": 28,
+    "texto": "Sección Segunda Reposición de Constancias de Autos"
+   },
+   {
+    "pag": 28,
+    "texto": "CAPÍTULO X Sentencias"
+   },
+   {
+    "pag": 32,
+    "texto": "CAPÍTULO XI Medios de Impugnación"
+   },
+   {
+    "pag": 32,
+    "texto": "Sección Primera Recurso de Revisión"
+   },
+   {
+    "pag": 35,
+    "texto": "Sección Segunda Recurso de Queja"
+   },
+   {
+    "pag": 38,
+    "texto": "Sección Tercera Recurso de Reclamación"
+   },
+   {
+    "pag": 38,
+    "texto": "TÍTULO SEGUNDO De los Procedimientos de Amparo"
+   },
+   {
+    "pag": 38,
+    "texto": "CAPÍTULO I El Amparo Indirecto"
+   },
+   {
+    "pag": 38,
+    "texto": "Sección Primera Procedencia y Demanda"
+   },
+   {
+    "pag": 41,
+    "texto": "Sección Segunda Substanciación"
+   },
+   {
+    "pag": 45,
+    "texto": "Sección Tercera Suspensión del Acto Reclamado"
+   },
+   {
+    "pag": 46,
+    "texto": "Primera Parte Reglas Generales"
+   },
+   {
+    "pag": 54,
+    "texto": "Segunda Parte En Materia Penal"
+   },
+   {
+    "pag": 57,
+    "texto": "CAPÍTULO II El Amparo Directo"
+   },
+   {
+    "pag": 57,
+    "texto": "Sección Primera Procedencia"
+   },
+   {
+    "pag": 62,
+    "texto": "Sección Segunda Demanda"
+   },
+   {
+    "pag": 63,
+    "texto": "Sección Tercera Substanciación"
+   },
+   {
+    "pag": 66,
+    "texto": "Sección Cuarta Suspensión del Acto Reclamado"
+   },
+   {
+    "pag": 66,
+    "texto": "TÍTULO TERCERO"
+   },
+   {
+    "pag": 67,
+    "texto": "Cumplimiento y Ejecución"
+   },
+   {
+    "pag": 67,
+    "texto": "CAPÍTULO I Cumplimiento e Inejecución"
+   },
+   {
+    "pag": 69,
+    "texto": "CAPÍTULO II Repetición del Acto Reclamado"
+   },
+   {
+    "pag": 70,
+    "texto": "CAPÍTULO III Recurso de Inconformidad"
+   },
+   {
+    "pag": 71,
+    "texto": "CAPÍTULO IV Incidente de Cumplimiento Sustituto"
+   },
+   {
+    "pag": 71,
+    "texto": "CAPÍTULO V Incidente por Exceso o Defecto en el Cumplimiento de la Suspensión"
+   },
+   {
+    "pag": 72,
+    "texto": "CAPÍTULO VI Denuncia por Incumplimiento de la Declaratoria General de Inconstitucionalidad"
+   },
+   {
+    "pag": 73,
+    "texto": "CAPÍTULO VII Disposiciones Complementarias"
+   },
+   {
+    "pag": 73,
+    "texto": "TÍTULO CUARTO Jurisprudencia y Declaratoria General de Inconstitucionalidad"
+   },
+   {
+    "pag": 74,
+    "texto": "CAPÍTULO I Disposiciones Generales"
+   },
+   {
+    "pag": 75,
+    "texto": "CAPÍTULO II Jurisprudencia por Precedentes Obligatorios"
+   },
+   {
+    "pag": 75,
+    "texto": "CAPÍTULO III Jurisprudencia por Reiteración"
+   },
+   {
+    "pag": 76,
+    "texto": "CAPÍTULO IV Jurisprudencia por Contradicción de Criterios"
+   },
+   {
+    "pag": 76,
+    "texto": "CAPÍTULO V Interrupción de la Jurisprudencia"
+   },
+   {
+    "pag": 77,
+    "texto": "CAPÍTULO VI Declaratoria General de Inconstitucionalidad"
+   },
+   {
+    "pag": 78,
+    "texto": "TÍTULO QUINTO Medidas Disciplinarias y de Apremio, Responsabilidades, Sanciones y Delitos"
+   },
+   {
+    "pag": 78,
+    "texto": "CAPÍTULO I Medidas Disciplinarias y de Apremio"
+   },
+   {
+    "pag": 78,
+    "texto": "CAPÍTULO II Responsabilidades y Sanciones"
+   },
+   {
+    "pag": 81,
+    "texto": "CAPÍTULO III Delitos"
+   }
+  ],
+  "saltos_dudosos": [
+   {
+    "pag": 12,
+    "decision": "separado",
+    "x_final": 235,
+    "antes": "ración Judicial y la Suprema Corte de Justicia de la Nación.",
+    "despues": "Para los supuestos enunciados en los incisos anteriores, la "
+   },
+   {
+    "pag": 42,
+    "decision": "separado",
+    "x_final": 472,
+    "antes": "urisdiccional deberá resolver si desecha, previene o admite.",
+    "despues": "En el supuesto de los artículos 15 y 20 de esta Ley deberá p"
+   },
+   {
+    "pag": 111,
+    "decision": "separado",
+    "x_final": 186,
+    "antes": "Dra. Olga María del Carmen Sánchez Cordero Dávila.- Rúbrica.",
+    "despues": "PUNTOS RESOLUTIVOS de la sentencia dictada por el Tribunal P"
+   }
+  ],
+  "nivel_dudoso": [
+   {
+    "pag": 60,
+    "asignado_a": "LAmp.art173.apA.frXIII",
+    "texto": "No se considerará que el delito es diverso cuando el que se exprese en",
+    "x": 119,
+    "pila": [
+     [
+      "LAmp.art173",
+      null,
+      null
+     ],
+     [
+      "LAmp.art173.apA",
+      85,
+      null
+     ],
+     [
+      "LAmp.art173.apA.frXIII",
+      85,
+      119
+     ]
+    ]
+   },
+   {
+    "pag": 62,
+    "asignado_a": "LAmp.art173.apB.frXVIII",
+    "texto": "No se considerará que el delito es diverso cuando el que se exprese en",
+    "x": 119,
+    "pila": [
+     [
+      "LAmp.art173",
+      null,
+      null
+     ],
+     [
+      "LAmp.art173.apB",
+      85,
+      null
+     ],
+     [
+      "LAmp.art173.apB.frXVIII",
+      85,
+      119
+     ]
+    ]
+   }
+  ],
+  "notas_de_encabezado": [
+   {
+    "pag": 75,
+    "nota": "Denominación del Capítulo reformada DOF 07-06-2021",
+    "encabezado": "TÍTULO CUARTO Jurisprudencia y Declaratoria General de Inconstitucionalidad / CAPÍTULO II Jurisprudencia por Precedentes Obligatorios"
+   },
+   {
+    "pag": 75,
+    "nota": "Capítulo adicionado DOF 07-06-2021",
+    "encabezado": "TÍTULO CUARTO Jurisprudencia y Declaratoria General de Inconstitucionalidad / CAPÍTULO III Jurisprudencia por Reiteración"
+   },
+   {
+    "pag": 76,
+    "nota": "Capítulo recorrido (antes Capítulo III) con denominación reformada DOF 07-06-2021",
+    "encabezado": "TÍTULO CUARTO Jurisprudencia y Declaratoria General de Inconstitucionalidad / CAPÍTULO IV Jurisprudencia por Contradicción de Criterios"
+   },
+   {
+    "pag": 77,
+    "nota": "Capítulo recorrido (antes Capítulo IV) DOF 07-06-2021",
+    "encabezado": "TÍTULO CUARTO Jurisprudencia y Declaratoria General de Inconstitucionalidad / CAPÍTULO V Interrupción de la Jurisprudencia"
+   }
+  ],
+  "notas_del_editor": [
+   {
+    "en": "LAmp.art229",
+    "texto": "Nota: Por Decreto DOF 07-06-2021 se derogó el entonces Capítulo V “Jurisprudencia por sustitución”. Se suprime su referencia en virtud de que mediante el mismo Decreto DOF 07-06-2021 se recorrió el entonces Capítulo IV para convertirse en el actual Capítulo V “Interrupción de la Jurisprudencia”."
+   }
+  ],
+  "invalidados_por_SCJN": [
+   {
+    "id": "LAmp.dec2021-06-07.tr13",
+    "anotacion": "gnado por el Pleno de la Suprema Corte de Justicia de la Nación el 1 de diciembre de 2019 durará en funciones hasta el 30 de noviembre de 2026.] Artículo declarado inválido por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales 17-11-2021 y publicada DOF 18-02-2022"
+   }
+  ],
+  "conservacion": {
+   "caracteres_leidos": 306680,
+   "caracteres_segunda_lectura": 306680,
+   "misma_cuenta_de_caracteres_en_ambas_lecturas": true,
+   "diferencia_entre_lecturas": {},
+   "en_nodos": 286913,
+   "en_notas": 13710,
+   "en_encabezados_y_titulos": 6057,
+   "perdidos": {},
+   "sobrantes": {}
+  },
+  "quitado": {
+   "líneas de encabezado": 595,
+   "líneas de pie": 119
+  },
+  "paginas": 119,
+  "cuenta": {
+   "ley": 1,
+   "preámbulo": 1,
+   "párrafo": 1261,
+   "artículo": 272,
+   "fracción": 322,
+   "inciso": 78,
+   "apartado": 2,
+   "decreto": 12,
+   "transitorio": 107,
+   "resolutivo": 12,
+   "formalidades": 11
+  },
+  "derogados": [
+   "LAmp.art43",
+   "LAmp.art54.frII",
+   "LAmp.art85",
+   "LAmp.art221",
+   "LAmp.art223",
+   "LAmp.art226.frI",
+   "LAmp.art227.frI",
+   "LAmp.art230",
+   "LAmp.dec2013-04-02.tr10"
+  ]
+ }
+}

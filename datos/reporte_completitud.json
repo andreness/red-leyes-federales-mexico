@@ -1,0 +1,15 @@
+{
+ "citas": 1046,
+ "con_varios_destinos": 199,
+ "etiquetas": 1480,
+ "avisos": [
+  {
+   "cita": "C1363",
+   "origen": "LAmp.dec2014-07-14.tr20.p1",
+   "fragmento": "dichos preceptos",
+   "aviso": "está en plural y tiene un solo destino"
+  }
+ ],
+ "destinos_quitados_en_prueba": 890,
+ "detectados": 890
+}

@@ -1,0 +1,1605 @@
+{
+ "raices": [
+  "derog",
+  "abrog"
+ ],
+ "citas": [
+  {
+   "cita": "C0180",
+   "origen": "CPEUM.art73.frIII.num7.p1",
+   "fragmento": "fracción anterior",
+   "palabra": null,
+   "anuncia_lista": false,
+   "destinos": [
+    {
+     "remision": "R0228",
+     "ruta": "fracción (anterior)",
+     "candidatos": [
+      "CPEUM.art73.frII",
+      "CPEUM.art73.frIII.num6"
+     ],
+     "historia": {
+      "estado": "derogado",
+      "nodo": "CPEUM.art73.frII",
+      "derogado_el": "1974-10-08",
+      "relacion": null,
+      "notas": [
+       "Fracción derogada DOF 08-10-1974"
+      ]
+     },
+     "este_decreto": null
+    }
+   ]
+  },
+  {
+   "cita": "C0229",
+   "origen": "CPEUM.art79.p7",
+   "fragmento": "fracciones I, II, IV, V y VI del artículo 95 de esta Constitución",
+   "palabra": null,
+   "anuncia_lista": false,
+   "destinos": [
+    {
+     "remision": "R0280",
+     "ruta": "artículo 95, fracción II",
+     "candidatos": [
+      "CPEUM.art95.frII"
+     ],
+     "historia": {
+      "estado": "derogado",
+      "nodo": "CPEUM.art95.frII",
+      "derogado_el": "2024-09-15",
+      "relacion": null,
+      "notas": [
+       "Fracción reformada DOF 15-12-1934, 31-12-1994. Derogada DOF 15-09-2024"
+      ]
+     },
+     "este_decreto": null
+    }
+   ]
+  },
+  {
+   "cita": "C0316",
+   "origen": "CPEUM.art107.p1",
+   "fragmento": "bases siguientes",
+   "palabra": null,
+   "anuncia_lista": true,
+   "destinos": [
+    {
+     "remision": "R0406",
+     "ruta": "fracción (siguiente)",
+     "candidatos": [
+      "CPEUM.art107.frXIV"
+     ],
+     "historia": {
+      "estado": "derogado",
+      "nodo": "CPEUM.art107.frXIV",
+      "derogado_el": "2011-06-06",
+      "relacion": null,
+      "notas": [
+       "Fracción reformada DOF 25-10-1967, 17-02-1975. Derogada DOF 06-06-2011"
+      ]
+     },
+     "este_decreto": null
+    },
+    {
+     "remision": "R0410",
+     "ruta": "fracción (siguiente)",
+     "candidatos": [
+      "CPEUM.art107.frXVIII"
+     ],
+     "historia": {
+      "estado": "derogado",
+      "nodo": "CPEUM.art107.frXVIII",
+      "derogado_el": "1993-09-03",
+      "relacion": null,
+      "notas": [
+       "Fracción derogada DOF 03-09-1993"
+      ]
+     },
+     "este_decreto": null
+    }
+   ]
+  },
+  {
+   "cita": "C0355",
+   "origen": "CPEUM.art115.p1",
+   "fragmento": "bases siguientes",
+   "palabra": null,
+   "anuncia_lista": true,
+   "destinos": [
+    {
+     "remision": "R0471",
+     "ruta": "fracción (siguiente)",
+     "candidatos": [
+      "CPEUM.art115.frIX"
+     ],
+     "historia": {
+      "estado": "derogado",
+      "nodo": "CPEUM.art115.frIX",
+      "derogado_el": "1987-03-17",
+      "relacion": null,
+      "notas": [
+       "Fracción derogada DOF 17-03-1987"
+      ]
+     },
+     "este_decreto": null
+    },
+    {
+     "remision": "R0472",
+     "ruta": "fracción (siguiente)",
+     "candidatos": [
+      "CPEUM.art115.frX"
+     ],
+     "historia": {
+      "estado": "derogado",
+      "nodo": "CPEUM.art115.frX",
+      "derogado_el": "1987-03-17",
+      "relacion": null,
+      "notas": [
+       "Fracción derogada DOF 17-03-1987"
+      ]
+     },
+     "este_decreto": null
+    }
+   ]
+  },
+  {
+   "cita": "C0409",
+   "origen": "CPEUM.art122.apA.frIV.p3",
+   "fragmento": "fracciones I a V del artículo 95 de esta Constitución",
+   "palabra": null,
+   "anuncia_lista": false,
+   "destinos": [
+    {
+     "remision": "R0548",
+     "ruta": "artículo 95, fracción II",
+     "candidatos": [
+      "CPEUM.art95.frII"
+     ],
+     "historia": {
+      "estado": "derogado",
+      "nodo": "CPEUM.art95.frII",
+      "derogado_el": "2024-09-15",
+      "relacion": null,
+      "notas": [
+       "Fracción reformada DOF 15-12-1934, 31-12-1994. Derogada DOF 15-09-2024"
+      ]
+     },
+     "este_decreto": null
+    }
+   ]
+  },
+  {
+   "cita": "C0468",
+   "origen": "CPEUM.art134.p2",
+   "fragmento": "artículos 26, Apartado C, 74, fracción VI y 79 de esta Constitución",
+   "palabra": null,
+   "anuncia_lista": false,
+   "destinos": [
+    {
+     "remision": "R0624",
+     "ruta": "artículo 26, apartado C",
+     "candidatos": [
+      "CPEUM.art26.apC"
+     ],
+     "historia": {
+      "estado": "derogado",
+      "nodo": "CPEUM.art26.apC",
+      "derogado_el": "2024-12-20",
+      "relacion": null,
+      "notas": [
+       "Apartado adicionado DOF 10-02-2014. Derogado DOF 20-12-2024"
+      ]
+     },
+     "este_decreto": null
+    }
+   ]
+  },
+  {
+   "cita": "C0496",
+   "origen": "CPEUM.dec1993-10-25.tr2.p1",
+   "fragmento": "fracción VI del artículo 73 de esta Constitución",
+   "palabra": null,
+   "anuncia_lista": false,
+   "destinos": [
+    {
+     "remision": "R0669",
+     "ruta": "artículo 73, fracción VI",
+     "candidatos": [
+      "CPEUM.art73.frVI"
+     ],
+     "historia": {
+      "estado": "derogado",
+      "nodo": "CPEUM.art73.frVI",
+      "derogado_el": "1996-08-22",
+      "relacion": "se derogó después de escrita la cita",
+      "notas": [
+       "Fracción reformada DOF 20-08-1928 (2 reformas), 15-12-1934, 14-12-1940, 21-09-1944, 19-02-1951. Fe de erratas DOF 14-03-1951. Reformada DOF 08-10-1974, 06-12-1977, 28-12-1982, 10-08-1987, 06-04-1990, 25-10-1993. Derogada DOF 22-08-1996"
+      ]
+     },
+     "este_decreto": null
+    }
+   ]
+  },
+  {
+   "cita": "C0497",
+   "origen": "CPEUM.dec1993-10-25.tr5.p1",
+   "fragmento": "fracción VI del artículo 73 de esta Constitución",
+   "palabra": null,
+   "anuncia_lista": false,
+   "destinos": [
+    {
+     "remision": "R0670",
+     "ruta": "artículo 73, fracción VI",
+     "candidatos": [
+      "CPEUM.art73.frVI"
+     ],
+     "historia": {
+      "estado": "derogado",
+      "nodo": "CPEUM.art73.frVI",
+      "derogado_el": "1996-08-22",
+      "relacion": "se derogó después de escrita la cita",
+      "notas": [
+       "Fracción reformada DOF 20-08-1928 (2 reformas), 15-12-1934, 14-12-1940, 21-09-1944, 19-02-1951. Fe de erratas DOF 14-03-1951. Reformada DOF 08-10-1974, 06-12-1977, 28-12-1982, 10-08-1987, 06-04-1990, 25-10-1993. Derogada DOF 22-08-1996"
+      ]
+     },
+     "este_decreto": null
+    }
+   ]
+  },
+  {
+   "cita": "C0527",
+   "origen": "CPEUM.dec1996-08-22.tr4.p1",
+   "fragmento": "segundo párrafo del Artículo Tercero de los Artículos Transitorios del Decreto",
+   "palabra": "expresa",
+   "anuncia_lista": false,
+   "destinos": [
+    {
+     "remision": "R0718",
+     "ruta": "transitorio 3, párrafo 2",
+     "candidatos": [],
+     "historia": null,
+     "este_decreto": null
+    }
+   ]
+  },
+  {
+   "cita": "C0528",
+   "origen": "CPEUM.dec1996-08-22.tr4.p1",
+   "fragmento": "Artículos 41, 54, 56, 60, 63, 74 y 100 de esta Constitución",
+   "palabra": "otra_cosa",
+   "anuncia_lista": false,
+   "destinos": [
+    {
+     "remision": "R0719",
+     "ruta": "artículo 41",
+     "candidatos": [
+      "CPEUM.art41"
+     ],
+     "historia": null,
+     "este_decreto": null
+    },
+    {
+     "remision": "R0720",
+     "ruta": "artículo 54",
+     "candidatos": [
+      "CPEUM.art54"
+     ],
+     "historia": null,
+     "este_decreto": null
+    },
+    {
+     "remision": "R0721",
+     "ruta": "artículo 56",
+     "candidatos": [
+      "CPEUM.art56"
+     ],
+     "historia": null,
+     "este_decreto": null
+    },
+    {
+     "remision": "R0722",
+     "ruta": "artículo 60",
+     "candidatos": [
+      "CPEUM.art60"
+     ],
+     "historia": null,
+     "este_decreto": null
+    },
+    {
+     "remision": "R0723",
+     "ruta": "artículo 63",
+     "candidatos": [
+      "CPEUM.art63"
+     ],
+     "historia": null,
+     "este_decreto": null
+    },
+    {
+     "remision": "R0724",
+     "ruta": "artículo 74",
+     "candidatos": [
+      "CPEUM.art74"
+     ],
+     "historia": null,
+     "este_decreto": null
+    },
+    {
+     "remision": "R0725",
+     "ruta": "artículo 100",
+     "candidatos": [
+      "CPEUM.art100"
+     ],
+     "historia": null,
+     "este_decreto": null
+    }
+   ]
+  },
+  {
+   "cita": "C0530",
+   "origen": "CPEUM.dec1996-08-22.tr8.p1",
+   "fragmento": "inciso f) de la fracción V del apartado C del artículo 122 de este Decreto",
+   "palabra": null,
+   "anuncia_lista": false,
+   "destinos": [
+    {
+     "remision": "R0727",
+     "ruta": "artículo 122, apartado C, fracción V, inciso F",
+     "candidatos": [],
+     "historia": {
+      "estado": "no existe",
+      "existe_hasta": "CPEUM.art122.apC",
+      "reformas_posteriores": [
+       {
+        "fecha": "2007-11-13",
+        "nodo": "CPEUM.art122"
+       },
+       {
+        "fecha": "2008-05-07",
+        "nodo": "CPEUM.art122"
+       },
+       {
+        "fecha": "2009-08-24",
+        "nodo": "CPEUM.art122"
+       },
+       {
+        "fecha": "2010-04-27",
+        "nodo": "CPEUM.art122"
+       },
+       {
+        "fecha": "2012-08-09",
+        "nodo": "CPEUM.art122"
+       },
+       {
+        "fecha": "2013-12-27",
+        "nodo": "CPEUM.art122"
+       },
+       {
+        "fecha": "2014-02-07",
+        "nodo": "CPEUM.art122"
+       },
+       {
+        "fecha": "2014-02-10",
+        "nodo": "CPEUM.art122"
+       },
+       {
+        "fecha": "2015-05-27",
+        "nodo": "CPEUM.art122"
+       },
+       {
+        "fecha": "2016-01-29",
+        "nodo": "CPEUM.art122"
+       }
+      ],
+      "relacion": "el texto cambió después de escrita la cita"
+     },
+     "este_decreto": null
+    }
+   ]
+  },
+  {
+   "cita": "C0532",
+   "origen": "CPEUM.dec1996-08-22.tr9.p1",
+   "fragmento": "párrafo segundo de la fracción I de la BASE SEGUNDA, del apartado C del artículo 122",
+   "palabra": null,
+   "anuncia_lista": false,
+   "destinos": [
+    {
+     "remision": "R0729",
+     "ruta": "artículo 122, apartado C, base 2, fracción I, párrafo 2",
+     "candidatos": [],
+     "historia": {
+      "estado": "no existe",
+      "existe_hasta": "CPEUM.art122.apC",
+      "reformas_posteriores": [
+       {
+        "fecha": "2007-11-13",
+        "nodo": "CPEUM.art122"
+       },
+       {
+        "fecha": "2008-05-07",
+        "nodo": "CPEUM.art122"
+       },
+       {
+        "fecha": "2009-08-24",
+        "nodo": "CPEUM.art122"
+       },
+       {
+        "fecha": "2010-04-27",
+        "nodo": "CPEUM.art122"
+       },
+       {
+        "fecha": "2012-08-09",
+        "nodo": "CPEUM.art122"
+       },
+       {
+        "fecha": "2013-12-27",
+        "nodo": "CPEUM.art122"
+       },
+       {
+        "fecha": "2014-02-07",
+        "nodo": "CPEUM.art122"
+       },
+       {
+        "fecha": "2014-02-10",
+        "nodo": "CPEUM.art122"
+       },
+       {
+        "fecha": "2015-05-27",
+        "nodo": "CPEUM.art122"
+       },
+       {
+        "fecha": "2016-01-29",
+        "nodo": "CPEUM.art122"
+       }
+      ],
+      "relacion": "el texto cambió después de escrita la cita"
+     },
+     "este_decreto": null
+    }
+   ]
+  },
+  {
+   "cita": "C0533",
+   "origen": "CPEUM.dec1996-08-22.tr10.p1",
+   "fragmento": "fracción II de la BASE TERCERA, del apartado C del artículo 122",
+   "palabra": null,
+   "anuncia_lista": false,
+   "destinos": [
+    {
+     "remision": "R0730",
+     "ruta": "artículo 122, apartado C, base 3, fracción II",
+     "candidatos": [],
+     "historia": {
+      "estado": "no existe",
+      "existe_hasta": "CPEUM.art122.apC",
+      "reformas_posteriores": [
+       {
+        "fecha": "2007-11-13",
+        "nodo": "CPEUM.art122"
+       },
+       {
+        "fecha": "2008-05-07",
+        "nodo": "CPEUM.art122"
+       },
+       {
+        "fecha": "2009-08-24",
+        "nodo": "CPEUM.art122"
+       },
+       {
+        "fecha": "2010-04-27",
+        "nodo": "CPEUM.art122"
+       },
+       {
+        "fecha": "2012-08-09",
+        "nodo": "CPEUM.art122"
+       },
+       {
+        "fecha": "2013-12-27",
+        "nodo": "CPEUM.art122"
+       },
+       {
+        "fecha": "2014-02-07",
+        "nodo": "CPEUM.art122"
+       },
+       {
+        "fecha": "2014-02-10",
+        "nodo": "CPEUM.art122"
+       },
+       {
+        "fecha": "2015-05-27",
+        "nodo": "CPEUM.art122"
+       },
+       {
+        "fecha": "2016-01-29",
+        "nodo": "CPEUM.art122"
+       }
+      ],
+      "relacion": "el texto cambió después de escrita la cita"
+     },
+     "este_decreto": null
+    }
+   ]
+  },
+  {
+   "cita": "C0568",
+   "origen": "CPEUM.dec2007-11-13.tr4.p1",
+   "fragmento": "tercer párrafo de la base V del artículo 41 de esta Constitución",
+   "palabra": null,
+   "anuncia_lista": false,
+   "destinos": [
+    {
+     "remision": "R0779",
+     "ruta": "artículo 41, base V, párrafo 3",
+     "candidatos": [],
+     "historia": {
+      "estado": "no existe",
+      "existe_hasta": "CPEUM.art41.frV",
+      "reformas_posteriores": [
+       {
+        "fecha": "2014-02-10",
+        "nodo": "CPEUM.art41.frV"
+       }
+      ],
+      "relacion": "el texto cambió después de escrita la cita"
+     },
+     "este_decreto": null
+    }
+   ]
+  },
+  {
+   "cita": "C0708",
+   "origen": "CPEUM.dec2014-02-10.tr4.p1",
+   "fragmento": "artículos 35; 41; 54; 55; 99; 105 fracción II inciso f); 110 y 111 por lo que hace a la denominación del Instituto Nacional Electoral, y 116, fracción IV, de esta Constitución",
+   "palabra": "general",
+   "anuncia_lista": false,
+   "destinos": [
+    {
+     "remision": "R0998",
+     "ruta": "artículo 35",
+     "candidatos": [
+      "CPEUM.art35"
+     ],
+     "historia": null,
+     "este_decreto": {
+      "reforma": true
+     }
+    },
+    {
+     "remision": "R0999",
+     "ruta": "artículo 41",
+     "candidatos": [
+      "CPEUM.art41"
+     ],
+     "historia": null,
+     "este_decreto": {
+      "reforma": true,
+      "adiciona": true
+     }
+    },
+    {
+     "remision": "R1000",
+     "ruta": "artículo 54",
+     "candidatos": [
+      "CPEUM.art54"
+     ],
+     "historia": null,
+     "este_decreto": {
+      "reforma": true
+     }
+    },
+    {
+     "remision": "R1001",
+     "ruta": "artículo 55",
+     "candidatos": [
+      "CPEUM.art55"
+     ],
+     "historia": null,
+     "este_decreto": {
+      "reforma": true
+     }
+    },
+    {
+     "remision": "R1002",
+     "ruta": "artículo 99",
+     "candidatos": [
+      "CPEUM.art99"
+     ],
+     "historia": null,
+     "este_decreto": {
+      "reforma": true,
+      "adiciona": true
+     }
+    },
+    {
+     "remision": "R1003",
+     "ruta": "artículo 105, fracción II, inciso F",
+     "candidatos": [
+      "CPEUM.art105.frII.incF"
+     ],
+     "historia": null,
+     "este_decreto": {
+      "reforma": true,
+      "adiciona": true
+     }
+    },
+    {
+     "remision": "R1004",
+     "ruta": "artículo 110",
+     "candidatos": [
+      "CPEUM.art110"
+     ],
+     "historia": null,
+     "este_decreto": {
+      "reforma": true
+     }
+    },
+    {
+     "remision": "R1005",
+     "ruta": "artículo 111",
+     "candidatos": [
+      "CPEUM.art111"
+     ],
+     "historia": null,
+     "este_decreto": {
+      "reforma": true
+     }
+    },
+    {
+     "remision": "R1006",
+     "ruta": "artículo 116, fracción IV",
+     "candidatos": [
+      "CPEUM.art116.frIV"
+     ],
+     "historia": null,
+     "este_decreto": {
+      "reforma": true,
+      "adiciona": true
+     }
+    }
+   ]
+  },
+  {
+   "cita": "C0709",
+   "origen": "CPEUM.dec2014-02-10.tr4.p1",
+   "fragmento": "Transitorio Segundo",
+   "palabra": "otra_cosa",
+   "anuncia_lista": false,
+   "destinos": [
+    {
+     "remision": "R1007",
+     "ruta": "transitorio 2",
+     "candidatos": [
+      "CPEUM.dec2014-02-10.tr2"
+     ],
+     "historia": null,
+     "este_decreto": null
+    }
+   ]
+  },
+  {
+   "cita": "C0710",
+   "origen": "CPEUM.dec2014-02-10.tr4.p1",
+   "fragmento": "transitorio Quinto",
+   "palabra": "otra_cosa",
+   "anuncia_lista": false,
+   "destinos": [
+    {
+     "remision": "R1008",
+     "ruta": "transitorio 5",
+     "candidatos": [
+      "CPEUM.dec2014-02-10.tr5"
+     ],
+     "historia": null,
+     "este_decreto": null
+    }
+   ]
+  },
+  {
+   "cita": "C0727",
+   "origen": "CPEUM.dec2014-02-10.tr12.p1",
+   "fragmento": "artículos 69, párrafo tercero; 74, fracciones III y VII; 76, fracciones II y XI; 89, fracción II, párrafos segundo y tercero, y fracción XVII",
+   "palabra": "general",
+   "anuncia_lista": false,
+   "destinos": [
+    {
+     "remision": "R1025",
+     "ruta": "artículo 69, párrafo 3",
+     "candidatos": [
+      "CPEUM.art69.p3"
+     ],
+     "historia": null,
+     "este_decreto": {
+      "reforma": true,
+      "adiciona": true
+     }
+    },
+    {
+     "remision": "R1026",
+     "ruta": "artículo 74, fracción III",
+     "candidatos": [
+      "CPEUM.art74.frIII"
+     ],
+     "historia": null,
+     "este_decreto": {
+      "reforma": true,
+      "adiciona": true
+     }
+    },
+    {
+     "remision": "R1027",
+     "ruta": "artículo 74, fracción VII",
+     "candidatos": [
+      "CPEUM.art74.frVII"
+     ],
+     "historia": null,
+     "este_decreto": {
+      "reforma": true,
+      "adiciona": true
+     }
+    },
+    {
+     "remision": "R1028",
+     "ruta": "artículo 76, fracción II",
+     "candidatos": [
+      "CPEUM.art76.frII"
+     ],
+     "historia": null,
+     "este_decreto": {
+      "reforma": true,
+      "adiciona": true
+     }
+    },
+    {
+     "remision": "R1029",
+     "ruta": "artículo 76, fracción XI",
+     "candidatos": [
+      "CPEUM.art76.frXI"
+     ],
+     "historia": null,
+     "este_decreto": {
+      "reforma": true,
+      "adiciona": true
+     }
+    },
+    {
+     "remision": "R1030",
+     "ruta": "artículo 89, fracción II, párrafo 2",
+     "candidatos": [
+      "CPEUM.art89.frII.p2"
+     ],
+     "historia": null,
+     "este_decreto": {
+      "reforma": true,
+      "adiciona": true
+     }
+    },
+    {
+     "remision": "R1031",
+     "ruta": "artículo 89, fracción II, párrafo 3",
+     "candidatos": [
+      "CPEUM.art89.frII.p3"
+     ],
+     "historia": null,
+     "este_decreto": {
+      "reforma": true,
+      "adiciona": true
+     }
+    },
+    {
+     "remision": "R1032",
+     "ruta": "artículo 89, fracción XVII",
+     "candidatos": [
+      "CPEUM.art89.frXVII"
+     ],
+     "historia": null,
+     "este_decreto": {
+      "reforma": true,
+      "adiciona": true
+     }
+    }
+   ]
+  },
+  {
+   "cita": "C0731",
+   "origen": "CPEUM.dec2014-02-10.tr16.p1",
+   "fragmento": "artículos 28; 29, párrafo primero; 69, párrafo segundo; 76, fracciones II, por lo que se refiere a la supresión de la ratificación del Procurador General de la República por el Senado y XII; 78, fracción V; 82, fracción VI; 84; 89, fracción IX; 90; 93, párrafo segundo; 95; 102, Apartado A; 105, fracciones II, incisos c) e i) y III; 107; 110 y 111 por lo que se refiere al Fiscal General de la República; 116, fracción IX y 119, párrafo primero de esta Constitución",
+   "palabra": "general",
+   "anuncia_lista": false,
+   "destinos": [
+    {
+     "remision": "R1038",
+     "ruta": "artículo 28",
+     "candidatos": [
+      "CPEUM.art28"
+     ],
+     "historia": null,
+     "este_decreto": {
+      "reforma": true
+     }
+    },
+    {
+     "remision": "R1039",
+     "ruta": "artículo 29, párrafo 1",
+     "candidatos": [
+      "CPEUM.art29.p1"
+     ],
+     "historia": null,
+     "este_decreto": {
+      "reforma": true
+     }
+    },
+    {
+     "remision": "R1040",
+     "ruta": "artículo 69, párrafo 2",
+     "candidatos": [
+      "CPEUM.art69.p2"
+     ],
+     "historia": null,
+     "este_decreto": {
+      "reforma": true,
+      "adiciona": true
+     }
+    },
+    {
+     "remision": "R1041",
+     "ruta": "artículo 76, fracción II",
+     "candidatos": [
+      "CPEUM.art76.frII"
+     ],
+     "historia": null,
+     "este_decreto": {
+      "reforma": true,
+      "adiciona": true
+     }
+    },
+    {
+     "remision": "R1042",
+     "ruta": "artículo 76, fracción XII",
+     "candidatos": [
+      "CPEUM.art76.frXII"
+     ],
+     "historia": {
+      "estado": "derogado",
+      "nodo": "CPEUM.art76.frXII",
+      "derogado_el": "2024-12-20",
+      "relacion": "se derogó después de escrita la cita",
+      "notas": [
+       "Fracción adicionada DOF 07-02-2014. Derogada DOF 20-12-2024"
+      ]
+     },
+     "este_decreto": {
+      "reforma": true,
+      "adiciona": true
+     }
+    },
+    {
+     "remision": "R1043",
+     "ruta": "artículo 78, fracción V",
+     "candidatos": [
+      "CPEUM.art78.frV"
+     ],
+     "historia": {
+      "estado": "derogado",
+      "nodo": "CPEUM.art78.frV",
+      "derogado_el": "2014-02-10",
+      "relacion": "lo derogó este mismo decreto",
+      "notas": [
+       "Fracción derogada DOF 10-02-2014"
+      ]
+     },
+     "este_decreto": {
+      "deroga": "la fracción V del artículo 78, de la Constitución Política de los Estados Unidos Mexicanos, para quedar como sigue: ………"
+     }
+    },
+    {
+     "remision": "R1044",
+     "ruta": "artículo 82, fracción VI",
+     "candidatos": [
+      "CPEUM.art82.frVI"
+     ],
+     "historia": null,
+     "este_decreto": {
+      "reforma": true
+     }
+    },
+    {
+     "remision": "R1045",
+     "ruta": "artículo 84",
+     "candidatos": [
+      "CPEUM.art84"
+     ],
+     "historia": null,
+     "este_decreto": {
+      "reforma": true
+     }
+    },
+    {
+     "remision": "R1046",
+     "ruta": "artículo 89, fracción IX",
+     "candidatos": [
+      "CPEUM.art89.frIX"
+     ],
+     "historia": null,
+     "este_decreto": {
+      "reforma": true,
+      "adiciona": true
+     }
+    },
+    {
+     "remision": "R1047",
+     "ruta": "artículo 90",
+     "candidatos": [
+      "CPEUM.art90"
+     ],
+     "historia": null,
+     "este_decreto": {
+      "adiciona": true
+     }
+    },
+    {
+     "remision": "R1048",
+     "ruta": "artículo 93, párrafo 2",
+     "candidatos": [
+      "CPEUM.art93.p2"
+     ],
+     "historia": null,
+     "este_decreto": {
+      "reforma": true
+     }
+    },
+    {
+     "remision": "R1049",
+     "ruta": "artículo 95",
+     "candidatos": [
+      "CPEUM.art95"
+     ],
+     "historia": null,
+     "este_decreto": {
+      "reforma": true
+     }
+    },
+    {
+     "remision": "R1050",
+     "ruta": "artículo 102, apartado A",
+     "candidatos": [
+      "CPEUM.art102.apA"
+     ],
+     "historia": null,
+     "este_decreto": {
+      "reforma": true
+     }
+    },
+    {
+     "remision": "R1051",
+     "ruta": "artículo 105, fracción II, inciso C",
+     "candidatos": [
+      "CPEUM.art105.frII.incC"
+     ],
+     "historia": null,
+     "este_decreto": {
+      "reforma": true,
+      "adiciona": true
+     }
+    },
+    {
+     "remision": "R1052",
+     "ruta": "artículo 105, fracción II, inciso I",
+     "candidatos": [
+      "CPEUM.art105.frII.incI"
+     ],
+     "historia": null,
+     "este_decreto": {
+      "reforma": true,
+      "adiciona": true
+     }
+    },
+    {
+     "remision": "R1053",
+     "ruta": "artículo 105, fracción III",
+     "candidatos": [
+      "CPEUM.art105.frIII"
+     ],
+     "historia": null,
+     "este_decreto": {
+      "reforma": true,
+      "adiciona": true
+     }
+    },
+    {
+     "remision": "R1054",
+     "ruta": "artículo 107",
+     "candidatos": [
+      "CPEUM.art107"
+     ],
+     "historia": null,
+     "este_decreto": {
+      "reforma": true
+     }
+    },
+    {
+     "remision": "R1055",
+     "ruta": "artículo 110",
+     "candidatos": [
+      "CPEUM.art110"
+     ],
+     "historia": null,
+     "este_decreto": {
+      "reforma": true
+     }
+    },
+    {
+     "remision": "R1056",
+     "ruta": "artículo 111",
+     "candidatos": [
+      "CPEUM.art111"
+     ],
+     "historia": null,
+     "este_decreto": {
+      "reforma": true
+     }
+    },
+    {
+     "remision": "R1057",
+     "ruta": "artículo 116, fracción IX",
+     "candidatos": [
+      "CPEUM.art116.frIX"
+     ],
+     "historia": null,
+     "este_decreto": {
+      "reforma": true,
+      "adiciona": true
+     }
+    },
+    {
+     "remision": "R1058",
+     "ruta": "artículo 119, párrafo 1",
+     "candidatos": [
+      "CPEUM.art119.p1"
+     ],
+     "historia": null,
+     "este_decreto": {
+      "reforma": true
+     }
+    }
+   ]
+  },
+  {
+   "cita": "C0732",
+   "origen": "CPEUM.dec2014-02-10.tr16.p1",
+   "fragmento": "el presente Transitorio",
+   "palabra": "otra_cosa",
+   "anuncia_lista": false,
+   "destinos": [
+    {
+     "remision": "R1059",
+     "ruta": "transitorio (este mismo)",
+     "candidatos": [
+      "CPEUM.dec2014-02-10.tr16"
+     ],
+     "historia": null,
+     "este_decreto": null
+    }
+   ]
+  },
+  {
+   "cita": "C0766",
+   "origen": "CPEUM.dec2015-05-27.tr5.p1",
+   "fragmento": "artículos 79, 108, 109, 113, 114, 116, fracción V y 122, BASE QUINTA",
+   "palabra": "general",
+   "anuncia_lista": false,
+   "destinos": [
+    {
+     "remision": "R1104",
+     "ruta": "artículo 79",
+     "candidatos": [
+      "CPEUM.art79"
+     ],
+     "historia": null,
+     "este_decreto": {
+      "reforma": true,
+      "adiciona": true,
+      "deroga": "el segundo párrafo de la fracción IV, del actual párrafo tercero del artículo 79 de la Constitución Política de los Estados Unidos Mexicanos, para quedar como sigue: ………."
+     }
+    },
+    {
+     "remision": "R1105",
+     "ruta": "artículo 108",
+     "candidatos": [
+      "CPEUM.art108"
+     ],
+     "historia": null,
+     "este_decreto": {
+      "adiciona": true
+     }
+    },
+    {
+     "remision": "R1106",
+     "ruta": "artículo 109",
+     "candidatos": [
+      "CPEUM.art109"
+     ],
+     "historia": null,
+     "este_decreto": {
+      "reforma": true
+     }
+    },
+    {
+     "remision": "R1107",
+     "ruta": "artículo 113",
+     "candidatos": [
+      "CPEUM.art113"
+     ],
+     "historia": null,
+     "este_decreto": {
+      "reforma": true
+     }
+    },
+    {
+     "remision": "R1108",
+     "ruta": "artículo 114",
+     "candidatos": [
+      "CPEUM.art114"
+     ],
+     "historia": null,
+     "este_decreto": {
+      "reforma": true
+     }
+    },
+    {
+     "remision": "R1109",
+     "ruta": "artículo 116, fracción V",
+     "candidatos": [
+      "CPEUM.art116.frV"
+     ],
+     "historia": null,
+     "este_decreto": {
+      "reforma": true,
+      "adiciona": true
+     }
+    },
+    {
+     "remision": "R1110",
+     "ruta": "artículo 122, base 5",
+     "candidatos": [],
+     "historia": {
+      "estado": "no existe",
+      "existe_hasta": "CPEUM.art122",
+      "reformas_posteriores": [
+       {
+        "fecha": "2016-01-29",
+        "nodo": "CPEUM.art122"
+       }
+      ],
+      "relacion": "el texto cambió después de escrita la cita"
+     },
+     "este_decreto": {
+      "reforma": true,
+      "adiciona": true
+     }
+    }
+   ]
+  },
+  {
+   "cita": "C0767",
+   "origen": "CPEUM.dec2015-05-27.tr5.p1",
+   "fragmento": "Transitorio Segundo del presente Decreto",
+   "palabra": "otra_cosa",
+   "anuncia_lista": false,
+   "destinos": [
+    {
+     "remision": "R1111",
+     "ruta": "transitorio 2",
+     "candidatos": [
+      "CPEUM.dec2015-05-27.tr2"
+     ],
+     "historia": null,
+     "este_decreto": null
+    }
+   ]
+  },
+  {
+   "cita": "C0870",
+   "origen": "CPEUM.dec2019-03-26.tr4.frI.num2.p1",
+   "fragmento": "inciso b) del párrafo décimo del artículo 21 constitucional",
+   "palabra": null,
+   "anuncia_lista": false,
+   "destinos": [
+    {
+     "remision": "R1242",
+     "ruta": "artículo 21, párrafo 10, inciso B",
+     "candidatos": [],
+     "historia": {
+      "estado": "no existe",
+      "existe_hasta": "CPEUM.art21.p10",
+      "reformas_posteriores": [
+       {
+        "fecha": "2024-09-30",
+        "nodo": "CPEUM.art21.p1"
+       },
+       {
+        "fecha": "2024-09-30",
+        "nodo": "CPEUM.art21.p10"
+       },
+       {
+        "fecha": "2024-09-30",
+        "nodo": "CPEUM.art21.p11"
+       },
+       {
+        "fecha": "2024-09-30",
+        "nodo": "CPEUM.art21.p12"
+       },
+       {
+        "fecha": "2024-09-30",
+        "nodo": "CPEUM.art21.p13"
+       },
+       {
+        "fecha": "2024-11-15",
+        "nodo": "CPEUM.art21.p9"
+       },
+       {
+        "fecha": "2024-12-31",
+        "nodo": "CPEUM.art21.p1"
+       },
+       {
+        "fecha": "2024-12-31",
+        "nodo": "CPEUM.art21.p13"
+       }
+      ],
+      "relacion": "el texto cambió después de escrita la cita"
+     },
+     "este_decreto": null
+    }
+   ]
+  },
+  {
+   "cita": "C0896",
+   "origen": "CPEUM.dec2019-05-15.tr5.p1",
+   "fragmento": "fracción IX del artículo 3o. de la Constitución Política de los Estados Unidos Mexicanos",
+   "palabra": null,
+   "anuncia_lista": false,
+   "destinos": [
+    {
+     "remision": "R1268",
+     "ruta": "artículo 3, fracción IX",
+     "candidatos": [
+      "CPEUM.art3.frIX"
+     ],
+     "historia": {
+      "estado": "derogado",
+      "nodo": "CPEUM.art3.frIX",
+      "derogado_el": "2024-12-20",
+      "relacion": "se derogó después de escrita la cita",
+      "notas": [
+       "Fracción adicionada DOF 26-02-2013. Reformada DOF 15-05-2019. Derogada DOF 20-12-2024"
+      ]
+     },
+     "este_decreto": null
+    }
+   ]
+  },
+  {
+   "cita": "C0899",
+   "origen": "CPEUM.dec2019-05-15.tr9.p1",
+   "fragmento": "fracción IX del artículo 3o. de la Constitución Política de los Estados Unidos Mexicanos",
+   "palabra": null,
+   "anuncia_lista": false,
+   "destinos": [
+    {
+     "remision": "R1271",
+     "ruta": "artículo 3, fracción IX",
+     "candidatos": [
+      "CPEUM.art3.frIX"
+     ],
+     "historia": {
+      "estado": "derogado",
+      "nodo": "CPEUM.art3.frIX",
+      "derogado_el": "2024-12-20",
+      "relacion": "se derogó después de escrita la cita",
+      "notas": [
+       "Fracción adicionada DOF 26-02-2013. Reformada DOF 15-05-2019. Derogada DOF 20-12-2024"
+      ]
+     },
+     "este_decreto": null
+    }
+   ]
+  },
+  {
+   "cita": "C0900",
+   "origen": "CPEUM.dec2019-05-15.tr10.p1",
+   "fragmento": "artículo 3o., fracción IX, de la Constitución Política de los Estados Unidos Mexicanos",
+   "palabra": null,
+   "anuncia_lista": false,
+   "destinos": [
+    {
+     "remision": "R1272",
+     "ruta": "artículo 3, fracción IX",
+     "candidatos": [
+      "CPEUM.art3.frIX"
+     ],
+     "historia": {
+      "estado": "derogado",
+      "nodo": "CPEUM.art3.frIX",
+      "derogado_el": "2024-12-20",
+      "relacion": "se derogó después de escrita la cita",
+      "notas": [
+       "Fracción adicionada DOF 26-02-2013. Reformada DOF 15-05-2019. Derogada DOF 20-12-2024"
+      ]
+     },
+     "este_decreto": null
+    }
+   ]
+  },
+  {
+   "cita": "C0970",
+   "origen": "CPEUM.dec2024-12-20.tr6.p2",
+   "fragmento": "artículo 3o., fracción IX",
+   "palabra": "expresa",
+   "anuncia_lista": false,
+   "destinos": [
+    {
+     "remision": "R1355",
+     "ruta": "artículo 3, fracción IX",
+     "candidatos": [
+      "CPEUM.art3.frIX"
+     ],
+     "historia": {
+      "estado": "derogado",
+      "nodo": "CPEUM.art3.frIX",
+      "derogado_el": "2024-12-20",
+      "relacion": "lo derogó este mismo decreto",
+      "notas": [
+       "Fracción adicionada DOF 26-02-2013. Reformada DOF 15-05-2019. Derogada DOF 20-12-2024"
+      ]
+     },
+     "este_decreto": null
+    }
+   ]
+  },
+  {
+   "cita": "C1259",
+   "origen": "LAmp.dec2013-04-02.tr2.p1",
+   "fragmento": "Artículos 103 y 107 de la Constitución Política de los Estados Unidos Mexicanos",
+   "palabra": "otra_cosa",
+   "anuncia_lista": false,
+   "destinos": [
+    {
+     "remision": "R1765",
+     "ruta": "artículo 103",
+     "candidatos": [
+      "CPEUM.art103"
+     ],
+     "historia": null,
+     "este_decreto": null
+    },
+    {
+     "remision": "R1766",
+     "ruta": "artículo 107",
+     "candidatos": [
+      "CPEUM.art107"
+     ],
+     "historia": null,
+     "este_decreto": null
+    }
+   ]
+  },
+  {
+   "cita": "C1272",
+   "origen": "LAmp.dec2013-04-02.tr11.p2",
+   "fragmento": "artículos 41 Bis y Bis 1 del presente decreto",
+   "palabra": null,
+   "anuncia_lista": false,
+   "destinos": [
+    {
+     "remision": "R1780",
+     "ruta": "artículo 41 Bis",
+     "candidatos": [],
+     "historia": {
+      "estado": "no existe",
+      "existe_hasta": null,
+      "reformas_posteriores": [],
+      "relacion": "la fuente no trae nota que lo explique"
+     },
+     "este_decreto": null
+    },
+    {
+     "remision": "R1781",
+     "ruta": "artículo 41 Bis 1",
+     "candidatos": [],
+     "historia": {
+      "estado": "no existe",
+      "existe_hasta": null,
+      "reformas_posteriores": [],
+      "relacion": "la fuente no trae nota que lo explique"
+     },
+     "este_decreto": null
+    }
+   ]
+  },
+  {
+   "cita": "C1361",
+   "origen": "LAmp.dec2014-07-14.tr19.p9",
+   "fragmento": "al presente transitorio",
+   "palabra": "otra_cosa",
+   "anuncia_lista": false,
+   "destinos": [
+    {
+     "remision": "R1982",
+     "ruta": "transitorio (este mismo)",
+     "candidatos": [
+      "LAmp.dec2014-07-14.tr19"
+     ],
+     "historia": null,
+     "este_decreto": null
+    }
+   ]
+  },
+  {
+   "cita": "C1373",
+   "origen": "LAmp.dec2014-07-14.tr24.p1",
+   "fragmento": "artículos Décimo Quinto, Décimo Sexto y Décimo Séptimo transitorios del Decreto",
+   "palabra": "otra_cosa",
+   "anuncia_lista": false,
+   "destinos": [
+    {
+     "remision": "R2001",
+     "ruta": "transitorio 15",
+     "candidatos": [
+      "CPEUM.dec2013-06-11.tr15"
+     ],
+     "historia": null,
+     "este_decreto": null
+    },
+    {
+     "remision": "R2002",
+     "ruta": "transitorio 16",
+     "candidatos": [
+      "CPEUM.dec2013-06-11.tr16"
+     ],
+     "historia": null,
+     "este_decreto": null
+    },
+    {
+     "remision": "R2003",
+     "ruta": "transitorio 17",
+     "candidatos": [
+      "CPEUM.dec2013-06-11.tr17"
+     ],
+     "historia": null,
+     "este_decreto": null
+    }
+   ]
+  },
+  {
+   "cita": "C1374",
+   "origen": "LAmp.dec2014-07-14.tr24.p1",
+   "fragmento": "artículos 6o., 7o., 27, 28, 73, 78, 94 y 105 de la Constitución Política de los Estados Unidos Mexicanos",
+   "palabra": "otra_cosa",
+   "anuncia_lista": false,
+   "destinos": [
+    {
+     "remision": "R2004",
+     "ruta": "artículo 6",
+     "candidatos": [
+      "CPEUM.art6"
+     ],
+     "historia": null,
+     "este_decreto": null
+    },
+    {
+     "remision": "R2005",
+     "ruta": "artículo 7",
+     "candidatos": [
+      "CPEUM.art7"
+     ],
+     "historia": null,
+     "este_decreto": null
+    },
+    {
+     "remision": "R2006",
+     "ruta": "artículo 27",
+     "candidatos": [
+      "CPEUM.art27"
+     ],
+     "historia": null,
+     "este_decreto": null
+    },
+    {
+     "remision": "R2007",
+     "ruta": "artículo 28",
+     "candidatos": [
+      "CPEUM.art28"
+     ],
+     "historia": null,
+     "este_decreto": null
+    },
+    {
+     "remision": "R2008",
+     "ruta": "artículo 73",
+     "candidatos": [
+      "CPEUM.art73"
+     ],
+     "historia": null,
+     "este_decreto": null
+    },
+    {
+     "remision": "R2009",
+     "ruta": "artículo 78",
+     "candidatos": [
+      "CPEUM.art78"
+     ],
+     "historia": null,
+     "este_decreto": null
+    },
+    {
+     "remision": "R2010",
+     "ruta": "artículo 94",
+     "candidatos": [
+      "CPEUM.art94"
+     ],
+     "historia": null,
+     "este_decreto": null
+    },
+    {
+     "remision": "R2011",
+     "ruta": "artículo 105",
+     "candidatos": [
+      "CPEUM.art105"
+     ],
+     "historia": null,
+     "este_decreto": null
+    }
+   ]
+  },
+  {
+   "cita": "C1375",
+   "origen": "LAmp.dec2014-07-14.tr24.p1",
+   "fragmento": "último párrafo del artículo 14 de la Ley de Ingresos de la Federación para el Ejercicio Fiscal",
+   "palabra": "expresa",
+   "anuncia_lista": false,
+   "destinos": [
+    {
+     "remision": "R2012",
+     "ruta": "artículo 14, párrafo -1",
+     "candidatos": [],
+     "historia": null,
+     "este_decreto": null
+    }
+   ]
+  },
+  {
+   "cita": "C1422",
+   "origen": "LAmp.dec2018-06-15.tr2.p1",
+   "fragmento": "tercer párrafo del Artículo Séptimo Transitorio del “Decreto",
+   "palabra": "otra_cosa",
+   "anuncia_lista": false,
+   "destinos": [
+    {
+     "remision": "R2106",
+     "ruta": "transitorio 7, párrafo 3",
+     "candidatos": [
+      "LAmp.dec2014-07-14.tr7.p3"
+     ],
+     "historia": null,
+     "este_decreto": null
+    }
+   ]
+  },
+  {
+   "cita": "C1431",
+   "origen": "LAmp.dec2021-05-20.tr10.p2",
+   "fragmento": "artículo Noveno transitorio de la Ley Orgánica de la Fiscalía General de la República",
+   "palabra": "expresa",
+   "anuncia_lista": false,
+   "destinos": [
+    {
+     "remision": "R2115",
+     "ruta": "transitorio 9",
+     "candidatos": [],
+     "historia": null,
+     "este_decreto": null
+    }
+   ]
+  }
+ ]
+}

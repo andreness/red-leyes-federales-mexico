@@ -1,0 +1,10 @@
+{
+ "_uso": "Cambia un valor y vuelve a ejecutar scripts/e3_remisiones.py. 'toda_la_lista' llega hasta el principio o el final de la misma lista, sin salir de ella. 'contiguos' toma solo los más cercanos. 'indeterminado' no elige: anota los más cercanos como destinos posibles y la cita queda ambigua.",
+ "plural_anterior_sin_numero": "toda_la_lista",
+ "plural_siguiente_sin_numero": "toda_la_lista",
+ "articulos_en_plural_sin_numero": "indeterminado",
+ "cuantos_contiguos": 2,
+ "avisos_revisados": {
+  "LAmp.dec2014-07-14.tr20.p1: dichos preceptos": "Remite al artículo 131 de otra ley «y demás que resulten aplicables»: la fuente no dice cuáles son los demás."
+ }
+}

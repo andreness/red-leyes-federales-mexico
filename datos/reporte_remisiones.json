@@ -1,0 +1,1059 @@
+{
+ "descartes": [
+  {
+   "origen": "CPEUM.art3.p3",
+   "texto": "Párrafo tercero. Se deroga.",
+   "motivo": "rótulo de texto derogado"
+  },
+  {
+   "origen": "CPEUM.art134.p8",
+   "texto": "ponsables del cumplimiento de estas bases en los términos del",
+   "motivo": "plural genérico"
+  }
+ ],
+ "sin_cubrir": [
+  {
+   "origen": "CPEUM.art2.apA.frVI.p1",
+   "palabra": "base",
+   "contexto": "cer la composición pluricultural de la Nación con base en sus culturas, lenguas y métodos de enseñanza y aprendiza"
+  },
+  {
+   "origen": "CPEUM.art2.apA.frXI.p1",
+   "palabra": "preceptos",
+   "contexto": "os y especificidades culturales con respeto a los preceptos de esta Constitución."
+  },
+  {
+   "origen": "CPEUM.art2.apA.frXII.p1",
+   "palabra": "base",
+   "contexto": "Ejercer su derecho al desarrollo integral con base en sus formas de organización económica, social y cultural,"
+  },
+  {
+   "origen": "CPEUM.art2.apD.p5",
+   "palabra": "bases",
+   "contexto": "yes de las entidades federativas establecerán las bases y mecanismos para asegurar la efectiva observancia de todo "
+  },
+  {
+   "origen": "CPEUM.art3.p3",
+   "palabra": "Párrafo",
+   "contexto": "Párrafo tercero. Se deroga."
+  },
+  {
+   "origen": "CPEUM.art3.frII.incF.p1",
+   "palabra": "base",
+   "contexto": "ircunstancias y necesidades de los educandos. Con base en el principio de accesibilidad se realizarán ajustes razo"
+  },
+  {
+   "origen": "CPEUM.art3.frV.p1",
+   "palabra": "bases",
+   "contexto": " recursos y estímulos suficientes, conforme a las bases de coordinación, vinculación y participación que establezca"
+  },
+  {
+   "origen": "CPEUM.art4.p3",
+   "palabra": "base",
+   "contexto": " nacional, alimento básico del pueblo de México y base de la existencia de los pueblos indígenas y afromexicanos. "
+  },
+  {
+   "origen": "CPEUM.art4.p4",
+   "palabra": "bases",
+   "contexto": " a la protección de la salud. La Ley definirá las bases y modalidades para el acceso a los servicios de salud y est"
+  },
+  {
+   "origen": "CPEUM.art4.p8",
+   "palabra": "bases",
+   "contexto": "do garantizará este derecho y la ley definirá las bases, apoyos y modalidades para el acceso y uso equitativo y sus"
+  },
+  {
+   "origen": "CPEUM.art4.p23",
+   "palabra": "bases",
+   "contexto": " adolescentes, niñas y niños. La ley definirá las bases y modalidades para garantizar su realización de conformidad"
+  },
+  {
+   "origen": "CPEUM.art6.apA.p1",
+   "palabra": "bases",
+   "contexto": "ncias, se regirán por los siguientes principios y bases:"
+  },
+  {
+   "origen": "CPEUM.art6.apA.frVIII.p1",
+   "palabra": "bases",
+   "contexto": "sonales. Las leyes en la materia determinarán las bases, principios generales y procedimientos del ejercicio de est"
+  },
+  {
+   "origen": "CPEUM.art6.apA.frVIII.p2",
+   "palabra": "bases",
+   "contexto": "a por el Congreso de la Unión para establecer las bases, principios generales y procedimientos del ejercicio de est"
+  },
+  {
+   "origen": "CPEUM.art18.p2",
+   "palabra": "base",
+   "contexto": "El sistema penitenciario se organizará sobre la base del respeto a los derechos humanos, del trabajo, la capacit"
+  },
+  {
+   "origen": "CPEUM.art18.p7",
+   "palabra": "base",
+   "contexto": " a la República para que cumplan sus condenas con base en los sistemas de reinserción social previstos en este art"
+  },
+  {
+   "origen": "CPEUM.art21.incB.p1",
+   "palabra": "bases",
+   "contexto": "nforme a la ley. El sistema contendrá también las bases de datos criminalísticos y de personal para las institucion"
+  },
+  {
+   "origen": "CPEUM.art21.incF.p1",
+   "palabra": "bases",
+   "contexto": "Secretariado Ejecutivo, el cual podrá ampliar las bases, emitir acuerdos y lineamientos, así como realizar las acci"
+  },
+  {
+   "origen": "CPEUM.art26.apA.p3",
+   "palabra": "bases",
+   "contexto": "anos responsables del proceso de planeación y las bases para que el Ejecutivo Federal coordine mediante convenios c"
+  },
+  {
+   "origen": "CPEUM.art26.apB.p5",
+   "palabra": "bases",
+   "contexto": "La ley establecerá las bases de organización y funcionamiento del Sistema Nacional de In"
+  },
+  {
+   "origen": "CPEUM.art26.apB.p7",
+   "palabra": "base",
+   "contexto": "que será utilizada como unidad de cuenta, índice, base, medida o referencia para determinar la cuantía del pago de"
+  },
+  {
+   "origen": "CPEUM.art27.p9",
+   "palabra": "base",
+   "contexto": " millas náuticas, medidas a partir de la línea de base desde la cual se mide el mar territorial. En aquellos casos"
+  },
+  {
+   "origen": "CPEUM.art27.frXVII.p3",
+   "palabra": "base",
+   "contexto": "nando los bienes que deben constituirlo, sobre la base de que será inalienable y no estará sujeto a embargo ni a g"
+  },
+  {
+   "origen": "CPEUM.art27.frXIX.p1",
+   "palabra": "base",
+   "contexto": "Con base en esta Constitución, el Estado dispondrá las medidas para "
+  },
+  {
+   "origen": "CPEUM.art28.p2",
+   "palabra": "artículos",
+   "contexto": "entración o acaparamiento en una o pocas manos de artículos de consumo necesario y que tenga por objeto obtener el alza"
+  },
+  {
+   "origen": "CPEUM.art28.p3",
+   "palabra": "bases",
+   "contexto": "Las leyes fijarán bases para que se señalen precios máximos a los artículos, materi"
+  },
+  {
+   "origen": "CPEUM.art28.p3",
+   "palabra": "artículos",
+   "contexto": "n bases para que se señalen precios máximos a los artículos, materias o productos que se consideren necesarios para la "
+  },
+  {
+   "origen": "CPEUM.art28.p3",
+   "palabra": "artículos",
+   "contexto": "ades a la organización de la distribución de esos artículos, materias o productos, a fin de evitar que intermediaciones"
+  },
+  {
+   "origen": "CPEUM.art28.p10",
+   "palabra": "artículos",
+   "contexto": "za de la región en que se produzcan o que no sean artículos de primera necesidad, siempre que dichas asociaciones estén"
+  },
+  {
+   "origen": "CPEUM.art41.frV.apA.p2",
+   "palabra": "base",
+   "contexto": "ciones de la ley electoral y del Estatuto que con base en ella apruebe el Consejo General, regirán las relaciones "
+  },
+  {
+   "origen": "CPEUM.art72.apE.p1",
+   "palabra": "artículos",
+   "contexto": "iciones, sin poder alterarse en manera alguna los artículos aprobados. Si las adiciones o reformas hechas por la Cámara"
+  },
+  {
+   "origen": "CPEUM.art72.apE.p1",
+   "palabra": "artículos",
+   "contexto": "ntes, que se expida la ley o decreto sólo con los artículos aprobados, y que se reserven los adicionados o reformados p"
+  },
+  {
+   "origen": "CPEUM.art73.frIII.num1.p1",
+   "palabra": "fracción",
+   "contexto": "Que la fracción o fracciones que pidan erigirse en Estados, cuenten con una"
+  },
+  {
+   "origen": "CPEUM.art73.frIII.num1.p1",
+   "palabra": "fracciones",
+   "contexto": "Que la fracción o fracciones que pidan erigirse en Estados, cuenten con una población de"
+  },
+  {
+   "origen": "CPEUM.art73.frVIII.num1.p1",
+   "palabra": "bases",
+   "contexto": "Dar bases sobre las cuales el Ejecutivo pueda celebrar empréstitos y "
+  },
+  {
+   "origen": "CPEUM.art73.frVIII.num2.p1",
+   "palabra": "bases",
+   "contexto": "as entidades de su sector público, conforme a las bases de la ley correspondiente. El Ejecutivo Federal informará a"
+  },
+  {
+   "origen": "CPEUM.art73.frVIII.num3.p1",
+   "palabra": "bases",
+   "contexto": "Establecer en las leyes las bases generales, para que los Estados, el Distrito Federal y los "
+  },
+  {
+   "origen": "CPEUM.art73.frXXIII.p1",
+   "palabra": "bases",
+   "contexto": "n respeto a los derechos humanos, establezcan las bases de coordinación entre la Federación, las entidades federati"
+  },
+  {
+   "origen": "CPEUM.art73.frXXIV.p1",
+   "palabra": "bases",
+   "contexto": "mo para expedir la ley general que establezca las bases de coordinación del Sistema Nacional Anticorrupción a que s"
+  },
+  {
+   "origen": "CPEUM.art73.frXXIX-A.p1",
+   "palabra": "bases",
+   "contexto": "ir la ley general que establezca los principios y bases en materia de mecanismos alternativos de solución de contro"
+  },
+  {
+   "origen": "CPEUM.art73.frXXIX-F.p1",
+   "palabra": "bases",
+   "contexto": "e ciencia, tecnología e innovación, estableciendo bases generales de coordinación entre la Federación, las entidade"
+  },
+  {
+   "origen": "CPEUM.art73.frXXIX-I.p1",
+   "palabra": "bases",
+   "contexto": "Para expedir leyes que establezcan las bases sobre las cuales la Federación, las entidades federativas, "
+  },
+  {
+   "origen": "CPEUM.art73.frXXIX-K.p1",
+   "palabra": "bases",
+   "contexto": "ir leyes en materia de turismo, estableciendo las bases generales de coordinación de las facultades concurrentes en"
+  },
+  {
+   "origen": "CPEUM.art73.frXXIX-N.p1",
+   "palabra": "bases",
+   "contexto": "edades cooperativas. Estas leyes establecerán las bases para la concurrencia en materia de fomento y desarrollo sus"
+  },
+  {
+   "origen": "CPEUM.art73.frXXIX-Ñ.p1",
+   "palabra": "bases",
+   "contexto": "Para expedir leyes que establezcan las bases sobre las cuales la Federación, las entidades federativas, "
+  },
+  {
+   "origen": "CPEUM.art73.frXXIX-S.p1",
+   "palabra": "bases",
+   "contexto": "s reglamentarias que desarrollen los principios y bases en materia de transparencia gubernamental, acceso a la info"
+  },
+  {
+   "origen": "CPEUM.art73.frXXIX-T.p1",
+   "palabra": "bases",
+   "contexto": "itoriales de la Ciudad de México, y determine las bases de organización y funcionamiento del Sistema Nacional de Ar"
+  },
+  {
+   "origen": "CPEUM.art73.frXXIX-U.p1",
+   "palabra": "bases",
+   "contexto": "ectorales, y procesos electorales, conforme a las bases previstas en esta Constitución."
+  },
+  {
+   "origen": "CPEUM.art73.frXXIX-W.p1",
+   "palabra": "base",
+   "contexto": "os Estados, Municipios y el Distrito Federal, con base en el principio establecido en el párrafo segundo del artíc"
+  },
+  {
+   "origen": "CPEUM.art73.frXXIX-Z.p1",
+   "palabra": "bases",
+   "contexto": "ir la ley general que establezca los principios y bases a los que deberán sujetarse los órdenes de gobierno, en el "
+  },
+  {
+   "origen": "CPEUM.art74.frVI.p4",
+   "palabra": "base",
+   "contexto": "ubre del año siguiente al de su presentación, con base en el análisis de su contenido y en las conclusiones técnic"
+  },
+  {
+   "origen": "CPEUM.art75.p2",
+   "palabra": "bases",
+   "contexto": "todo caso, dicho señalamiento deberá respetar las bases previstas en el artículo 127 de esta Constitución y en las "
+  },
+  {
+   "origen": "CPEUM.art76.frI.p1",
+   "palabra": "base",
+   "contexto": " por la persona titular del Ejecutivo Federal con base en los informes anuales que las personas titulares de la Pr"
+  },
+  {
+   "origen": "CPEUM.art79.frII.p1",
+   "palabra": "apartado",
+   "contexto": "luirán como mínimo el dictamen de su revisión, un apartado específico con las observaciones de la Auditoría Superior d"
+  },
+  {
+   "origen": "CPEUM.art90.p1",
+   "palabra": "bases",
+   "contexto": "cargo de las Secretarías de Estado y definirá las bases generales de creación de las entidades paraestatales y la i"
+  },
+  {
+   "origen": "CPEUM.art94.p2",
+   "palabra": "bases",
+   "contexto": "ina Judicial, en los términos que, conforme a las bases que señala esta Constitución, establezcan las leyes."
+  },
+  {
+   "origen": "CPEUM.art94.p5",
+   "palabra": "bases",
+   "contexto": "enerales correspondientes, de conformidad con las bases que esta Constitución establece."
+  },
+  {
+   "origen": "CPEUM.art94.p8",
+   "palabra": "bases",
+   "contexto": "uezas y los Jueces de Distrito, se regirá por las bases previstas en el artículo 96 de esta Constitución."
+  },
+  {
+   "origen": "CPEUM.art99.p7",
+   "palabra": "precepto",
+   "contexto": "acto o resolución o sobre la interpretación de un precepto de esta Constitución, y dicho criterio pueda ser contradict"
+  },
+  {
+   "origen": "CPEUM.art99.p11",
+   "palabra": "bases",
+   "contexto": "por la ciudadanía a nivel nacional conforme a las bases y al procedimiento previsto en el artículo 96 de esta Const"
+  },
+  {
+   "origen": "CPEUM.art100.p16",
+   "palabra": "bases",
+   "contexto": "La ley establecerá las bases para la formación, evaluación, certificación y actualizació"
+  },
+  {
+   "origen": "CPEUM.art102.apA.frIII.p1",
+   "palabra": "base",
+   "contexto": "El Senado, con base en la terna y previa comparecencia de las personas propuest"
+  },
+  {
+   "origen": "CPEUM.art102.apA.p6",
+   "palabra": "bases",
+   "contexto": "La ley establecerá las bases para la formación y actualización de los servidores público"
+  },
+  {
+   "origen": "CPEUM.art107.frIX.p1",
+   "palabra": "precepto",
+   "contexto": "ales, establezcan la interpretación directa de un precepto de esta Constitución u omitan decidir sobre tales cuestione"
+  },
+  {
+   "origen": "CPEUM.art109.p6",
+   "palabra": "bases",
+   "contexto": "endrán derecho a una indemnización conforme a las bases, límites y procedimientos que establezcan las leyes."
+  },
+  {
+   "origen": "CPEUM.art111.p4",
+   "palabra": "base",
+   "contexto": "te supuesto, la Cámara de Senadores resolverá con base en la legislación penal aplicable."
+  },
+  {
+   "origen": "CPEUM.art113.frIII.incD.p1",
+   "palabra": "bases",
+   "contexto": "El establecimiento de bases y principios para la efectiva coordinación de las autoridad"
+  },
+  {
+   "origen": "CPEUM.art115.p1",
+   "palabra": "base",
+   "contexto": "tivo, democrático, laico y popular, teniendo como base de su división territorial y de su organización política y "
+  },
+  {
+   "origen": "CPEUM.art115.frII.incA.p1",
+   "palabra": "bases",
+   "contexto": "Las bases generales de la administración pública municipal y del proc"
+  },
+  {
+   "origen": "CPEUM.art115.frIV.incA.p1",
+   "palabra": "base",
+   "contexto": ", traslación y mejora así como las que tengan por base el cambio de valor de los inmuebles."
+  },
+  {
+   "origen": "CPEUM.art115.frIV.incB.p1",
+   "palabra": "bases",
+   "contexto": " la Federación a los Municipios con arreglo a las bases, montos y plazos que anualmente se determinen por las Legis"
+  },
+  {
+   "origen": "CPEUM.art115.frIV.p3",
+   "palabra": "base",
+   "contexto": "unitarios de suelo y construcciones que sirvan de base para el cobro de las contribuciones sobre la propiedad inmo"
+  },
+  {
+   "origen": "CPEUM.art115.frIV.p4",
+   "palabra": "base",
+   "contexto": "egresos serán aprobados por los ayuntamientos con base en sus ingresos disponibles, y deberán incluir en los mismo"
+  },
+  {
+   "origen": "CPEUM.art115.frVIII.p2",
+   "palabra": "base",
+   "contexto": "s que expidan las legislaturas de los estados con base en lo dispuesto en el Artículo 123 de esta Constitución, y "
+  },
+  {
+   "origen": "CPEUM.art116.frII.p4",
+   "palabra": "bases",
+   "contexto": "es de servidores públicos deberán sujetarse a las bases previstas en el artículo 127 de esta Constitución."
+  },
+  {
+   "origen": "CPEUM.art116.frIII.p2",
+   "palabra": "bases",
+   "contexto": "ón y para emitir sus resoluciones, conforme a las bases establecidas en esta Constitución para el Poder Judicial de"
+  },
+  {
+   "origen": "CPEUM.art116.frIII.p4",
+   "palabra": "bases",
+   "contexto": "eres Judiciales Locales se sujetarán a las mismas bases, etapas, procedimientos, términos, plazos, modalidades, req"
+  },
+  {
+   "origen": "CPEUM.art116.frIV.p1",
+   "palabra": "bases",
+   "contexto": "De conformidad con las bases establecidas en esta Constitución y las leyes generales en "
+  },
+  {
+   "origen": "CPEUM.art116.frIV.incP.p1",
+   "palabra": "bases",
+   "contexto": "Se fijen las bases y requisitos para que en las elecciones los ciudadanos soli"
+  },
+  {
+   "origen": "CPEUM.art116.frVI.p1",
+   "palabra": "base",
+   "contexto": "s que expidan las legislaturas de los estados con base en lo dispuesto por el Artículo 123 de la Constitución Polí"
+  },
+  {
+   "origen": "CPEUM.art116.frVIII.p1",
+   "palabra": "bases",
+   "contexto": "os sujetos obligados, conforme a los principios y bases establecidos por el artículo 6o. de esta Constitución y la "
+  },
+  {
+   "origen": "CPEUM.art116.frVIII.p1",
+   "palabra": "bases",
+   "contexto": "emita el Congreso de la Unión para establecer las bases, principios generales y procedimientos del ejercicio de est"
+  },
+  {
+   "origen": "CPEUM.art116.frIX.p1",
+   "palabra": "base",
+   "contexto": "ciones de procuración de justicia se realicen con base en los principios de autonomía, eficiencia, imparcialidad, "
+  },
+  {
+   "origen": "CPEUM.art117.frVIII.p2",
+   "palabra": "bases",
+   "contexto": "to de los Municipios. Lo anterior, conforme a las bases que establezcan las legislaturas en la ley correspondiente,"
+  },
+  {
+   "origen": "CPEUM.art122.apA.frIV.p1",
+   "palabra": "bases",
+   "contexto": " de la ciudadanía sujetándose estrictamente a las bases, etapas, procedimientos, términos, modalidades, requisitos,"
+  },
+  {
+   "origen": "CPEUM.art122.apA.frIV.p2",
+   "palabra": "bases",
+   "contexto": "ón y para emitir sus resoluciones, conforme a las bases establecidas en esta Constitución para el Poder Judicial de"
+  },
+  {
+   "origen": "CPEUM.art122.apA.frV.p3",
+   "palabra": "bases",
+   "contexto": "es de servidores públicos deberán sujetarse a las bases previstas en el artículo 127 de esta Constitución."
+  },
+  {
+   "origen": "CPEUM.art122.apA.frV.p5",
+   "palabra": "base",
+   "contexto": " traslación y mejora, así como las que tengan por base el cambio de valor de los inmuebles y las derivadas de la p"
+  },
+  {
+   "origen": "CPEUM.art122.apA.frV.p6",
+   "palabra": "base",
+   "contexto": "unitarios de suelo y construcciones que sirvan de base para el cobro de las contribuciones sobre la propiedad inmo"
+  },
+  {
+   "origen": "CPEUM.art122.apA.frVI.incD.p1",
+   "palabra": "bases",
+   "contexto": "n Política de la Ciudad de México establecerá las bases para que la ley correspondiente prevea los criterios o fórm"
+  },
+  {
+   "origen": "CPEUM.art122.apA.frX.p1",
+   "palabra": "base",
+   "contexto": "e justicia en la Ciudad de México se realicen con base en los principios de autonomía, eficiencia, imparcialidad, "
+  },
+  {
+   "origen": "CPEUM.art122.apA.frXI.p1",
+   "palabra": "base",
+   "contexto": "n por la ley que expida la Legislatura local, con base en lo dispuesto por el artículo 123 de esta Constitución y "
+  },
+  {
+   "origen": "CPEUM.art122.apB.p3",
+   "palabra": "bases",
+   "contexto": "e la Unión expedirá las leyes que establezcan las bases para la coordinación entre los poderes federales y los pode"
+  },
+  {
+   "origen": "CPEUM.art122.apB.p4",
+   "palabra": "bases",
+   "contexto": " de Capital de los Estados Unidos Mexicanos y las bases para su ejercicio."
+  },
+  {
+   "origen": "CPEUM.art122.apC.p2",
+   "palabra": "bases",
+   "contexto": "re el párrafo anterior, dicha ley establecerá las bases para la organización y funcionamiento del Consejo de Desarr"
+  },
+  {
+   "origen": "CPEUM.art123.apA.frVI.p1",
+   "palabra": "base",
+   "contexto": "ínimo no podrá ser utilizado como índice, unidad, base, medida o referencia para fines ajenos a su naturaleza."
+  },
+  {
+   "origen": "CPEUM.art123.apA.frIX.incE.p1",
+   "palabra": "base",
+   "contexto": " de las utilidades de cada empresa se tomará como base la renta gravable de conformidad con las disposiciones de l"
+  },
+  {
+   "origen": "CPEUM.art123.apA.frXV.p1",
+   "palabra": "preceptos",
+   "contexto": " acuerdo con la naturaleza de su negociación, los preceptos legales sobre higiene y seguridad en las instalaciones de s"
+  },
+  {
+   "origen": "CPEUM.art123.apA.frXXIIBis.p2",
+   "palabra": "base",
+   "contexto": "antizará el cumplimiento de estos principios. Con base en lo anterior, para la elección de dirigentes, los estatut"
+  },
+  {
+   "origen": "CPEUM.art123.apA.frXXVII.incE.p1",
+   "palabra": "artículos",
+   "contexto": "en obligación directa o indirecta de adquirir los artículos de consumo en tiendas o lugares determinados."
+  },
+  {
+   "origen": "CPEUM.art131.p2",
+   "palabra": "artículos",
+   "contexto": "es, las exportaciones y el tránsito de productos, artículos y efectos, cuando lo estime urgente, a fin de regular el co"
+  },
+  {
+   "origen": "CPEUM.art134.p6",
+   "palabra": "bases",
+   "contexto": "ar dichas condiciones, las leyes establecerán las bases, procedimientos, reglas, requisitos y demás elementos para "
+  },
+  {
+   "origen": "CPEUM.art134.p7",
+   "palabra": "bases",
+   "contexto": "oriales de la Ciudad de México, se sujetará a las bases de este artículo y a las leyes reglamentarias. La evaluació"
+  },
+  {
+   "origen": "CPEUM.dec1917-02-05.tr11.p1",
+   "palabra": "bases",
+   "contexto": "egislan sobre los problemas agrario y obrero, las bases establecidas por esta Constitución para dichas leyes, se po"
+  },
+  {
+   "origen": "CPEUM.dec1917-02-05.tr12.p1",
+   "palabra": "fracciones",
+   "contexto": "blica, tendrán preferencia para la adquisición de fracciones a que se refiere el artículo 27 y derecho a los descuentos "
+  },
+  {
+   "origen": "CPEUM.dec1993-09-03-2.tr5.p1",
+   "palabra": "base",
+   "contexto": "dos del H. Congreso de la Unión, se realizará con base en la distribución de los distritos uninominales y las cinc"
+  },
+  {
+   "origen": "CPEUM.dec1993-09-03-2.tr5.p1",
+   "palabra": "base",
+   "contexto": " nueva distribución de distritos uninominales con base en los resultados definitivos del censo general de població"
+  },
+  {
+   "origen": "CPEUM.dec1993-10-25.tr5.p1",
+   "palabra": "base",
+   "contexto": " del Presidente de la República de acuerdo con la base 1a. de la fracción VI del artículo 73 de esta Constitución "
+  },
+  {
+   "origen": "CPEUM.dec1994-12-31.tr9.p1",
+   "palabra": "artículos",
+   "contexto": "Los procesos a que aluden los artículos que se reforman, iniciados con anterioridad continuarán tra"
+  },
+  {
+   "origen": "CPEUM.dec1994-12-31.tr11.p1",
+   "palabra": "preceptos",
+   "contexto": "tarias y acuerdos generales a que se refieren los preceptos constitucionales que se reforman por el presente Decreto, s"
+  },
+  {
+   "origen": "CPEUM.dec1996-08-22.tr13.p1",
+   "palabra": "bases",
+   "contexto": "n sustituirlos conforme a las disposiciones y las bases señaladas en este Decreto."
+  },
+  {
+   "origen": "CPEUM.dec1999-06-11.tr4.p1",
+   "palabra": "artículos",
+   "contexto": "Los procesos a que aluden los artículos que se reforman, iniciados con anterioridad a la entrada en"
+  },
+  {
+   "origen": "CPEUM.dec1999-09-13.tr3.apB.p1",
+   "palabra": "base",
+   "contexto": "Con base en la auscultación antes señalada, la Comisión podrá propon"
+  },
+  {
+   "origen": "CPEUM.dec1999-12-23.tr5.p1",
+   "palabra": "base",
+   "contexto": " que los valores unitarios de suelo que sirven de base para el cobro de las contribuciones sobre la propiedad inmo"
+  },
+  {
+   "origen": "CPEUM.dec2007-11-13.tr2.p1",
+   "palabra": "bases",
+   "contexto": "deral Electoral deberá establecer, conforme a las bases legales que se expidan, tope de gastos para campaña preside"
+  },
+  {
+   "origen": "CPEUM.dec2008-06-18.tr6.p1",
+   "palabra": "base",
+   "contexto": "gislaciones, así como las sentencias emitidas con base en las mismas, no serán afectados por la entrada en vigor d"
+  },
+  {
+   "origen": "CPEUM.dec2009-05-04.tr2.p1",
+   "palabra": "base",
+   "contexto": "gislaciones, así como las sentencias emitidas con base en las mismas, no serán afectados por la entrada en vigor d"
+  },
+  {
+   "origen": "CPEUM.dec2013-06-11.tr8.frII.p1",
+   "palabra": "bases",
+   "contexto": "ta días naturales a partir de su integración, las bases y convocatorias para licitar nuevas concesiones de frecuenc"
+  },
+  {
+   "origen": "CPEUM.dec2013-12-20.tr6.incA.p1",
+   "palabra": "base",
+   "contexto": "inversiones en exploración, será posible que, con base en su capacidad de inversión y sujeto a un plan claramente "
+  },
+  {
+   "origen": "CPEUM.dec2013-12-20.tr6.p4",
+   "palabra": "base",
+   "contexto": "a de distintos campos en un área determinada. Con base en lo anterior, se podrá establecer la profundidad específi"
+  },
+  {
+   "origen": "CPEUM.dec2013-12-20.tr7.p1",
+   "palabra": "bases",
+   "contexto": " del plazo previsto en el transitorio cuarto, las bases y los porcentajes mínimos del contenido nacional en la prov"
+  },
+  {
+   "origen": "CPEUM.dec2013-12-20.tr9.p1",
+   "palabra": "bases",
+   "contexto": "xima transparencia, por lo que se preverá que las bases y reglas de los procedimientos que se instauren al efecto, "
+  },
+  {
+   "origen": "CPEUM.dec2013-12-20.tr15.incC.p1",
+   "palabra": "base",
+   "contexto": "abril del mismo año, se considerará aprobada. Con base en la asignación aprobada por la Cámara de Diputados, el Ej"
+  },
+  {
+   "origen": "CPEUM.dec2013-12-20.tr17.p1",
+   "palabra": "bases",
+   "contexto": "ecuaciones al marco jurídico, para establecer las bases en las que el Estado procurará la protección y cuidado del "
+  },
+  {
+   "origen": "CPEUM.dec2014-02-07.tr3.frII.p1",
+   "palabra": "incisos",
+   "contexto": "argo en los periodos señalados en los respectivos incisos."
+  },
+  {
+   "origen": "CPEUM.dec2014-02-10.tr2.frII.incG.p1",
+   "palabra": "artículos",
+   "contexto": "propaganda electoral, debiendo establecer que los artículos promocionales utilitarios sólo podrán ser elaborados con ma"
+  },
+  {
+   "origen": "CPEUM.dec2015-05-27.tr10.p1",
+   "palabra": "base",
+   "contexto": "Los trabajadores de base que se encuentren prestando sus servicios en el Tribunal Fe"
+  },
+  {
+   "origen": "CPEUM.dec2015-07-10.tr3.p1",
+   "palabra": "base",
+   "contexto": "legislación, así como las sentencias emitidas con base en la misma, no serán afectados por la entrada en vigor de "
+  },
+  {
+   "origen": "CPEUM.dec2016-01-27.tr3.p1",
+   "palabra": "base",
+   "contexto": " al salario mínimo como unidad de cuenta, índice, base, medida o referencia para determinar la cuantía de las obli"
+  },
+  {
+   "origen": "CPEUM.dec2016-01-27.tr4.p1",
+   "palabra": "base",
+   "contexto": " al salario mínimo como unidad de cuenta, índice, base, medida o referencia y sustituirlas por las relativas a la "
+  },
+  {
+   "origen": "CPEUM.dec2016-01-27.tr6.p1",
+   "palabra": "base",
+   "contexto": "l presente Decreto cuyos montos se actualicen con base al salario mínimo y que hayan sido otorgados por el Institu"
+  },
+  {
+   "origen": "CPEUM.dec2016-01-27.tr6.p3",
+   "palabra": "base",
+   "contexto": "a la vivienda que se referencien o actualicen con base al salario mínimo. En el evento de que el salario mínimo se"
+  },
+  {
+   "origen": "CPEUM.dec2016-01-29.tr4.p2",
+   "palabra": "base",
+   "contexto": " de las Alcaldías en el año 2018 se realizará con base en la división territorial de las dieciséis demarcaciones t"
+  },
+  {
+   "origen": "CPEUM.dec2016-01-29.tr17.p1",
+   "palabra": "base",
+   "contexto": "rcaciones territoriales del Distrito Federal, con base en lo establecido por el artículo 122 constitucional."
+  },
+  {
+   "origen": "CPEUM.dec2017-02-05.tr7.incB.p1",
+   "palabra": "bases",
+   "contexto": "Las bases para la organización y funcionamiento de la justicia cívica"
+  },
+  {
+   "origen": "CPEUM.dec2017-09-15.tr5.p1",
+   "palabra": "transitorio",
+   "contexto": "presente Decreto, y de conformidad con el régimen transitorio que la misma prevea. Los procedimientos iniciados y las sen"
+  },
+  {
+   "origen": "CPEUM.dec2019-03-14.tr4.p1",
+   "palabra": "base",
+   "contexto": "io anterior, así como las sentencias dictadas con base en las mismas, no se verán afectados por la entrada en vigo"
+  },
+  {
+   "origen": "CPEUM.dec2019-03-26.tr4.frIV.num5.p1",
+   "palabra": "base",
+   "contexto": "Las personas autorizadas para acceder a la base de datos del Registro y los niveles de acceso;"
+  },
+  {
+   "origen": "CPEUM.dec2019-03-26.tr4.frIV.num7.p1",
+   "palabra": "base",
+   "contexto": "ocurrir hechos que pongan en riesgo o vulneren su base de datos."
+  },
+  {
+   "origen": "CPEUM.dec2019-03-26.tr5.p9",
+   "palabra": "base",
+   "contexto": "rio. Los resultados de esas evaluaciones serán la base para los ajustes del referido programa y su calendario de e"
+  },
+  {
+   "origen": "CPEUM.dec2019-03-26.tr7.p2",
+   "palabra": "base",
+   "contexto": "deración y de las entidades federativas, sobre la base de la corresponsabilidad a partir del ejercicio fiscal de 2"
+  },
+  {
+   "origen": "CPEUM.dec2019-05-15.tr10.p6",
+   "palabra": "bases",
+   "contexto": "e información estadística, indicadores, estudios, bases de datos, informes y cualquier otro documento publicado o p"
+  },
+  {
+   "origen": "CPEUM.dec2019-12-20.tr5.p1",
+   "palabra": "base",
+   "contexto": "opulares y revocación de mandato, se cubrirán con base en la disponibilidad presupuestaria para el presente ejerci"
+  },
+  {
+   "origen": "CPEUM.dec2024-09-15.tr2.incB.p1",
+   "palabra": "base",
+   "contexto": "nados mediante insaculación pública, tomando como base la renovación de la mitad de los cargos que correspondan a "
+  },
+  {
+   "origen": "CPEUM.dec2024-10-31.tr3.p1",
+   "palabra": "artículos",
+   "contexto": "Se derogan los artículos Transitorios del Decreto por el que se reforman y adicionan"
+  },
+  {
+   "origen": "CPEUM.dec2024-10-31.tr3.p1",
+   "palabra": "Transitorios",
+   "contexto": "Se derogan los artículos Transitorios del Decreto por el que se reforman y adicionan diversas dis"
+  },
+  {
+   "origen": "CPEUM.dec2025-10-09.tr3.p1",
+   "palabra": "transitorio",
+   "contexto": "emita la ley general de la materia. En el régimen transitorio de dicha ley se establecerán los plazos y condiciones para "
+  },
+  {
+   "origen": "CPEUM.dec2026-04-23.tr3.p1",
+   "palabra": "base",
+   "contexto": "ento en términos reales, respecto del presupuesto base vigente para el ejercicio fiscal 2026. La reducción no podr"
+  },
+  {
+   "origen": "CPEUM.dec2026-05-06.tr3.p1",
+   "palabra": "transitorio",
+   "contexto": " que emita el Congreso de la Unión. En el régimen transitorio de dicha ley se establecerán los plazos y condiciones para "
+  },
+  {
+   "origen": "LAmp.art3.p11",
+   "palabra": "bases",
+   "contexto": "e considere necesarios a efecto de establecer las bases y el correcto funcionamiento de la Firma Electrónica."
+  },
+  {
+   "origen": "LAmp.art76.p1",
+   "palabra": "preceptos",
+   "contexto": "rrores u omisiones que advierta en la cita de los preceptos constitucionales y legales que se estimen violados, y podrá"
+  },
+  {
+   "origen": "LAmp.art81.frII.p1",
+   "palabra": "precepto",
+   "contexto": "s que establezcan la interpretación directa de un precepto de la Constitución Política de los Estados Unidos Mexicanos"
+  },
+  {
+   "origen": "LAmp.art83.p1",
+   "palabra": "precepto",
+   "contexto": "cia se establezca la interpretación directa de un precepto de la Constitución y subsista en el recurso el problema de "
+  },
+  {
+   "origen": "LAmp.art88.p2",
+   "palabra": "precepto",
+   "contexto": "ales o establezca la interpretación directa de un precepto de la Constitución Política de los Estados Unidos Mexicanos"
+  },
+  {
+   "origen": "LAmp.art96.p1",
+   "palabra": "precepto",
+   "contexto": "mpugnada, o sobre la interpretación directa de un precepto de la Constitución Política de los Estados Unidos Mexicanos"
+  },
+  {
+   "origen": "LAmp.art108.frVI.p1",
+   "palabra": "preceptos",
+   "contexto": "Los preceptos que, conforme al artículo 1o de esta Ley, contengan los der"
+  },
+  {
+   "origen": "LAmp.art108.frVII.p1",
+   "palabra": "precepto",
+   "contexto": "la fracción III de dicho artículo, se señalará el precepto de la Constitución General de la República que contenga la "
+  },
+  {
+   "origen": "LAmp.art117.p6",
+   "palabra": "preceptos",
+   "contexto": "y domicilio de la persona tercera interesada, los preceptos legales que justifiquen los actos que en realidad hayan eje"
+  },
+  {
+   "origen": "LAmp.art129.frIV.p1",
+   "palabra": "artículos",
+   "contexto": "Se permita el alza de precios en relación con artículos de primera necesidad o de consumo necesario;"
+  },
+  {
+   "origen": "LAmp.art173.apA.frVIII.p1",
+   "palabra": "fracciones",
+   "contexto": " y produzcan indefensión de acuerdo con las demás fracciones de este mismo artículo;"
+  },
+  {
+   "origen": "LAmp.art175.frVI.p1",
+   "palabra": "preceptos",
+   "contexto": "Los preceptos que, conforme a la fracción I del artículo 1o de esta Ley, "
+  },
+  {
+   "origen": "LAmp.art187.p1",
+   "palabra": "base",
+   "contexto": " la sesión, procederá a redactar la sentencia con base en los términos de la discusión."
+  },
+  {
+   "origen": "LAmp.dec2014-07-14.tr9.p2",
+   "palabra": "base",
+   "contexto": " el caso del sector de las telecomunicaciones con base en el indicador de número de suscriptores y usuarios de ser"
+  },
+  {
+   "origen": "LAmp.dec2014-07-14.tr9.p2",
+   "palabra": "base",
+   "contexto": "aciones, y para el sector de la radiodifusión con base en audiencia. Este índice puede tomar valores entre cero y "
+  },
+  {
+   "origen": "LAmp.dec2014-07-14.tr11.frIII.p1",
+   "palabra": "base",
+   "contexto": " días naturales siguientes a su presentación, con base en los lineamientos de carácter general que al efecto emita"
+  },
+  {
+   "origen": "LAmp.dec2016-06-17.tr2.p2",
+   "palabra": "preceptos",
+   "contexto": "rámite, relacionados con las modificaciones a los preceptos legales contemplados en el presente Decreto, se resolverán "
+  },
+  {
+   "origen": "LAmp.dec2016-06-17.tr5.p1",
+   "palabra": "base",
+   "contexto": "judicial durante los procedimientos iniciados con base en la legislación procesal penal vigente con anterioridad a"
+  },
+  {
+   "origen": "LAmp.dec2021-06-07.tr13.p1",
+   "palabra": "Artículo",
+   "contexto": "á en funciones hasta el 30 de noviembre de 2026.] Artículo declarado inválido por sentencia de la SCJN a Acción de Inc"
+  }
+ ],
+ "titulos_y_capitulos": [
+  {
+   "origen": "CPEUM.art26.apB.p6",
+   "texto": "Título Cuarto de esta Constitución",
+   "destino": [
+    "CPEUM.tit4"
+   ]
+  },
+  {
+   "origen": "CPEUM.art79.p6",
+   "texto": "Título Cuarto de esta Constitución",
+   "destino": [
+    "CPEUM.tit4"
+   ]
+  },
+  {
+   "origen": "CPEUM.art82.frI.p3",
+   "texto": "Título Cuarto de esta Constitución",
+   "destino": [
+    "CPEUM.tit4"
+   ]
+  },
+  {
+   "origen": "CPEUM.art94.p14",
+   "texto": "Título Cuarto de esta Constitución",
+   "destino": [
+    "CPEUM.tit4"
+   ]
+  },
+  {
+   "origen": "CPEUM.art100.p8",
+   "texto": "Título Cuarto de esta Constitución",
+   "destino": [
+    "CPEUM.tit4"
+   ]
+  },
+  {
+   "origen": "CPEUM.art100.p11",
+   "texto": "Título Cuarto de esta Constitución",
+   "destino": [
+    "CPEUM.tit4"
+   ]
+  },
+  {
+   "origen": "CPEUM.art100.p15",
+   "texto": "Título Cuarto de esta Constitución",
+   "destino": [
+    "CPEUM.tit4"
+   ]
+  },
+  {
+   "origen": "CPEUM.art102.apB.p7",
+   "texto": "Título Cuarto de esta Constitución",
+   "destino": [
+    "CPEUM.tit4"
+   ]
+  },
+  {
+   "origen": "CPEUM.art108.p1",
+   "texto": "este Título",
+   "destino": [
+    "CPEUM.tit4"
+   ]
+  },
+  {
+   "origen": "CPEUM.art110.p2",
+   "texto": "este Título",
+   "destino": [
+    "CPEUM.tit4"
+   ]
+  },
+  {
+   "origen": "CPEUM.art116.frI.p6",
+   "texto": "Título Cuarto de esta Constitución",
+   "destino": [
+    "CPEUM.tit4"
+   ]
+  },
+  {
+   "origen": "CPEUM.art122.apA.frIII.p3",
+   "texto": "Título Cuarto de esta Constitución",
+   "destino": [
+    "CPEUM.tit4"
+   ]
+  },
+  {
+   "origen": "CPEUM.art123.apA.frXX.p9",
+   "texto": "Título IV de esta Constitución",
+   "destino": [
+    "CPEUM.tit4"
+   ]
+  },
+  {
+   "origen": "CPEUM.art134.p8",
+   "texto": "Título Cuarto de esta Constitución",
+   "destino": [
+    "CPEUM.tit4"
+   ]
+  },
+  {
+   "origen": "LAmp.art61.frVIII.p1",
+   "texto": "Capítulo VI del Título Cuarto de esta Ley",
+   "destino": [
+    "LAmp.tit4.cap6"
+   ]
+  },
+  {
+   "origen": "LAmp.art63.frV.p1",
+   "texto": "capítulo anterior",
+   "destino": [
+    "LAmp.tit1.cap7"
+   ]
+  },
+  {
+   "origen": "LAmp.art73.p4",
+   "texto": "Título Cuarto de esta Ley",
+   "destino": [
+    "LAmp.tit4"
+   ]
+  },
+  {
+   "origen": "LAmp.art80.p2",
+   "texto": "presente Capítulo",
+   "destino": [
+    "LAmp.tit1.cap11"
+   ]
+  },
+  {
+   "origen": "LAmp.art158.p1",
+   "texto": "Título Quinto de esta Ley",
+   "destino": [
+    "LAmp.tit5"
+   ]
+  },
+  {
+   "origen": "LAmp.art197.p1",
+   "texto": "este Capítulo",
+   "destino": [
+    "LAmp.tit3.cap1"
+   ]
+  },
+  {
+   "origen": "LAmp.art206.p1",
+   "texto": "este Capítulo",
+   "destino": [
+    "LAmp.tit3.cap5"
+   ]
+  },
+  {
+   "origen": "LAmp.art210.frII.p1",
+   "texto": "Capítulo II del Título Tercero de esta Ley",
+   "destino": [
+    "LAmp.tit3.cap2"
+   ]
+  },
+  {
+   "origen": "LAmp.art211.p1",
+   "texto": "este título",
+   "destino": [
+    "LAmp.tit3"
+   ]
+  },
+  {
+   "origen": "LAmp.art213.p1",
+   "texto": "este título",
+   "destino": [
+    "LAmp.tit3"
+   ]
+  },
+  {
+   "origen": "LAmp.art231.p2",
+   "texto": "presente Capítulo",
+   "destino": [
+    "LAmp.tit4.cap6"
+   ]
+  },
+  {
+   "origen": "LAmp.art238.p1",
+   "texto": "Capítulo III de este Título",
+   "destino": [
+    "LAmp.tit5.cap3"
+   ]
+  },
+  {
+   "origen": "LAmp.art263.p1",
+   "texto": "este Capítulo",
+   "destino": [
+    "LAmp.tit5.cap3"
+   ]
+  },
+  {
+   "origen": "LAmp.art270.p1",
+   "texto": "este Capítulo",
+   "destino": [
+    "LAmp.tit5.cap3"
+   ]
+  },
+  {
+   "origen": "LAmp.dec2014-07-14.tr22.p1",
+   "texto": "Título Octavo de la Ley Federal de Telecomunicaciones y Radiodifusión",
+   "destino": []
+  }
+ ]
+}

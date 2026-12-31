@@ -1,0 +1,868 @@
+{
+ "nota": "Primera revisión parcial del usuario (una fila por destino).",
+ "muestra": [
+  {
+   "origen": "CPEUM.art4.p24",
+   "ini": 170,
+   "ruta": "artículo (este mismo)",
+   "candidatos": [
+    "CPEUM.art4"
+   ],
+   "v": "si"
+  },
+  {
+   "origen": "CPEUM.art6.apA.frII.p2",
+   "ini": 129,
+   "ruta": "artículo 90",
+   "candidatos": [
+    "CPEUM.art90"
+   ],
+   "v": "si"
+  },
+  {
+   "origen": "CPEUM.art41.frIII.apB.incA.p1",
+   "ini": 212,
+   "ruta": "apartado A, inciso B",
+   "candidatos": [
+    "CPEUM.art41.frIII.apA.incB"
+   ],
+   "v": "no",
+   "nota": "también a los incisos \"a)\" y \"c)\""
+  },
+  {
+   "origen": "CPEUM.art41.frV.apA.incE.p1",
+   "ini": 61,
+   "ruta": "inciso A",
+   "candidatos": [
+    "CPEUM.art41.frV.apA.incA"
+   ],
+   "v": "si"
+  },
+  {
+   "origen": "CPEUM.art41.frV.apB.incC.p1",
+   "ini": 64,
+   "ruta": "artículo 35, fracción IX",
+   "candidatos": [
+    "CPEUM.art35.frIX"
+   ],
+   "v": "si"
+  },
+  {
+   "origen": "CPEUM.art41.frV.apC.num8.p1",
+   "ini": 146,
+   "ruta": "apartado (anterior)",
+   "candidatos": [
+    "CPEUM.art41.frV.apB"
+   ],
+   "v": "si"
+  },
+  {
+   "origen": "CPEUM.art54.frIII.p1",
+   "ini": 39,
+   "ruta": "fracción (anterior)",
+   "candidatos": [
+    "CPEUM.art54.frI"
+   ],
+   "v": "duda",
+   "nota": "Esta es una simple base anterior. es la primera. menciona 2, la primera y la segunda ya que esta es la tercera."
+  },
+  {
+   "origen": "CPEUM.art54.frVI.p1",
+   "ini": 232,
+   "ruta": "fracción IV",
+   "candidatos": [
+    "CPEUM.art54.frIV"
+   ],
+   "v": "si",
+   "nota": "tambien a la V"
+  },
+  {
+   "origen": "CPEUM.art76.frVII.p1",
+   "ini": 246,
+   "ruta": "artículo 110",
+   "candidatos": [
+    "CPEUM.art110"
+   ],
+   "v": "si"
+  },
+  {
+   "origen": "CPEUM.art82.frVII.p1",
+   "ini": 67,
+   "ruta": "artículo 83",
+   "candidatos": [
+    "CPEUM.art83"
+   ],
+   "v": "si"
+  },
+  {
+   "origen": "CPEUM.art84.p1",
+   "ini": 327,
+   "ruta": "artículo 82, fracción III",
+   "candidatos": [
+    "CPEUM.art82.frIII"
+   ],
+   "nota": "II & VI tambien",
+   "v": "no"
+  },
+  {
+   "origen": "CPEUM.art84.p7",
+   "ini": 343,
+   "ruta": "párrafo 1",
+   "candidatos": [
+    "CPEUM.art84.p1"
+   ],
+   "v": "no",
+   "nota": "tambien el 2, 5 y 6"
+  },
+  {
+   "origen": "CPEUM.art84.p7",
+   "ini": 343,
+   "ruta": "párrafo 5",
+   "candidatos": [
+    "CPEUM.art84.p5"
+   ],
+   "v": "no",
+   "nota": "tambien el primero segundo y sexto"
+  },
+  {
+   "origen": "CPEUM.art96.p3",
+   "ini": 166,
+   "ruta": "fracción (siguiente)",
+   "candidatos": [
+    "CPEUM.art96.p3.frI"
+   ],
+   "v": "si"
+  },
+  {
+   "origen": "CPEUM.art99.frIII.p1",
+   "ini": 110,
+   "ruta": "fracción (anterior)",
+   "candidatos": [
+    "CPEUM.art99.frII"
+   ],
+   "v": "si"
+  },
+  {
+   "origen": "CPEUM.art104.frVI.p1",
+   "ini": 59,
+   "ruta": "artículo 105",
+   "candidatos": [
+    "CPEUM.art105"
+   ],
+   "v": "si"
+  },
+  {
+   "origen": "CPEUM.art105.p3",
+   "ini": 68,
+   "ruta": "fracción I",
+   "candidatos": [
+    "CPEUM.art105.frI"
+   ],
+   "v": "si"
+  },
+  {
+   "origen": "CPEUM.art107.p1",
+   "ini": 206,
+   "ruta": "fracción (siguiente)",
+   "candidatos": [
+    "CPEUM.art107.frVIII"
+   ],
+   "v": "si"
+  },
+  {
+   "origen": "CPEUM.art107.p1",
+   "ini": 206,
+   "ruta": "fracción (siguiente)",
+   "candidatos": [
+    "CPEUM.art107.frXVII"
+   ],
+   "v": "si"
+  },
+  {
+   "origen": "CPEUM.art107.frVI.p1",
+   "ini": 33,
+   "ruta": "fracción (anterior)",
+   "candidatos": [
+    "CPEUM.art107.frV"
+   ],
+   "v": "si"
+  },
+  {
+   "origen": "CPEUM.art109.p2",
+   "ini": 74,
+   "ruta": "fracción (anterior)",
+   "candidatos": [
+    "CPEUM.art109.frIV"
+   ],
+   "v": "no"
+  },
+  {
+   "origen": "CPEUM.art111.p5",
+   "ini": 528,
+   "ruta": "artículo (este mismo)",
+   "candidatos": [
+    "CPEUM.art111"
+   ],
+   "v": "si"
+  },
+  {
+   "origen": "CPEUM.art113.p1",
+   "ini": 346,
+   "ruta": "fracción (siguiente)",
+   "candidatos": [
+    "CPEUM.art113.frIII"
+   ],
+   "v": "si"
+  },
+  {
+   "origen": "CPEUM.art121.p1",
+   "ini": 305,
+   "ruta": "fracción (siguiente)",
+   "candidatos": [
+    "CPEUM.art121.frIII"
+   ],
+   "v": "no"
+  },
+  {
+   "origen": "CPEUM.art122.apB.p6",
+   "ini": 114,
+   "ruta": "artículo 115, fracción VII, párrafo 2",
+   "candidatos": [
+    "CPEUM.art115.frVII.p2"
+   ],
+   "v": "si"
+  },
+  {
+   "origen": "CPEUM.art123.apA.frXX.p1",
+   "ini": 259,
+   "ruta": "artículo 94",
+   "candidatos": [
+    "CPEUM.art94"
+   ],
+   "v": "no",
+   "nota": "+"
+  },
+  {
+   "origen": "CPEUM.art123.apA.frXX.p1",
+   "ini": 259,
+   "ruta": "artículo 97",
+   "candidatos": [
+    "CPEUM.art97"
+   ],
+   "v": "duda",
+   "nota": "+"
+  },
+  {
+   "origen": "CPEUM.dec1917-02-05.tr1.p2",
+   "ini": 53,
+   "ruta": "artículo (siguiente)",
+   "candidatos": [
+    "CPEUM.dec1917-02-05.tr2"
+   ],
+   "v": "si"
+  },
+  {
+   "origen": "CPEUM.dec1917-02-05.tr16.p1",
+   "ini": 348,
+   "ruta": "artículo 33",
+   "candidatos": [
+    "CPEUM.art33"
+   ],
+   "v": "no",
+   "nota": "+"
+  },
+  {
+   "origen": "CPEUM.dec1993-10-25.tr1.p1",
+   "ini": 141,
+   "ruta": "transitorio (siguiente)",
+   "candidatos": [
+    "CPEUM.dec1993-10-25.tr4"
+   ],
+   "v": "no",
+   "nota": "+"
+  },
+  {
+   "origen": "CPEUM.dec1994-12-31.tr6.p3",
+   "ini": 101,
+   "ruta": "párrafo (anterior)",
+   "candidatos": [
+    "CPEUM.dec1994-12-31.tr6.p2"
+   ],
+   "v": "no",
+   "nota": "+"
+  },
+  {
+   "origen": "CPEUM.dec1996-08-22.tr1.p1",
+   "ini": 147,
+   "ruta": "artículo (siguiente)",
+   "candidatos": [
+    "CPEUM.dec1996-08-22.tr3"
+   ],
+   "v": "no",
+   "nota": "+"
+  },
+  {
+   "origen": "CPEUM.dec1999-07-30.tr2.p1",
+   "ini": 193,
+   "ruta": "artículo 79, fracción IV",
+   "candidatos": [
+    "CPEUM.art79.frIV"
+   ]
+  },
+  {
+   "origen": "CPEUM.dec2008-06-18.tr1.p1",
+   "ini": 148,
+   "ruta": "transitorio (siguiente)",
+   "candidatos": [
+    "CPEUM.dec2008-06-18.tr2"
+   ]
+  },
+  {
+   "origen": "CPEUM.dec2008-06-18.tr2.p1",
+   "ini": 53,
+   "ruta": "artículo 20",
+   "candidatos": [
+    "CPEUM.art20"
+   ]
+  },
+  {
+   "origen": "CPEUM.dec2013-06-11.tr6.frI.p1",
+   "ini": 44,
+   "ruta": "artículo 28",
+   "candidatos": [
+    "CPEUM.art28"
+   ]
+  },
+  {
+   "origen": "CPEUM.dec2013-06-11.tr9.p1",
+   "ini": 55,
+   "ruta": "fracción IV",
+   "candidatos": [
+    "CPEUM.dec2013-06-11.tr8.frIV"
+   ]
+  },
+  {
+   "origen": "CPEUM.dec2013-06-11.tr16.p1",
+   "ini": 358,
+   "ruta": "artículo 6, apartado B, fracción II",
+   "candidatos": [
+    "CPEUM.art6.apB.frII"
+   ]
+  },
+  {
+   "origen": "CPEUM.dec2013-12-20.tr12.p1",
+   "ini": 38,
+   "ruta": "transitorio 4",
+   "candidatos": [
+    "CPEUM.dec2013-12-20.tr4"
+   ]
+  },
+  {
+   "origen": "CPEUM.dec2013-12-20.tr13.p4",
+   "ini": 101,
+   "ruta": "párrafo (anterior)",
+   "candidatos": [
+    "CPEUM.dec2013-12-20.tr13.p3"
+   ]
+  },
+  {
+   "origen": "CPEUM.dec2013-12-20.tr14.p4",
+   "ini": 48,
+   "ruta": "inciso D",
+   "candidatos": [
+    "CPEUM.dec2013-12-20.tr14.incD"
+   ]
+  },
+  {
+   "origen": "CPEUM.dec2013-12-20.tr14.p4",
+   "ini": 440,
+   "ruta": "inciso C",
+   "candidatos": [
+    "CPEUM.dec2013-12-20.tr14.incC"
+   ]
+  },
+  {
+   "origen": "CPEUM.dec2013-12-20.tr20.p2",
+   "ini": 390,
+   "ruta": "fracción (anterior)",
+   "candidatos": [
+    "CPEUM.dec2013-12-20.tr20.frIII"
+   ]
+  },
+  {
+   "origen": "CPEUM.dec2014-02-10.tr16.p1",
+   "ini": 58,
+   "ruta": "artículo 90",
+   "candidatos": [
+    "CPEUM.art90"
+   ]
+  },
+  {
+   "origen": "CPEUM.dec2014-02-10.tr16.p1",
+   "ini": 58,
+   "ruta": "artículo 110",
+   "candidatos": [
+    "CPEUM.art110"
+   ]
+  },
+  {
+   "origen": "CPEUM.dec2015-05-27.tr1.p1",
+   "ini": 147,
+   "ruta": "transitorio (siguiente)",
+   "candidatos": [
+    "CPEUM.dec2015-05-27.tr5"
+   ]
+  },
+  {
+   "origen": "CPEUM.dec2015-05-27.tr4.p1",
+   "ini": 345,
+   "ruta": "transitorio 2",
+   "candidatos": [
+    "CPEUM.dec2015-05-27.tr2"
+   ]
+  },
+  {
+   "origen": "CPEUM.dec2015-05-27.tr5.p1",
+   "ini": 90,
+   "ruta": "artículo 108",
+   "candidatos": [
+    "CPEUM.art108"
+   ]
+  },
+  {
+   "origen": "CPEUM.dec2015-05-27.tr11.p1",
+   "ini": 223,
+   "ruta": "transitorio 5",
+   "candidatos": [
+    "CPEUM.dec2015-05-27.tr5"
+   ]
+  },
+  {
+   "origen": "CPEUM.dec2016-01-27.tr8.p1",
+   "ini": 770,
+   "ruta": "artículo (este mismo)",
+   "candidatos": [
+    "CPEUM.dec2016-01-27.tr8"
+   ]
+  },
+  {
+   "origen": "CPEUM.dec2016-01-29.tr1.p1",
+   "ini": 175,
+   "ruta": "transitorio (siguiente)",
+   "candidatos": [
+    "CPEUM.dec2016-01-29.tr4"
+   ]
+  },
+  {
+   "origen": "CPEUM.dec2016-01-29.tr1.p1",
+   "ini": 175,
+   "ruta": "transitorio (siguiente)",
+   "candidatos": [
+    "CPEUM.dec2016-01-29.tr6"
+   ]
+  },
+  {
+   "origen": "CPEUM.dec2016-01-29.tr1.p1",
+   "ini": 175,
+   "ruta": "transitorio (siguiente)",
+   "candidatos": [
+    "CPEUM.dec2016-01-29.tr11"
+   ]
+  },
+  {
+   "origen": "CPEUM.dec2016-01-29.tr1.p1",
+   "ini": 175,
+   "ruta": "transitorio (siguiente)",
+   "candidatos": [
+    "CPEUM.dec2016-01-29.tr13"
+   ]
+  },
+  {
+   "origen": "CPEUM.dec2016-01-29.tr7.apA.frIII.incC.p1",
+   "ini": 73,
+   "ruta": "inciso (anterior)",
+   "candidatos": [
+    "CPEUM.dec2016-01-29.tr7.apA.frIII.incA"
+   ]
+  },
+  {
+   "origen": "CPEUM.dec2016-01-29.tr7.apA.frIII.incC.p1",
+   "ini": 73,
+   "ruta": "inciso (anterior)",
+   "candidatos": [
+    "CPEUM.dec2016-01-29.tr7.apA.frIII.incB"
+   ]
+  },
+  {
+   "origen": "CPEUM.dec2016-01-29.tr7.apA.frV.p1",
+   "ini": 85,
+   "ruta": "apartado (este mismo)",
+   "candidatos": [
+    "CPEUM.dec2016-01-29.tr7.apA"
+   ]
+  },
+  {
+   "origen": "CPEUM.dec2016-01-29.tr7.apA.frVII.p1",
+   "ini": 398,
+   "ruta": "párrafo 2",
+   "candidatos": [
+    "CPEUM.dec2016-01-29.tr7.p2"
+   ]
+  },
+  {
+   "origen": "CPEUM.dec2016-01-29.tr9.p1",
+   "ini": 224,
+   "ruta": "fracción (siguiente)",
+   "candidatos": [
+    "CPEUM.dec2016-01-29.tr9.frI"
+   ]
+  },
+  {
+   "origen": "CPEUM.dec2017-02-05.tr7.p2",
+   "ini": 116,
+   "ruta": "artículo (este mismo)",
+   "candidatos": [
+    "CPEUM.dec2017-02-05.tr7"
+   ]
+  },
+  {
+   "origen": "CPEUM.dec2019-05-15.tr10.p1",
+   "ini": 212,
+   "ruta": "artículo 3, fracción IX",
+   "candidatos": [
+    "CPEUM.art3.frIX"
+   ]
+  },
+  {
+   "origen": "CPEUM.dec2019-05-15.tr18.p1",
+   "ini": 58,
+   "ruta": "artículo 3, fracción II, inciso F",
+   "candidatos": [
+    "CPEUM.art3.frII.incF"
+   ]
+  },
+  {
+   "origen": "CPEUM.dec2021-03-11.tr1.p1",
+   "ini": 147,
+   "ruta": "transitorio (siguiente)",
+   "candidatos": [
+    "CPEUM.dec2021-03-11.tr4"
+   ]
+  },
+  {
+   "origen": "CPEUM.dec2024-09-15.tr3.p1",
+   "ini": 180,
+   "ruta": "transitorio 2",
+   "candidatos": [
+    "CPEUM.dec2024-09-15.tr2"
+   ]
+  },
+  {
+   "origen": "CPEUM.dec2024-09-15.tr3.p3",
+   "ini": 125,
+   "ruta": "artículo 96, fracción I",
+   "candidatos": [
+    "CPEUM.art96.frI",
+    "CPEUM.art96.p3.frI"
+   ]
+  },
+  {
+   "origen": "CPEUM.dec2024-09-15.tr3.p3",
+   "ini": 282,
+   "ruta": "artículo 94",
+   "candidatos": [
+    "CPEUM.art94"
+   ]
+  },
+  {
+   "origen": "CPEUM.dec2024-09-15.tr8.p3",
+   "ini": 120,
+   "ruta": "artículo 105, fracción II, párrafo -2",
+   "candidatos": [
+    "CPEUM.art105.frII.p4"
+   ]
+  },
+  {
+   "origen": "CPEUM.dec2024-12-20.tr11.p1",
+   "ini": 327,
+   "ruta": "transitorio 10",
+   "candidatos": [
+    "CPEUM.dec2024-12-20.tr10"
+   ]
+  },
+  {
+   "origen": "CPEUM.dec2026-04-10.tr2.p1",
+   "ini": 301,
+   "ruta": "(ya citado), párrafo 2",
+   "candidatos": [
+    "CPEUM.art127.frIV.p2"
+   ]
+  },
+  {
+   "origen": "LAmp.art44.p2",
+   "ini": 28,
+   "ruta": "párrafo (anterior)",
+   "candidatos": [
+    "LAmp.art44.p1"
+   ]
+  },
+  {
+   "origen": "LAmp.art45.p1",
+   "ini": 350,
+   "ruta": "artículo 49",
+   "candidatos": [
+    "LAmp.art49"
+   ]
+  },
+  {
+   "origen": "LAmp.art60.p2",
+   "ini": 214,
+   "ruta": "artículo 184",
+   "candidatos": [
+    "LAmp.art184"
+   ]
+  },
+  {
+   "origen": "LAmp.art63.frII.p1",
+   "ini": 160,
+   "ruta": "artículo 27",
+   "candidatos": [
+    "LAmp.art27"
+   ]
+  },
+  {
+   "origen": "LAmp.art75.p2",
+   "ini": 31,
+   "ruta": "párrafo (anterior)",
+   "candidatos": [
+    "LAmp.art75.p1"
+   ]
+  },
+  {
+   "origen": "LAmp.art88.p4",
+   "ini": 118,
+   "ruta": "párrafo (anterior)",
+   "candidatos": [
+    "LAmp.art88.p3"
+   ]
+  },
+  {
+   "origen": "LAmp.art112.p2",
+   "ini": 22,
+   "ruta": "artículo 20",
+   "candidatos": [
+    "LAmp.art20"
+   ]
+  },
+  {
+   "origen": "LAmp.art129.frXIII.p1",
+   "ini": 129,
+   "ruta": "artículo 27",
+   "candidatos": [
+    "CPEUM.art27"
+   ]
+  },
+  {
+   "origen": "LAmp.art190.p3",
+   "ini": 89,
+   "ruta": "artículo 135",
+   "candidatos": [
+    "LAmp.art135"
+   ]
+  },
+  {
+   "origen": "LAmp.art198.p2",
+   "ini": 257,
+   "ruta": "artículo 193, párrafo 4",
+   "candidatos": [
+    "LAmp.art193.p4"
+   ]
+  },
+  {
+   "origen": "LAmp.art202.p1",
+   "ini": 172,
+   "ruta": "artículo 210",
+   "candidatos": [
+    "LAmp.art210"
+   ]
+  },
+  {
+   "origen": "LAmp.art209.p1",
+   "ini": 661,
+   "ruta": "artículo 262, fracción IV",
+   "candidatos": [
+    "LAmp.art262.frIV"
+   ]
+  },
+  {
+   "origen": "LAmp.art218.p2",
+   "ini": 44,
+   "ruta": "apartado (siguiente)",
+   "candidatos": [
+    "LAmp.art218.frIII"
+   ]
+  },
+  {
+   "origen": "LAmp.art232.p3",
+   "ini": 103,
+   "ruta": "párrafo (anterior)",
+   "candidatos": [
+    "LAmp.art232.p2"
+   ]
+  },
+  {
+   "origen": "LAmp.art244.p1",
+   "ini": 15,
+   "ruta": "artículo 27, fracción III, inciso B",
+   "candidatos": [
+    "LAmp.art27.frIII.incB"
+   ]
+  },
+  {
+   "origen": "LAmp.art247.p1",
+   "ini": 20,
+   "ruta": "artículo 68",
+   "candidatos": [
+    "LAmp.art68"
+   ]
+  },
+  {
+   "origen": "LAmp.dec2014-07-14.tr1.p1",
+   "ini": 170,
+   "ruta": "transitorio (siguiente)",
+   "candidatos": [
+    "LAmp.dec2014-07-14.tr8"
+   ]
+  },
+  {
+   "origen": "LAmp.dec2014-07-14.tr1.p1",
+   "ini": 170,
+   "ruta": "transitorio (siguiente)",
+   "candidatos": [
+    "LAmp.dec2014-07-14.tr11"
+   ]
+  },
+  {
+   "origen": "LAmp.dec2014-07-14.tr1.p1",
+   "ini": 170,
+   "ruta": "transitorio (siguiente)",
+   "candidatos": [
+    "LAmp.dec2014-07-14.tr33"
+   ]
+  },
+  {
+   "origen": "LAmp.dec2014-07-14.tr1.p1",
+   "ini": 170,
+   "ruta": "transitorio (siguiente)",
+   "candidatos": [
+    "LAmp.dec2014-07-14.tr34"
+   ]
+  },
+  {
+   "origen": "LAmp.dec2014-07-14.tr10.p1",
+   "ini": 481,
+   "ruta": "artículo 78",
+   "candidatos": [
+    "CPEUM.art78"
+   ]
+  },
+  {
+   "origen": "LAmp.dec2014-07-14.tr10.frII.p1",
+   "ini": 111,
+   "ruta": "fracción I",
+   "candidatos": [
+    "LAmp.dec2014-07-14.tr10.frI"
+   ]
+  },
+  {
+   "origen": "LAmp.dec2014-07-14.tr10.p2",
+   "ini": 16,
+   "ruta": "artículo (este mismo)",
+   "candidatos": [
+    "LAmp.dec2014-07-14.tr10"
+   ]
+  },
+  {
+   "origen": "LAmp.dec2014-07-14.tr10.p3",
+   "ini": 299,
+   "ruta": "transitorio 8",
+   "candidatos": [
+    "LAmp.dec2014-07-14.tr8"
+   ]
+  },
+  {
+   "origen": "LAmp.dec2014-07-14.tr10.p3",
+   "ini": 543,
+   "ruta": "artículo 27",
+   "candidatos": [
+    "CPEUM.art27"
+   ]
+  },
+  {
+   "origen": "LAmp.dec2014-07-14.tr10.p3",
+   "ini": 543,
+   "ruta": "artículo 105",
+   "candidatos": [
+    "CPEUM.art105"
+   ]
+  },
+  {
+   "origen": "LAmp.dec2014-07-14.tr12.p2",
+   "ini": 543,
+   "ruta": "transitorio 8, fracción III",
+   "candidatos": [
+    "CPEUM.dec2013-06-11.tr8.frIII"
+   ]
+  },
+  {
+   "origen": "LAmp.dec2014-07-14.tr12.p6",
+   "ini": 180,
+   "ruta": "artículo 131, párrafo 1",
+   "candidatos": []
+  },
+  {
+   "origen": "LAmp.dec2014-07-14.tr12.frX.incA.p1",
+   "ini": 224,
+   "ruta": "transitorio 8, fracción III",
+   "candidatos": [
+    "CPEUM.dec2013-06-11.tr8.frIII"
+   ]
+  },
+  {
+   "origen": "LAmp.dec2014-07-14.tr45.p1",
+   "ini": 487,
+   "ruta": "artículo 27",
+   "candidatos": [
+    "CPEUM.art27"
+   ]
+  },
+  {
+   "origen": "LAmp.dec2021-05-20.tr12.p1",
+   "ini": 340,
+   "ruta": "artículo 88",
+   "candidatos": []
+  }
+ ],
+ "articulos": [
+  "CPEUM.art53",
+  "CPEUM.art10",
+  "CPEUM.art98",
+  "CPEUM.art6",
+  "CPEUM.art71",
+  "CPEUM.art48",
+  "CPEUM.art44",
+  "CPEUM.art61",
+  "LAmp.art58",
+  "LAmp.art47",
+  "LAmp.art129",
+  "LAmp.art213",
+  "LAmp.art212",
+  "LAmp.art18",
+  "LAmp.art199",
+  "LAmp.art139",
+  "CPEUM.dec2013-06-11.tr14",
+  "CPEUM.dec1997-03-20.tr1",
+  "CPEUM.dec2011-06-10.tr5",
+  "CPEUM.dec2010-04-27.trU"
+ ]
+}

@@ -1,0 +1,236 @@
+"""Red de leyes, paso 3: separa cada ley en divisiones, artículos y párrafos.
+
+  python -I scripts/r3_articulos.py [CLAVE ...]
+
+Solo el cuerpo de la ley: los transitorios y los decretos de reforma quedan fuera.
+Un encabezado cuenta solo si respeta el orden de los artículos (la cadena creciente más larga);
+así una línea que empieza con «Artículo 5 de la Ley…» no se toma por un artículo nuevo.
+Salidas: datos/red/leyes/CLAVE.json y datos/red/reporte_articulos.json
+"""
+import bisect
+import collections
+import concurrent.futures as cf
+import json
+import re
+import sys
+import unicodedata
+from pathlib import Path
+
+RAIZ = Path(__file__).resolve().parent.parent
+TXT, SAL = RAIZ / "datos/red/texto", RAIZ / "datos/red/leyes"
+LAT = ("bis", "ter", "quater", "quintus", "quinquies", "quinque", "sexties", "sexies", "sextus", "septies", "septimus", "octies", "octavus", "nonies", "novenus",
+       "decies", "undecies", "duodecies", "terdecies", "quaterdecies", "quindecies")
+_l = r"(?:" + "|".join(sorted((x.replace("quater", "qu[aá]ter") for x in LAT), key=len, reverse=True)) + r")"
+# 15, 1o., 1,099, 15-A, 15 A, 15 Bis, 15 Bis 1, 32-B Bis, 684-A
+SUF = rf"(?:\s*[-–]\s*[A-ZÑ]{{1,2}}(?![\wáéíóúÁÉÍÓÚ])|[-–]\d{{1,2}}(?=\s*[.\-–])|\s+[A-Za-zÑ](?=\s*[.\-–]|\s*$|\s+bis)|\s*[-–]?\s*{_l}(?![\wáéíóú])(?:\s*[-–]?\s*(?:\d{{1,2}}(?![\d.,]\d)|[A-Z](?![\wáéíóú])))?)"
+RE_CAB = re.compile(rf"\s*(?:ART[IÍ]CULO|Art[ií]culo|Art\.)\s+(\d{{1,3}},\d{{3}}|\d{{1,4}})\s*(?:/?[oO](?![\wáéíóú])|º|°|(?-i:a)(?=\.))?(?:\.(?=\s?[-–]\s?[A-ZÑ]{{1,2}}(?:\s+bis)?\s*[.\-–]|\s+{_l}))?((?:{SUF}){{0,2}})\s*(\.\s*[-–—]?|[-–—]|:|(?=\s*$)|(?=\s+[A-ZÁÉÍÓÚ(]))", re.I)
+RE_CAB1 = re.compile(r"\s*(?:ART|Art)")
+RE_TRANS = re.compile(r"(?i)^\s*(?:art[ií]culos?\s+)?t\s?r\s?a\s?n\s?s\s?i\s?t\s?o\s?r\s?i\s?[oa]\s?s?\s*[.:]?\s*-?$")
+ORD = r"(?:primer[oa]?|segund[oa]|tercer[oa]?|cuart[oa]|quint[oa]|sext[oa]|s[eé]ptim[oa]|octav[oa]|noven[oa]|d[eé]cim[oa]\s?\w*|und[eé]cim[oa]|duod[eé]cim[oa]|vig[eé]sim[oa]\s?\w*|trig[eé]sim[oa]\s?\w*|[uú]nic[oa]|preliminar|[IVXLC]+(?:\s*[-–]?\s*(?:bis|ter|qu[aá]ter|[A-Z]))?(?:\s\d)?|\d{1,2}|[A-Z])"
+RE_DIV = re.compile(rf"^\s*(LIBRO|T[IÍ]TULO|CAP[IÍ]TULO|SECCI[OÓ]N|APARTADO)\s+({ORD})(?![\wáéíóú])\s*[.:\-–]*\s*(.*)$", re.I)
+NIVEL = {"libro": 1, "titulo": 2, "capitulo": 3, "seccion": 4, "apartado": 5}
+RE_NOTA = re.compile(r"^[(]?(?:Art[ií]culo|Fracci[oó]n|P[aá]rrafo|Inciso|Sub ?inciso|Apartado|Numeral|Base|Reforma|Fe de erratas|Denominaci[oó]n|Cap[ií]tulo|T[ií]tulo|Secci[oó]n|Libro|Encabezado|Tabla|Tarifa|Cuadro|Rubro|Ep[ií]grafe|Subsecci[oó]n|N[uú]mero|Punto|Anexo|Cantidad|Ver|Aclaraci[oó]n|Declarad|Definici[oó]n)"
+                     r"[^\n]{0,400}?DOF[ -]*\d{2}-\d{2}-\d{4}", re.I)
+RE_DEROG = re.compile(r"^(?:\W*(?:se\s+)?derog(?:a|an|ad[oa]s?)\b\W*)+$", re.I)
+RE_DER1 = re.compile(r"^\W*(?:se\s+)?derog(?:a|an|ad[oa]s?)\s*(?:[.)]|Nota)", re.I)
+ORDINALES = {x: i for i, x in enumerate("primero segundo tercero cuarto quinto sexto septimo octavo noveno decimo undecimo duodecimo".split(), 1)}
+RE_PAL = re.compile(r"\s*(?:ART[IÍ]CULO|Art[ií]culo)\s+([A-Za-zÁÉÍÓÚáéíóú]+)\s*(\.\s*[-–]?|[-–])")
+
+
+def llano(s):
+    return "".join(c for c in unicodedata.normalize("NFD", s) if not unicodedata.combining(c)).lower()
+
+
+def etiqueta(num, suf):
+    """('48', ' BIS 1') -> '48 Bis 1'; ('15', ' - A') -> '15-A'"""
+    n = str(int(num.replace(",", "")))
+    s = re.sub(r"[-–]", " ", suf or "").split()
+    out = n
+    for x in s:
+        k = llano(x)
+        if k in LAT:
+            out += " " + k.capitalize()
+        elif x.isdigit():
+            out += " " + x
+        else:
+            out += "-" + x.upper()
+    return out
+
+
+def lineas(texto):
+    """Quita los encabezados y pies que se repiten en cada página. -> [(página, línea)]"""
+    pags = texto.split("\f")
+    veces = collections.Counter(l.strip() for p in pags for l in {re.sub(r"\s+", " ", x.strip()) for x in p.split("\n")[:9]} if l.strip())
+    rep = {l for l, n in veces.items() if n > max(3, len(pags) * .5)}
+    out = []
+    for i, p in enumerate(pags, 1):
+        L = p.split("\n")
+        for j, l in enumerate(L):
+            s = re.sub(r"\s+", " ", l.strip())
+            if (j < 9 and s in rep) or re.fullmatch(r"\d+ de \d+", s) or (j < 9 and re.match(r"(?:CÁMARA DE DIPUTADOS DEL H|Secretar[ií]a (?:General|de Servicios Parl)|[ÚU]ltima Reforma DOF|Nuev[oa] (?:Ley|C[oó]digo) DOF)", s)):
+                continue
+            out.append((i, l.rstrip()))
+        out.append((i, ""))
+    # nota de reforma en la misma línea que el artículo: se separa
+    sep = []
+    for i, l in out:
+        m = re.search(r"\s{6,}(?=\(?(?:Art[ií]culo|Fracci[oó]n|P[aá]rrafo|Inciso|Reforma)\s[^.]{0,60}DOF)", l)
+        sep += [(i, l[:m.start()]), (i, l[m.end():])] if m and l[:m.start()].strip() else [(i, l)]
+    return sep
+
+
+def cadena(cands):
+    """Subcadena no decreciente más larga (por número); los que tienen separador claro valen más."""
+    if not cands:
+        return []
+    mejor, previo = [], []
+    # Fenwick de máximos sobre el número de artículo
+    tam = max(c[1] for c in cands) + 2
+    arb = [(0, -1)] * (tam + 1)
+    for i, c in enumerate(cands):
+        k, m = c[1] + 1, (0, -1)
+        while k > 0:
+            m = max(m, arb[k]); k -= k & -k
+        v = m[0] + c[4]
+        mejor.append(v); previo.append(m[1])
+        k = c[1] + 1
+        while k <= tam:
+            arb[k] = max(arb[k], (v, i)); k += k & -k
+    i = max(range(len(cands)), key=lambda j: mejor[j])
+    sal = []
+    while i >= 0:
+        sal.append(i); i = previo[i]
+    return sal[::-1]
+
+
+def corta_cuerpo(L):
+    """Posición donde empiezan los transitorios: el primer rótulo tras el cual la numeración no continúa."""
+    cab = []
+    for i, (_, l) in enumerate(L):
+        if RE_CAB1.match(l) and (m := RE_CAB.match(l)):
+            cab.append((i, int(m.group(1).replace(",", ""))))
+    pos = [c[0] for c in cab]
+    for i, (_, l) in enumerate(L):
+        if RE_TRANS.match(l):
+            k = bisect.bisect(pos, i)
+            if k < 1:
+                continue
+            antes = max(n for _, n in cab[max(0, k - 6):k])
+            sig = [n for _, n in cab[k:k + 3]]
+            if len(sig) == 3 and all(antes < n <= antes + 6 for n in sig):
+                continue
+            return i
+    return len(L)
+
+
+def una(ley):
+    L = lineas((TXT / f"{ley}.a.txt").read_text("utf-8"))
+    L = L[:corta_cuerpo(L)]
+    cands = []
+    for i, (pag, l) in enumerate(L):
+        if RE_CAB1.match(l) and (m := RE_CAB.match(l)):
+            resto = l[m.end():]
+            if re.match(r"\s*(?:reformad|adicionad|derogad)[oa]s? DOF", resto, re.I):
+                continue
+            fuerte = bool(m.group(3).strip()) or not resto.strip()
+            previa = L[i - 1][1].strip() if i else ""
+            cands.append((i, int(m.group(1).replace(",", "")), etiqueta(m.group(1), m.group(2)), m.end(), 1.0 if fuerte and not previa else .55 if fuerte else .3))
+    if len(cands) < 2:                                                # leyes breves con «ARTÍCULO PRIMERO»
+        for i, (_, l) in enumerate(L):
+            if (m := RE_PAL.match(l)) and llano(m.group(1)) in ORDINALES:
+                n = ORDINALES[llano(m.group(1))]
+                cands.append((i, n, str(n), m.end(), 1.0))
+    elegidos, vistos, dup = {}, set(), []
+    for k in cadena(cands):
+        i, n, et, fin, _ = cands[k]
+        if et in vistos:
+            dup.append(et)
+            continue
+        vistos.add(et)
+        elegidos[i] = (et, fin)
+    divs, arts, pila, act, bloque, pend = [], [], [], None, [], None
+
+    def cierra():
+        nonlocal bloque, pend
+        if not bloque:
+            return
+        s = re.sub(r"\s+", " ", " ".join(bloque)).strip()
+        centrado = min(len(b) - len(b.lstrip()) for b in bloque) > 12
+        bloque = []
+        if not s:
+            return
+        if RE_NOTA.match(s):
+            if act is not None:
+                act["notas"].append(s)
+            return
+        d = RE_DIV.match(s)
+        if d and len(s) < 260 and not s.rstrip().endswith((";", ",")) and (centrado or d.group(1).isupper() or d.group(1)[0].isupper() and len(s) < 60):
+            niv = NIVEL[llano(d.group(1))]
+            while pila and divs[pila[-1]]["nivel"] >= niv:
+                pila.pop()
+            divs.append({"tipo": llano(d.group(1)), "num": d.group(2), "nombre": d.group(3).strip(), "nivel": niv, "padre": pila[-1] if pila else -1})
+            pila.append(len(divs) - 1)
+            pend = pila[-1]
+            return
+        if pend is not None and (centrado or s.isupper()) and len(s) < 260 and not divs[pend]["nombre"]:
+            divs[pend]["nombre"] = s
+            return
+        if centrado and len(s) < 200 and not re.search(r"[.;:,]$", s) and not re.match(r"^\W*(?:se\s+)?deroga", s, re.I) and act is not None and act["p"]:
+            return                                                    # rótulo suelto entre artículos
+        if act is not None:
+            if act["p"] and s[:1].islower() and not re.match(r"[a-zñ]\s?[).]|[ivx]+[).]", s) and not re.search(r"[.;:]$", act["p"][-1]):
+                act["p"][-1] += " " + s                               # párrafo partido por el cambio de página
+            else:
+                act["p"].append(s)
+
+    for i, (pag, l) in enumerate(L):
+        if i in elegidos:
+            cierra()
+            et, fin = elegidos[i]
+            pend = None
+            act = {"et": et, "pag": pag, "div": pila[-1] if pila else -1, "p": [], "notas": []}
+            arts.append(act)
+            if l[fin:].strip(" .-–"):
+                bloque = [l[fin:]]
+            continue
+        if not l.strip():
+            cierra()
+            continue
+        if RE_DIV.match(l) and len(l) - len(l.lstrip()) > 12:
+            cierra()
+        elif bloque and RE_NOTA.match(l.strip()):
+            cierra()
+        bloque.append(l)
+    cierra()
+    for a in arts:
+        t = " ".join(a["p"])
+        # todo el texto es «(Se deroga)»; lo que sigue, si es breve, es una nota o el rótulo del capítulo también derogado
+        a["der"] = bool(RE_DEROG.match(t)) or bool(RE_DER1.match(t) and (len(t) < 130 or "Nota:" in t[:40]) and not re.search(r"(?:^|\s)(?:[IVX]+\s*[.\-)]|[a-z]\))", t)) or (
+            not t and any(re.search(r"[Aa]rt[ií]culo[^.]*derogado|Derogado", n) for n in a["notas"][-1:]))
+        a["vacio"] = not t
+        if a["der"]:
+            a["notas"] += re.findall(r"(?:Art[ií]culo|Cap[ií]tulo|T[ií]tulo|Fe de erratas|Derogado|Nota:)[^.]*DOF[^.]*", t)
+            a["p"] = ["(Se deroga)."]
+    (SAL / f"{ley}.json").write_text(json.dumps({"id": ley, "divisiones": divs, "articulos": arts}, ensure_ascii=False, separators=(",", ":")), "utf-8")
+    nums = sorted({int(re.match(r"\d+", a["et"]).group()) for a in arts})
+    faltan = sorted(set(range(1, (nums[-1] if nums else 0) + 1)) - set(nums))
+    return {"ley": ley, "articulos": len(arts), "derogados": sum(a["der"] for a in arts), "vacios": [a["et"] for a in arts if a["vacio"] and not a["der"]],
+            "ultimo": nums[-1] if nums else 0, "faltan": faltan, "repetidos": dup, "divisiones": len(divs), "letras": sum(len(p) for a in arts for p in a["p"])}
+
+
+def main():
+    sys.stdout.reconfigure(encoding="utf-8")
+    SAL.mkdir(parents=True, exist_ok=True)
+    ids = sys.argv[1:] or [x["id"] for x in json.loads((RAIZ / "fuentes/leyes.json").read_text("utf-8"))["leyes"]]
+    with cf.ProcessPoolExecutor(6) as ex:
+        R = list(ex.map(una, ids, chunksize=4))
+    if not sys.argv[1:]:
+        (RAIZ / "datos/red/reporte_articulos.json").write_text(json.dumps(R, ensure_ascii=False, indent=0), "utf-8")
+    print(len(R), "leyes,", sum(r["articulos"] for r in R), "artículos,", sum(r["derogados"] for r in R), "derogados,", sum(r["letras"] for r in R) // 10**6, "M de letras,", sum(r["divisiones"] for r in R), "divisiones")
+    for r in R:
+        if r["faltan"] or r["vacios"] or r["repetidos"] or r["articulos"] < 4:
+            print(r["ley"], r["articulos"], "últ", r["ultimo"], "| faltan", len(r["faltan"]), r["faltan"][:12], "| vacíos", len(r["vacios"]), r["vacios"][:5], "| rep", r["repetidos"][:5])
+
+
+if __name__ == "__main__":
+    main()

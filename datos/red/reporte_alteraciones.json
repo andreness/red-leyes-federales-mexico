@@ -1,0 +1,52 @@
+[
+ {
+  "caso": "copia sin alterar (control)",
+  "aceptada": true,
+  "esperado": true
+ },
+ {
+  "caso": "una letra cambiada en una cita",
+  "aceptada": false,
+  "esperado": true
+ },
+ {
+  "caso": "una cita corrida una letra",
+  "aceptada": false,
+  "esperado": true
+ },
+ {
+  "caso": "un destino que no existe",
+  "aceptada": false,
+  "esperado": true
+ },
+ {
+  "caso": "un «inexistente» que sí existe",
+  "aceptada": false,
+  "esperado": true
+ },
+ {
+  "caso": "un artículo vigente marcado como problema comprobado",
+  "aceptada": false,
+  "esperado": true
+ },
+ {
+  "caso": "una letra de más en el párrafo",
+  "aceptada": false,
+  "esperado": true
+ },
+ {
+  "caso": "un párrafo de una ley inventada",
+  "aceptada": false,
+  "esperado": true
+ },
+ {
+  "caso": "una cita borrada",
+  "aceptada": false,
+  "esperado": true
+ },
+ {
+  "caso": "un problema comprobado que se oculta",
+  "aceptada": false,
+  "esperado": true
+ }
+]

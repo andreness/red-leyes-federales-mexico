@@ -1,0 +1,13 @@
+# Se vuelven a crear con los programas
+fuentes/leyes/
+datos/red/texto/
+datos/reporte_lean.json
+lean/build/
+__pycache__/
+
+# Material local que no forma parte de la herramienta
+.claude/
+*.lnk
+linkedin/
+piloto/
+revision/como_funciona.html

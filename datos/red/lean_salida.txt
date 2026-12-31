@@ -1,0 +1,60 @@
+  RedGeneral: bien (1.1 s) 
+  RedCarga: bien (1.4 s) 
+  RedIndice: bien (36.9 s) 
+  RedLote1: bien (7.7 s) rafos y 300 citas
+Lote: 211 párrafos y 300 citas
+Lote: 215 párrafos y 300 citas
+Lote: 197 párrafos y 300 citas
+  RedLote2: bien (7.6 s) rafos y 300 citas
+Lote: 203 párrafos y 300 citas
+Lote: 253 párrafos y 300 citas
+Lote: 217 párrafos y 300 citas
+  RedLote3: bien (7.7 s) rafos y 300 citas
+Lote: 233 párrafos y 300 citas
+Lote: 210 párrafos y 300 citas
+Lote: 224 párrafos y 300 citas
+  RedLote4: bien (7.1 s) rafos y 300 citas
+Lote: 154 párrafos y 300 citas
+Lote: 199 párrafos y 300 citas
+Lote: 169 párrafos y 300 citas
+  RedLote5: bien (7.3 s) rafos y 300 citas
+Lote: 249 párrafos y 300 citas
+Lote: 241 párrafos y 300 citas
+Lote: 238 párrafos y 300 citas
+  RedLote6: bien (7.3 s) rafos y 300 citas
+Lote: 175 párrafos y 300 citas
+Lote: 228 párrafos y 300 citas
+Lote: 230 párrafos y 300 citas
+  RedLote7: bien (7.9 s) rafos y 300 citas
+Lote: 228 párrafos y 300 citas
+Lote: 208 párrafos y 300 citas
+Lote: 214 párrafos y 300 citas
+  RedLote8: bien (8.3 s) rafos y 300 citas
+Lote: 244 párrafos y 300 citas
+Lote: 246 párrafos y 300 citas
+Lote: 255 párrafos y 300 citas
+  RedLote9: bien (8.2 s) rafos y 300 citas
+Lote: 257 párrafos y 300 citas
+Lote: 236 párrafos y 300 citas
+Lote: 244 párrafos y 300 citas
+  RedLote10: bien (8.3 s) rafos y 300 citas
+Lote: 223 párrafos y 300 citas
+Lote: 244 párrafos y 300 citas
+Lote: 240 párrafos y 300 citas
+  RedLote11: bien (8.1 s) rafos y 300 citas
+Lote: 228 párrafos y 300 citas
+Lote: 238 párrafos y 300 citas
+Lote: 205 párrafos y 300 citas
+  RedLote12: bien (6.6 s) árrafos y 300 citas
+Lote: 205 párrafos y 300 citas
+Lote: 250 párrafos y 300 citas
+Lote: 13 párrafos y 14 citas
+  RedAuditoria: bien (17.5 s) 
+'Auditoria.red_ids_unicos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Auditoria.red_padres' depends on axioms: [propext, Quot.sound]
+'Auditoria.red_literales' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Auditoria.red_destinos' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Auditoria.red_clases' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Auditoria.red_rojas' depends on axioms: [propext, Classical.choice, Quot.sound]
+'Auditoria.red_cuentas' does not depend on any axioms
+{'valida': 26082, 'fuera': 1365, 'derogada': 553, 'inexistente': 214} comprobados: 442 total 104 s
