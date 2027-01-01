@@ -16,7 +16,6 @@ import sys
 from pathlib import Path
 
 sys.path.insert(0, str(Path(__file__).resolve().parent))
-from r3_articulos import RE_CAB, RE_CAB1, corta_cuerpo, etiqueta, lineas  # noqa: E402
 from r4_citas import IGUALES  # noqa: E402
 
 RAIZ = Path(__file__).resolve().parent.parent
@@ -42,23 +41,6 @@ def variantes(e):
                     yield re.sub(rf"\b{x}\b", y, e)
 
 
-class Segunda:
-    """Encabezados de artículo según la lectura «-raw» del PDF."""
-    def __init__(self):
-        self.c = {}
-
-    def de(self, ley):
-        if ley not in self.c:
-            L = lineas((RED / f"texto/{ley}.b.txt").read_text("utf-8"))
-            L = [l for _, l in L[:corta_cuerpo(L)]]
-            d = collections.defaultdict(list)
-            for i, l in enumerate(L):
-                if RE_CAB1.match(l) and (m := RE_CAB.match(l)):
-                    d[etiqueta(m.group(1), m.group(2))].append(" ".join([l[m.end():], *L[i + 1:i + 3]])[:160])
-            self.c[ley] = d
-        return self.c[ley]
-
-
 def main():
     sys.stdout.reconfigure(encoding="utf-8")
     cat = json.loads((RED / "catalogo.json").read_text("utf-8"))
@@ -66,7 +48,6 @@ def main():
     leyes = {x["id"]: json.loads((RED / f"leyes/{x['id']}.json").read_text("utf-8")) for x in cat if x["tipo"] == "ley"}
     indice = {l: {a["et"]: a["der"] for a in d["articulos"]} for l, d in leyes.items()}
     rangos = {l: [a["et"] for a in d["articulos"]] for l, d in leyes.items()}
-    seg = Segunda()
     rem, textos = [], {}
 
     for l, d in leyes.items():
@@ -115,13 +96,12 @@ def main():
                 if hall and not indice[D][hall]:
                     pon([f"{D}.art{hall}"], None, "destino_unico", None if c["segura"] else "deducido", None if c["segura"] else nota0, e)
                 elif hall:
-                    raw = [x for v in variantes(e) for x in seg.de(D).get(v, [])]
-                    conf = any(re.match(r"\W*(?:se\s+)?derog", x, re.I) for x in raw)
+                    conf = any(leyes[D]["segunda"].get(v) for v in variantes(e))
                     ajena = not (D == l and c["como"] == "actual")       # una ley que se nombra a sí misma suele hablar de la anterior
                     ok = ajena and c["segura"] and c["como"] in expresa and conf and not c["ctx"] and not pasado
                     pon([f"{D}.art{hall}"], None, "destino_unico", "comprobado" if ok else "por confirmar", "El artículo citado está derogado. " + ("" if ok else "" if not (c["segura"] and c["como"] in expresa) else "La ley se nombra a sí misma: podría referirse a la anterior del mismo nombre. " if not ajena else "El texto podría citarlo a propósito. " if conf else "La segunda lectura no lo confirma. ") + nota0, e)
                 else:
-                    raw = any(v in seg.de(D) for v in variantes(e))
+                    raw = any(v in leyes[D]["segunda"] for v in variantes(e))
                     ultimo = max(map(base, rangos[D]), default=0)
                     ok = c["segura"] and c["como"] in expresa and not (D == l and c["como"] == "actual") and not raw and not c["ctx"] and not pasado and len(rangos[D]) > 1
                     # el número base existe pero no con ese añadido: puede ser una letra de fracción mal leída

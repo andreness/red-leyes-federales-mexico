@@ -26,12 +26,12 @@ theorem lote92 : LoteBien indice parrafos92 citas92 27300 27601 := ⟨by decide 
 theorem cuenta92 : totalCitas citas92 .valida = 276 ∧ totalCitas citas92 .derogada = 5 ∧ totalCitas citas92 .inexistente = 0 ∧ totalCitas citas92 .ambigua = 0 ∧ totalCitas citas92 .fuera = 19 ∧
     totalRojas citas92 = 5 ∧ citas92.cuenta (fun _ => true) = 300 := by decide +kernel
 theorem lote93 : LoteBien indice parrafos93 citas93 27600 27901 := ⟨by decide +kernel, by decide +kernel⟩
-theorem cuenta93 : totalCitas citas93 .valida = 288 ∧ totalCitas citas93 .derogada = 0 ∧ totalCitas citas93 .inexistente = 7 ∧ totalCitas citas93 .ambigua = 0 ∧ totalCitas citas93 .fuera = 5 ∧
+theorem cuenta93 : totalCitas citas93 .valida = 279 ∧ totalCitas citas93 .derogada = 15 ∧ totalCitas citas93 .inexistente = 1 ∧ totalCitas citas93 .ambigua = 0 ∧ totalCitas citas93 .fuera = 5 ∧
     totalRojas citas93 = 0 ∧ citas93.cuenta (fun _ => true) = 300 := by decide +kernel
 theorem lote94 : LoteBien indice parrafos94 citas94 27900 28201 := ⟨by decide +kernel, by decide +kernel⟩
 theorem cuenta94 : totalCitas citas94 .valida = 289 ∧ totalCitas citas94 .derogada = 2 ∧ totalCitas citas94 .inexistente = 0 ∧ totalCitas citas94 .ambigua = 0 ∧ totalCitas citas94 .fuera = 9 ∧
     totalRojas citas94 = 1 ∧ citas94.cuenta (fun _ => true) = 300 := by decide +kernel
-theorem lote95 : LoteBien indice parrafos95 citas95 28200 28289 := ⟨by decide +kernel, by decide +kernel⟩
-theorem cuenta95 : totalCitas citas95 .valida = 64 ∧ totalCitas citas95 .derogada = 17 ∧ totalCitas citas95 .inexistente = 0 ∧ totalCitas citas95 .ambigua = 0 ∧ totalCitas citas95 .fuera = 7 ∧
-    totalRojas citas95 = 0 ∧ citas95.cuenta (fun _ => true) = 88 := by decide +kernel
+theorem lote95 : LoteBien indice parrafos95 citas95 28200 28286 := ⟨by decide +kernel, by decide +kernel⟩
+theorem cuenta95 : totalCitas citas95 .valida = 61 ∧ totalCitas citas95 .derogada = 17 ∧ totalCitas citas95 .inexistente = 0 ∧ totalCitas citas95 .ambigua = 0 ∧ totalCitas citas95 .fuera = 7 ∧
+    totalRojas citas95 = 0 ∧ citas95.cuenta (fun _ => true) = 85 := by decide +kernel
 end Auditoria

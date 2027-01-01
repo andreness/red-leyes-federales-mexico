@@ -1,12 +1,12 @@
 {
  "nodos": 44067,
- "remisiones": 28288,
+ "remisiones": 28285,
  "entre_leyes": 9549,
  "clases": [
   [
    "valida",
    null,
-   25473
+   25461
   ],
   [
    "fuera",
@@ -16,7 +16,7 @@
   [
    "valida",
    "deducido",
-   722
+   706
   ],
   [
    "derogada",
@@ -36,22 +36,22 @@
   [
    "inexistente",
    "por confirmar",
-   186
+   169
   ],
   [
    "valida",
    "por confirmar",
-   50
+   47
+  ],
+  [
+   "derogada",
+   null,
+   98
   ],
   [
    "inexistente",
    "comprobado",
    12
-  ],
-  [
-   "derogada",
-   null,
-   53
   ]
  ]
 }

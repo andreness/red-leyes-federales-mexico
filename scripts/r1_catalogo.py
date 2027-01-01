@@ -3,7 +3,7 @@
   python -I scripts/r1_catalogo.py
 
 Lee la lista de la Cámara de Diputados, descarga cada PDF una sola vez y anota dirección, fecha y huella
-en fuentes/leyes.json. Un PDF ya descargado no se sobrescribe: solo se comprueba su huella.
+en fuentes/leyes.json. Un PDF ya descargado solo se reemplaza si su huella no es la anotada.
 """
 import concurrent.futures as cf
 import datetime as dt
@@ -76,14 +76,13 @@ def main():
     fijas = json.loads((RAIZ / "fuentes/manifiesto.json").read_text("utf-8"))["fuentes"]
 
     def una(c):
-        fijo = c["id"] in fijas
-        p = RAIZ / "fuentes/originales" / f"{c['id']}.pdf" if fijo else CARPETA / f"{c['id']}.pdf"
         reg = previas.get(c["id"])
-        if p.exists():
-            h = hashlib.sha256(p.read_bytes()).hexdigest()
-            espera = fijas[c["id"]]["sha256"] if fijo else reg and reg["sha256"]
-            if espera and h != espera:
-                raise SystemExit(f"{p}: la huella no coincide")
+        fijo = c["id"] in fijas and not (reg and reg["archivo"].startswith("fuentes/leyes/"))   # las dos leyes del mapa a detalle, mientras no se reformen
+        p = RAIZ / "fuentes/originales" / f"{c['id']}.pdf" if fijo else CARPETA / f"{c['id']}.pdf"
+        h = hashlib.sha256(p.read_bytes()).hexdigest() if p.exists() else None
+        if fijo and h and h != fijas[c["id"]]["sha256"]:
+            raise SystemExit(f"{p}: la huella no coincide")
+        if h and (fijo or not reg or h == reg["sha256"]):
             if reg:
                 return reg
             mod = None

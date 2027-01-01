@@ -10,6 +10,8 @@ sys.path[:0] = [str(BASE), str(BASE.parent / "scripts")]
 import actualizar as ac  # noqa: E402
 import dof  # noqa: E402
 import leer  # noqa: E402
+import r4_citas as r4  # noqa: E402
+import r7_mapa as r7  # noqa: E402
 
 
 def art(et, texto, nota=None, derogado=False):
@@ -84,6 +86,25 @@ class Lectura(unittest.TestCase):
     def test_cita_al_principio_del_renglon_no_es_encabezado(self):
         a = self.lee("   Artículo 1.- Según la documentación a que se refiere el", "Artículo 2 de la presente Ley.", "", "   Artículo 2.- El bueno.", "", "   Artículo 3.- Otro.")
         self.assertEqual((a["1"]["p"], a["2"]["p"]), (["Según la documentación a que se refiere el Artículo 2 de la presente Ley."], ["El bueno."]))
+
+
+class Mapa(unittest.TestCase):
+    def test_cuando_deja_de_regir_una_ley(self):
+        for ficha, espera in (
+            ("DOF 07/11/2025 Ley abrogada el 01/01/2027 DOF 13/11/2026", ("2027-01-01", "abrogada")),
+            ("DOF 21/11/2025 Presupuesto abrogado el 02/01/2027 DOF 27/11/2026", (None, None)),                                         # todavía no llega la fecha
+            ("DOF 29/12/1992 Ley Abrogada DOF 22/05/2026", ("2026-05-22", "abrogada")),
+            ("DOF 24/02/1943 ( Abrogado en un plazo que no exceda del 01/04/2027 ) Notificación 17/06/2025 Sentencia SCJN", (None, None)),
+            ("DOF 02/03/2023 ( Declaratoria de Invalidez de la Ley DOF 24/11/2023 ) DOF 24/11/2023 Sentencia SCJN", ("2023-11-24", "invalidada por la Suprema Corte")),
+            ('DOF 22/11/1996 ( "Recupera vigencia" por Declaratoria de Invalidez DOF 24/11/2023 ) DOF 14/11/2025', (None, None)),
+            ("DOF 01/04/1970 DOF 14/05/2026", (None, None)),
+        ):
+            with self.subTest(ficha):
+                self.assertEqual(r4.termino(ficha, "2027-01-01"), espera)
+
+    def test_ley_nueva_sin_materia(self):
+        g = r7.materias(["CPEUM", "LIF_2028", "LNUEVA"])
+        self.assertEqual(g, {"Constitución, Congreso y elecciones": ["CPEUM"], "Impuestos y presupuesto": ["LIF_2028"], r7.NUEVAS: ["LNUEVA"]})
 
 
 class Diario(unittest.TestCase):

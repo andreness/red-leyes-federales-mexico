@@ -30,10 +30,10 @@ theorem lote37 : LoteBien indice parrafos37 citas37 10800 11101 := ⟨by decide 
 theorem cuenta37 : totalCitas citas37 .valida = 226 ∧ totalCitas citas37 .derogada = 8 ∧ totalCitas citas37 .inexistente = 42 ∧ totalCitas citas37 .ambigua = 0 ∧ totalCitas citas37 .fuera = 24 ∧
     totalRojas citas37 = 8 ∧ citas37.cuenta (fun _ => true) = 300 := by decide +kernel
 theorem lote38 : LoteBien indice parrafos38 citas38 11100 11401 := ⟨by decide +kernel, by decide +kernel⟩
-theorem cuenta38 : totalCitas citas38 .valida = 279 ∧ totalCitas citas38 .derogada = 7 ∧ totalCitas citas38 .inexistente = 9 ∧ totalCitas citas38 .ambigua = 0 ∧ totalCitas citas38 .fuera = 5 ∧
+theorem cuenta38 : totalCitas citas38 .valida = 278 ∧ totalCitas citas38 .derogada = 7 ∧ totalCitas citas38 .inexistente = 9 ∧ totalCitas citas38 .ambigua = 0 ∧ totalCitas citas38 .fuera = 6 ∧
     totalRojas citas38 = 13 ∧ citas38.cuenta (fun _ => true) = 300 := by decide +kernel
 theorem lote39 : LoteBien indice parrafos39 citas39 11400 11701 := ⟨by decide +kernel, by decide +kernel⟩
-theorem cuenta39 : totalCitas citas39 .valida = 289 ∧ totalCitas citas39 .derogada = 3 ∧ totalCitas citas39 .inexistente = 2 ∧ totalCitas citas39 .ambigua = 0 ∧ totalCitas citas39 .fuera = 6 ∧
+theorem cuenta39 : totalCitas citas39 .valida = 290 ∧ totalCitas citas39 .derogada = 3 ∧ totalCitas citas39 .inexistente = 2 ∧ totalCitas citas39 .ambigua = 0 ∧ totalCitas citas39 .fuera = 5 ∧
     totalRojas citas39 = 3 ∧ citas39.cuenta (fun _ => true) = 300 := by decide +kernel
 theorem lote40 : LoteBien indice parrafos40 citas40 11700 12001 := ⟨by decide +kernel, by decide +kernel⟩
 theorem cuenta40 : totalCitas citas40 .valida = 257 ∧ totalCitas citas40 .derogada = 21 ∧ totalCitas citas40 .inexistente = 2 ∧ totalCitas citas40 .ambigua = 0 ∧ totalCitas citas40 .fuera = 20 ∧

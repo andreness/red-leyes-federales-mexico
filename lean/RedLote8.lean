@@ -27,14 +27,14 @@ theorem lote60 : LoteBien indice parrafos60 citas60 17700 18001 := ⟨by decide 
 theorem cuenta60 : totalCitas citas60 .valida = 289 ∧ totalCitas citas60 .derogada = 10 ∧ totalCitas citas60 .inexistente = 0 ∧ totalCitas citas60 .ambigua = 0 ∧ totalCitas citas60 .fuera = 1 ∧
     totalRojas citas60 = 10 ∧ citas60.cuenta (fun _ => true) = 300 := by decide +kernel
 theorem lote61 : LoteBien indice parrafos61 citas61 18000 18301 := ⟨by decide +kernel, by decide +kernel⟩
-theorem cuenta61 : totalCitas citas61 .valida = 288 ∧ totalCitas citas61 .derogada = 9 ∧ totalCitas citas61 .inexistente = 0 ∧ totalCitas citas61 .ambigua = 0 ∧ totalCitas citas61 .fuera = 3 ∧
+theorem cuenta61 : totalCitas citas61 .valida = 287 ∧ totalCitas citas61 .derogada = 9 ∧ totalCitas citas61 .inexistente = 0 ∧ totalCitas citas61 .ambigua = 0 ∧ totalCitas citas61 .fuera = 4 ∧
     totalRojas citas61 = 9 ∧ citas61.cuenta (fun _ => true) = 300 := by decide +kernel
 theorem lote62 : LoteBien indice parrafos62 citas62 18300 18601 := ⟨by decide +kernel, by decide +kernel⟩
-theorem cuenta62 : totalCitas citas62 .valida = 269 ∧ totalCitas citas62 .derogada = 23 ∧ totalCitas citas62 .inexistente = 2 ∧ totalCitas citas62 .ambigua = 0 ∧ totalCitas citas62 .fuera = 6 ∧
-    totalRojas citas62 = 23 ∧ citas62.cuenta (fun _ => true) = 300 := by decide +kernel
+theorem cuenta62 : totalCitas citas62 .valida = 268 ∧ totalCitas citas62 .derogada = 25 ∧ totalCitas citas62 .inexistente = 2 ∧ totalCitas citas62 .ambigua = 0 ∧ totalCitas citas62 .fuera = 5 ∧
+    totalRojas citas62 = 25 ∧ citas62.cuenta (fun _ => true) = 300 := by decide +kernel
 theorem lote63 : LoteBien indice parrafos63 citas63 18600 18901 := ⟨by decide +kernel, by decide +kernel⟩
-theorem cuenta63 : totalCitas citas63 .valida = 274 ∧ totalCitas citas63 .derogada = 17 ∧ totalCitas citas63 .inexistente = 1 ∧ totalCitas citas63 .ambigua = 0 ∧ totalCitas citas63 .fuera = 8 ∧
-    totalRojas citas63 = 15 ∧ citas63.cuenta (fun _ => true) = 300 := by decide +kernel
+theorem cuenta63 : totalCitas citas63 .valida = 276 ∧ totalCitas citas63 .derogada = 15 ∧ totalCitas citas63 .inexistente = 1 ∧ totalCitas citas63 .ambigua = 0 ∧ totalCitas citas63 .fuera = 8 ∧
+    totalRojas citas63 = 13 ∧ citas63.cuenta (fun _ => true) = 300 := by decide +kernel
 theorem lote64 : LoteBien indice parrafos64 citas64 18900 19201 := ⟨by decide +kernel, by decide +kernel⟩
 theorem cuenta64 : totalCitas citas64 .valida = 296 ∧ totalCitas citas64 .derogada = 1 ∧ totalCitas citas64 .inexistente = 0 ∧ totalCitas citas64 .ambigua = 0 ∧ totalCitas citas64 .fuera = 3 ∧
     totalRojas citas64 = 0 ∧ citas64.cuenta (fun _ => true) = 300 := by decide +kernel

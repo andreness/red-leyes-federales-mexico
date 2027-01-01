@@ -24,10 +24,10 @@ theorem lote83 : LoteBien indice parrafos83 citas83 24600 24901 := ⟨by decide 
 theorem cuenta83 : totalCitas citas83 .valida = 261 ∧ totalCitas citas83 .derogada = 5 ∧ totalCitas citas83 .inexistente = 1 ∧ totalCitas citas83 .ambigua = 0 ∧ totalCitas citas83 .fuera = 33 ∧
     totalRojas citas83 = 5 ∧ citas83.cuenta (fun _ => true) = 300 := by decide +kernel
 theorem lote84 : LoteBien indice parrafos84 citas84 24900 25201 := ⟨by decide +kernel, by decide +kernel⟩
-theorem cuenta84 : totalCitas citas84 .valida = 218 ∧ totalCitas citas84 .derogada = 9 ∧ totalCitas citas84 .inexistente = 6 ∧ totalCitas citas84 .ambigua = 0 ∧ totalCitas citas84 .fuera = 67 ∧
+theorem cuenta84 : totalCitas citas84 .valida = 217 ∧ totalCitas citas84 .derogada = 9 ∧ totalCitas citas84 .inexistente = 6 ∧ totalCitas citas84 .ambigua = 0 ∧ totalCitas citas84 .fuera = 68 ∧
     totalRojas citas84 = 9 ∧ citas84.cuenta (fun _ => true) = 300 := by decide +kernel
 theorem lote85 : LoteBien indice parrafos85 citas85 25200 25501 := ⟨by decide +kernel, by decide +kernel⟩
-theorem cuenta85 : totalCitas citas85 .valida = 276 ∧ totalCitas citas85 .derogada = 5 ∧ totalCitas citas85 .inexistente = 0 ∧ totalCitas citas85 .ambigua = 0 ∧ totalCitas citas85 .fuera = 19 ∧
+theorem cuenta85 : totalCitas citas85 .valida = 277 ∧ totalCitas citas85 .derogada = 5 ∧ totalCitas citas85 .inexistente = 0 ∧ totalCitas citas85 .ambigua = 0 ∧ totalCitas citas85 .fuera = 18 ∧
     totalRojas citas85 = 5 ∧ citas85.cuenta (fun _ => true) = 300 := by decide +kernel
 theorem lote86 : LoteBien indice parrafos86 citas86 25500 25801 := ⟨by decide +kernel, by decide +kernel⟩
 theorem cuenta86 : totalCitas citas86 .valida = 266 ∧ totalCitas citas86 .derogada = 2 ∧ totalCitas citas86 .inexistente = 1 ∧ totalCitas citas86 .ambigua = 0 ∧ totalCitas citas86 .fuera = 31 ∧
