@@ -1,5 +1,5 @@
 {
- "revisado": "2026-12-31T18:25-06:00",
+ "revisado": "2026-12-31T18:27-06:00",
  "leyes": 321,
  "sin_word": [],
  "articulos": 43635,
@@ -569,6 +569,11 @@
     "tipo": "texto distinto",
     "pdf": "seautorizaalejecutivo … ederalporconductodelasecretaríadehaciendaycréditopúblicopa … ontrataryejercercréditosempréstitosyotrasformasdelejerciciodelcréditopúblicoinclusomediantelaemisióndevaloresenlostérminosdelaleyfederaldedeudapúblicayparaelfinanciamientodelpresupuestodeegresosdelafedera … paraelej",
     "word": "i … 43 … 4879"
+   },
+   {
+    "et": "2-A",
+    "tipo": "está en el Word y no en la base",
+    "word": "40791202bebidasconcontenidoalcohólicoycerveza81518801bebidasalcohólicas27780202cervezasybebidasrefrescantes53738603tabacoslabradosyotros62097504juegosconapuestasysorteos5024705redespúblicasdetelecomun"
    }
   ],
   "LIF_2027": [
@@ -583,6 +588,11 @@
     "tipo": "texto distinto",
     "pdf": "seautorizaalejecutivo … ederalporconductodelasecretaríadehaciendaycréditopúblicopa … ontrataryejercercréditosempréstitosyotrasformasdelejerciciodelcréditopúblicoinclusomediantelaemisióndevaloresenlostérminosdelaleyfederaldedeudapúblicayparaelfinanciamientodelpresupuestodeegresosdelafedera … paraelej",
     "word": "i … 4943 … 26"
+   },
+   {
+    "et": "2-A",
+    "tipo": "está en el Word y no en la base",
+    "word": "44226602bebidasconcontenidoalcohólicoycerveza76990001bebidasalcohólicas25902602cervezasybebidasrefrescantes51087403tabacoslabradosyotros64889504juegosconapuestasysorteos4318805redespúblicasdetelecomun"
    }
   ],
   "LIGIE_2022": [

@@ -120,6 +120,8 @@ def compara(ley, txt):
         if all(not x and (rotulo(y) or y in divs) for x, y in op):
             continue
         out.append({"et": et, "tipo": "texto distinto", "pdf": " … ".join(x for x, _ in op if x)[:300], "word": " … ".join(y for _, y in op if y)[:300]})
+    tiene = {a["et"] for a in ley["articulos"]}
+    out += [{"et": et, "tipo": "está en el Word y no en la base", "word": letras(" ".join(x))[:200]} for et, x in W.items() if et not in tiene]
     return out
 
 
@@ -167,7 +169,7 @@ def main():
     antes = {(k, x["et"], x["tipo"]) for k, L in json.loads(SALIDA.read_text("utf-8"))["diferencias"].items() for x in L} if SALIDA.exists() else set()
     dif = {k: L for k, _, L in R if L}
     total = sum(n for _, n, _ in R)
-    n = len({(k, x["et"]) for k, L in dif.items() for x in L if x["et"]})
+    n = len({(k, x["et"]) for k, L in dif.items() for x in L if x["et"] and not x["tipo"].startswith("está en")})
     nuevas = [(k, x) for k, L in dif.items() for x in L if (k, x["et"], x["tipo"]) not in antes]
     if not args:
         ac.escribe(SALIDA, {"revisado": dt.datetime.now(ZoneInfo("America/Mexico_City")).isoformat(timespec="minutes"), "leyes": len(R), "sin_word": sin, "articulos": total,

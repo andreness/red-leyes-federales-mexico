@@ -44,7 +44,7 @@ Si alguna ley se reformó desde el corte, el resultado puede cambiar. Los progra
 `base/doble.py` compara todo con otra fuente oficial: las versiones Word que publica la Cámara, leídas con otro programa. El resultado está en `base/doble.json`:
 
 - **Nombre y última reforma:** iguales en las 321 leyes.
-- **Artículos:** 43,547 de 43,635 (99.8 %) coinciden letra por letra. Los otros 88 son tablas y fórmulas que cada archivo acomoda distinto, notas y títulos.
+- **Artículos:** 43,547 de 43,635 (99.8 %) coinciden letra por letra. Los otros 88 son tablas y fórmulas que cada archivo acomoda distinto, notas y títulos. No falta ningún artículo: el «2-A» de las dos leyes de ingresos que señala el reporte es un renglón de una tabla.
 - **Fecha de reforma por artículo:** igual en todos los que la tienen.
 - **Transitorios:** 3,456 de 3,512 bloques son idénticos; los otros 56 contienen tablas o notas que se leen en otro orden.
 
