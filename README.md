@@ -1,14 +1,20 @@
 # Red de leyes federales de México
 
-**Borrador, no validado jurídicamente.** Dibuja en forma de ramas las 321 leyes del sitio de la Cámara de Diputados y las 28,288 conexiones que hay entre sus artículos.
+**Borrador, no validado jurídicamente.** Dibuja en forma de ramas las leyes federales del sitio de la Cámara de Diputados y las conexiones que hay entre sus artículos: más de 300 leyes y 28,000 conexiones. El mapa muestra los totales del día.
 
 **[Abrir el mapa en el navegador](https://andreness.github.io/red-leyes-federales-mexico/)**. También puedes descargar `mapa/red.html` y abrirlo con doble clic; así no necesita Internet ni instalar nada.
 
-- **Rojo, comprobado en el texto (443):** se cita algo derogado, abrogado, invalidado o que no aparece. El texto dice de qué ley habla y dos lecturas del PDF coinciden.
-- **Ámbar, por confirmar (456):** hay señales de un problema, pero falta algo. Incluye las 33 dudas del mapa a detalle de la Constitución y la Ley de Amparo.
+- **Rojo, comprobado en el texto:** se cita algo derogado, abrogado, invalidado o que no aparece. El texto dice de qué ley habla y dos lecturas del PDF coinciden.
+- **Ámbar, por confirmar:** hay señales de un problema, pero falta algo. Incluye las 33 dudas del mapa a detalle de la Constitución y la Ley de Amparo.
 - **Gris:** sin problemas encontrados.
 
 «Comprobado» se refiere al texto, no a su efecto legal; eso lo decide un abogado. En la sección Problemas cada caso se puede confirmar, descartar o anotar. Las respuestas se guardan en el navegador y se pueden exportar.
+
+**Se actualiza solo.** Después de la revisión diaria de la base, `scripts/mapa_diario.py` compara los textos, los nombres y las fechas de abrogación con los que usó el mapa. Si algo cambió, vuelve a unir todas las citas, las verifica con Lean y publica el mapa nuevo; si no, no hace nada. Arriba a la derecha el mapa dice si está al día. Las revisiones guardadas en el navegador se conservan aunque una reforma mueva el párrafo.
+
+- **Se detiene y abre un aviso en Issues** si aparecen más de 30 problemas nuevos de una vez, si se pierde más de 2 % de las citas o si Lean rechaza algo. Mientras tanto sigue publicada la versión anterior. Si el cambio es correcto, se acepta desde **Actions → Base de leyes → Run workflow** escribiendo `MAPA`.
+- **Una ley nueva** aparece en «Leyes nuevas, por clasificar» hasta que alguien le asigne una materia en `scripts/r7_mapa.py`.
+- **No se actualizan solos** el mapa a detalle de la Constitución y la Ley de Amparo, porque sus casos se revisaron a mano, ni las copias descargadas.
 
 **Límites:** solo el cuerpo de cada ley, sin transitorios ni jurisprudencia; las conexiones llegan hasta el artículo; no hay reglamentos ni leyes estatales; la agrupación por materias es propia, no oficial.
 

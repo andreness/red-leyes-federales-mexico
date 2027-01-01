@@ -15,10 +15,10 @@ cargar_lote "datos/red/lean/p32.json" parrafos32 citas32
 
 namespace Auditoria
 theorem lote25 : LoteBien indice parrafos25 citas25 7200 7501 := ⟨by decide +kernel, by decide +kernel⟩
-theorem cuenta25 : totalCitas citas25 .valida = 277 ∧ totalCitas citas25 .derogada = 0 ∧ totalCitas citas25 .inexistente = 14 ∧ totalCitas citas25 .ambigua = 0 ∧ totalCitas citas25 .fuera = 9 ∧
+theorem cuenta25 : totalCitas citas25 .valida = 268 ∧ totalCitas citas25 .derogada = 13 ∧ totalCitas citas25 .inexistente = 10 ∧ totalCitas citas25 .ambigua = 0 ∧ totalCitas citas25 .fuera = 9 ∧
     totalRojas citas25 = 0 ∧ citas25.cuenta (fun _ => true) = 300 := by decide +kernel
 theorem lote26 : LoteBien indice parrafos26 citas26 7500 7801 := ⟨by decide +kernel, by decide +kernel⟩
-theorem cuenta26 : totalCitas citas26 .valida = 275 ∧ totalCitas citas26 .derogada = 11 ∧ totalCitas citas26 .inexistente = 7 ∧ totalCitas citas26 .ambigua = 0 ∧ totalCitas citas26 .fuera = 7 ∧
+theorem cuenta26 : totalCitas citas26 .valida = 265 ∧ totalCitas citas26 .derogada = 28 ∧ totalCitas citas26 .inexistente = 0 ∧ totalCitas citas26 .ambigua = 0 ∧ totalCitas citas26 .fuera = 7 ∧
     totalRojas citas26 = 3 ∧ citas26.cuenta (fun _ => true) = 300 := by decide +kernel
 theorem lote27 : LoteBien indice parrafos27 citas27 7800 8101 := ⟨by decide +kernel, by decide +kernel⟩
 theorem cuenta27 : totalCitas citas27 .valida = 295 ∧ totalCitas citas27 .derogada = 1 ∧ totalCitas citas27 .inexistente = 0 ∧ totalCitas citas27 .ambigua = 0 ∧ totalCitas citas27 .fuera = 4 ∧

@@ -52,7 +52,7 @@ def main():
         for c in ("Leyes", "Artículos"):                              # lo demás (ajustes, complementos y notas propias) se conserva
             shutil.rmtree(out / c, ignore_errors=True)
     cat, rem, est = {x["id"]: x for x in lee(RED / "catalogo.json")}, lee(RED / "remisiones.json"), lee(BASE / "estado.json")
-    materia = {i: m for m, v in r7.MATERIAS.items() for i in v.split()}
+    materia = {i: m for m, v in r7.materias([i for i, x in cat.items() if x["tipo"] == "ley"]).items() for i in v}
     ley = lambda a: a.partition(".art")[0]
     citan = {ley(r["art"]) for r in rem} | {ley(c) for r in rem for c in r["candidatos"]}
     ids = [i for i in cat if i in materia or i in citan]

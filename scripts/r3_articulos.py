@@ -264,6 +264,17 @@ def articulos(L):
     return divs, arts
 
 
+def segunda(ley):
+    """Lo que dice la otra lectura del PDF («-raw») de cada encabezado de artículo: {artículo: 1 si parece derogado, 0 si no}."""
+    L = lineas((TXT / f"{ley}.b.txt").read_text("utf-8"))
+    L, out = [l for _, l in L[:corta_cuerpo(L)]], {}
+    for i, l in enumerate(L):
+        if RE_CAB1.match(l) and (m := RE_CAB.match(l)):
+            e = etiqueta(m.group(1), m.group(2))
+            out[e] = out.get(e, 0) | bool(re.match(r"\W*(?:se\s+)?derog", " ".join([l[m.end():], *L[i + 1:i + 3]])[:160], re.I))
+    return {e: int(v) for e, v in out.items()}
+
+
 def una(ley):
     L = lineas((TXT / f"{ley}.a.txt").read_text("utf-8"))
     L = L[:corta_cuerpo(L)]
@@ -280,7 +291,7 @@ def una(ley):
         if a["der"]:
             a["notas"] += re.findall(r"(?:Art[ií]culo|Cap[ií]tulo|T[ií]tulo|Fe de erratas|Derogado|Nota:)[^.]*DOF[^.]*", t)
             a["p"] = ["(Se deroga)."]
-    (SAL / f"{ley}.json").write_text(json.dumps({"id": ley, "divisiones": divs, "articulos": arts}, ensure_ascii=False, separators=(",", ":")), "utf-8")
+    (SAL / f"{ley}.json").write_text(json.dumps({"id": ley, "divisiones": divs, "articulos": arts, "segunda": segunda(ley)}, ensure_ascii=False, separators=(",", ":")), "utf-8")
     nums = sorted({int(re.match(r"\d+", a["et"]).group()) for a in arts})
     faltan = sorted(set(range(1, (nums[-1] if nums else 0) + 1)) - set(nums))
     return {"ley": ley, "articulos": len(arts), "derogados": sum(a["der"] for a in arts), "vacios": [a["et"] for a in arts if a["vacio"] and not a["der"]],
@@ -293,8 +304,9 @@ def main():
     ids = sys.argv[1:] or [x["id"] for x in json.loads((RAIZ / "fuentes/leyes.json").read_text("utf-8"))["leyes"]]
     with cf.ProcessPoolExecutor(6) as ex:
         R = list(ex.map(una, ids, chunksize=4))
-    if not sys.argv[1:]:
-        (RAIZ / "datos/red/reporte_articulos.json").write_text(json.dumps(R, ensure_ascii=False, indent=0), "utf-8")
+    rep = RAIZ / "datos/red/reporte_articulos.json"
+    previo = {r["ley"]: r for r in json.loads(rep.read_text("utf-8"))} if sys.argv[1:] and rep.exists() else {}
+    rep.write_text(json.dumps([*(previo | {r["ley"]: r for r in R}).values()], ensure_ascii=False, indent=0), "utf-8")
     print(len(R), "leyes,", sum(r["articulos"] for r in R), "artículos,", sum(r["derogados"] for r in R), "derogados,", sum(r["letras"] for r in R) // 10**6, "M de letras,", sum(r["divisiones"] for r in R), "divisiones")
     for r in R:
         if r["faltan"] or r["vacios"] or r["repetidos"] or r["articulos"] < 4:

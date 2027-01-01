@@ -6,11 +6,11 @@ on:
   workflow_dispatch:
     inputs:
       aceptar:
-        description: "Claves de las leyes por revisar que ya se revisaron, separadas por espacios (por ejemplo: LFT LISR)"
+        description: "Claves de las leyes por revisar que ya se revisaron, separadas por espacios (por ejemplo: LFT LISR). Escribe MAPA para aceptar un cambio grande del mapa."
         required: false
         default: ""
   pull_request:                    # en una propuesta de cambio se prueba todo, pero no se guarda nada
-    paths: ["base/**", "scripts/r1_catalogo.py", "scripts/r3_articulos.py", ".github/workflows/base.yml"]
+    paths: ["base/**", "scripts/**", "lean/**", "ejecutar.py", ".github/workflows/base.yml"]
 
 permissions:
   contents: write
@@ -37,7 +37,7 @@ jobs:
           ACEPTAR: ${{ inputs.aceptar }}
         run: |
           set -o pipefail
-          read -ra claves <<< "$ACEPTAR"
+          read -ra claves <<< "${ACEPTAR//MAPA/}"
           python3 base/actualizar.py ${claves:+--aceptar "${claves[@]}"} | tee salida.txt
       - name: Guardar
         if: ${{ !cancelled() && steps.revisar.outcome != 'skipped' && github.ref == 'refs/heads/main' }}
@@ -58,3 +58,66 @@ jobs:
             echo; echo "Si un texto por revisar es correcto, ve a **Actions → Base de leyes → Run workflow** y escribe su clave. Los errores de conexión suelen resolverse solos al día siguiente."; } > aviso.md
           n=$(gh issue list --state open --search "in:title \"$titulo\"" --json number --jq '.[0].number // empty')
           if [ -n "$n" ]; then gh issue comment "$n" --body-file aviso.md; else gh issue create --title "$titulo" --body-file aviso.md; fi
+
+  mapa:
+    needs: actualizar
+    if: ${{ !cancelled() }}        # si una ley queda por revisar, las demás sí se ponen al día
+    runs-on: ubuntu-24.04
+    timeout-minutes: 40
+    env:
+      GH_TOKEN: ${{ github.token }}
+      GH_REPO: ${{ github.repository }}
+    steps:
+      - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.ref }}   # lo que acaba de guardar el trabajo anterior, no el punto de partida
+      - run: sudo apt-get update -qq && sudo apt-get install -y -qq poppler-utils
+      - name: Ver si cambió algo
+        id: ver
+        run: |
+          set -o pipefail
+          python3 -X utf8 scripts/mapa_diario.py --ver 2>&1 | tee salida.txt
+          if [ "$GITHUB_EVENT_NAME" = pull_request ] || ! grep -q "^El mapa ya está al día" salida.txt; then echo "rehacer=si" >> "$GITHUB_OUTPUT"; fi
+      - name: Instalar Lean 4.37.1
+        if: steps.ver.outputs.rehacer == 'si'
+        run: |
+          cd "$RUNNER_TEMP"
+          curl -sSfL --retry 3 -o lean.tar.zst https://github.com/leanprover/lean4/releases/download/v4.37.1/lean-4.37.1-linux.tar.zst
+          echo "dd354d8f12414de3ca9c53290c70c38f4272bd6d6c9b659da24fd3438873bea1  lean.tar.zst" | sha256sum -c
+          mkdir lean && tar --zstd -xf lean.tar.zst -C lean --strip-components=1 && rm lean.tar.zst
+          echo "$RUNNER_TEMP/lean/bin" >> "$GITHUB_PATH"
+      - name: Rehacer el mapa
+        if: steps.ver.outputs.rehacer == 'si'
+        env:
+          ACEPTAR: ${{ inputs.aceptar }}
+        run: |
+          set -o pipefail
+          op=(); [ "$GITHUB_EVENT_NAME" = pull_request ] && op+=(--rehacer); [[ " $ACEPTAR " == *" MAPA "* ]] && op+=(--aceptar)
+          python3 -X utf8 scripts/mapa_diario.py "${op[@]}" 2>&1 | tee salida.txt
+      - name: Abrir el mapa en un navegador
+        if: steps.ver.outputs.rehacer == 'si'
+        run: |
+          google-chrome --headless --no-sandbox --virtual-time-budget=20000 --dump-dom "file://$PWD/mapa/red.html" > "$RUNNER_TEMP/pagina.html"
+          if grep -q 'id="carga"' "$RUNNER_TEMP/pagina.html" || ! grep -o 'leyes y [0-9,]* conexiones' "$RUNNER_TEMP/pagina.html"; then
+            echo "La página del mapa no abre en el navegador." | tee -a salida.txt; exit 1
+          fi
+      - name: Guardar
+        if: steps.ver.outputs.rehacer == 'si' && github.ref == 'refs/heads/main'
+        run: |
+          git config user.name "github-actions[bot]"
+          git config user.email "41898282+github-actions[bot]@users.noreply.github.com"
+          git add fuentes/leyes.json fuentes/indice_leyes.htm fuentes/indice_abrogadas.htm datos/red lean mapa/red.html
+          git diff --cached --quiet && exit 0
+          git commit -qm "Mapa: textos al $(TZ=America/Mexico_City date +%F)" -m "$(cat salida.txt)"
+          for i in 1 2 3; do git push && break; git pull --rebase -q; done
+          gh api -X POST "repos/$GH_REPO/pages/builds" --silent || echo "::warning::No se pudo pedir que se publique la página"
+      - name: Avisar
+        if: ${{ failure() && github.event_name != 'pull_request' }}
+        run: |
+          titulo="El mapa de leyes necesita revisión"
+          n=$(gh issue list --state open --search "in:title \"$titulo\"" --json number --jq '.[0].number // empty')
+          if [ -n "$n" ]; then echo "El aviso $n sigue abierto: no se repite."; exit 0; fi
+          { echo "El mapa no se actualizó; sigue publicada la versión anterior. Esto dijo el programa:"; echo; echo '```'; tail -c 6000 salida.txt 2>/dev/null || echo "Se detuvo antes de empezar."; echo '```'
+            echo; echo "[Ver la corrida]($GITHUB_SERVER_URL/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID)"
+            echo; echo "Si dice POR REVISAR MAPA y los problemas nuevos son correctos, ve a **Actions → Base de leyes → Run workflow** y escribe MAPA. Un error de conexión suele resolverse solo al día siguiente. Cierra este aviso cuando quede resuelto."; } > aviso.md
+          gh issue create --title "$titulo" --body-file aviso.md

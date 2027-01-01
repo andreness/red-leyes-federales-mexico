@@ -740,8 +740,8 @@
 "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LIF_2026.pdf",
 "ficha": "DOF 07/11/2025 Ley abrogada el 01/01/2027 DOF 13/11/2026",
 "antes": null,
-"fin": null,
-"motivo_fin": null
+"fin": "2027-01-01",
+"motivo_fin": "abrogada"
 },
 {
 "id": "LIH",
@@ -3800,8 +3800,8 @@
 "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/PEF_2026.pdf",
 "ficha": "DOF 21/11/2025 Presupuesto abrogado el 01/01/2027 DOF 27/11/2026",
 "antes": null,
-"fin": null,
-"motivo_fin": null
+"fin": "2027-01-01",
+"motivo_fin": "abrogada"
 },
 {
 "id": "REG_DIPUTADOS",

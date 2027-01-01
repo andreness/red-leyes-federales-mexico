@@ -9,6 +9,7 @@ Salidas: datos/red/catalogo.json y datos/red/citas/CLAVE.json
 import bisect
 import collections
 import concurrent.futures as cf
+import datetime
 import difflib
 import html
 import json
@@ -20,7 +21,6 @@ from pathlib import Path
 RAIZ = Path(__file__).resolve().parent.parent
 RED = RAIZ / "datos/red"
 MAX_PARRAFO = 60000                                                   # las tarifas de aduana no son texto normativo
-INVALIDAS = {"LSINT": "2019-05-30", "LGMIME": "2023-11-24", "LTPCPIMCP": "2023-12-22"}   # declaratoria de invalidez, según el índice
 IGUALES = [{"Quintus", "Quinquies", "Quinque"}, {"Sexies", "Sexties", "Sextus"}, {"Septies", "Septimus"}, {"Octies", "Octavus"}, {"Nonies", "Novenus"}]
 
 
@@ -36,9 +36,22 @@ def limpia(s):
 
 # ---------------------------------------------------------------- catálogo de nombres
 
+def termino(ficha, corte):
+    """(fecha, motivo) si el índice de la Cámara dice que la ley ya no rige. Un plazo «que no exceda del…» no cuenta: no da la fecha exacta."""
+    f = lambda patron: (m := re.search(patron + r" (\d\d)/(\d\d)/(\d{4})", ficha)) and f"{m[3]}-{m[2]}-{m[1]}"
+    if d := f(r"\( ?Declaratoria de Invalidez de(?: la|l) \w+ DOF"):
+        return d, "invalidada por la Suprema Corte"
+    d = f(r"[Aa]brogad[oa] el") or f(r"[Aa]brogad[oa] DOF")
+    return (d, "abrogada") if d and d <= corte else (None, None)
+
+
 def catalogo():
-    leyes = json.loads((RAIZ / "fuentes/leyes.json").read_text("utf-8"))["leyes"]
+    fuente = json.loads((RAIZ / "fuentes/leyes.json").read_text("utf-8"))
+    leyes, corte = fuente["leyes"], fuente.get("consultado") or str(datetime.date.today())
     C, nombres = [], {}
+    # una ley abrogada conserva su clave aunque la lista crezca: las revisiones guardadas dependen de ella
+    previo = json.loads((RED / "catalogo.json").read_text("utf-8")) if (RED / "catalogo.json").exists() else []
+    claves = {llano(x["nombre"]): x["id"] for x in previo if x["tipo"] == "abrogada"}
 
     def alta(nombre, dest, forma):
         k = llano(limpia(nombre)).strip(" .,")
@@ -50,9 +63,9 @@ def catalogo():
         n = x["nombre"][0] + x["nombre"][1:]
         n = re.sub(r"^([A-ZÁÉÍÓÚÑ]+)", lambda m: m.group(1).capitalize(), n)
         antes = re.search(r'Antes "([^"]+)"', x["ficha"])
-        fin = INVALIDAS.get(x["id"]) or ("2026-05-22" if x["abrogada"] and x["id"] == "LFC" else None)
+        fin, motivo = termino(x["ficha"], corte)
         C.append({"id": x["id"], "nombre": n, "corto": corta(n), "tipo": "ley", "publicada": x["publicada"], "url": x["url"], "ficha": x["ficha"], "antes": antes and antes.group(1),
-                  "fin": fin, "motivo_fin": "invalidada por la Suprema Corte" if x["id"] in INVALIDAS else "abrogada" if fin else None})
+                  "fin": fin, "motivo_fin": motivo})
     for x in C:
         alta(x["nombre"], x["id"], "actual"); alta(x["corto"], x["id"], "actual")
     for x in C:
@@ -77,8 +90,13 @@ def catalogo():
             continue                                                  # hay una vigente con el mismo nombre
         if k not in abro or abro[k]["fin"] < fin:
             abro[k] = {"nombre": n, "corto": corta(n), "fin": fin, "antes": m.group(2), "publicada": "-".join(reversed(fechas[0]))}
-    for i, (k, x) in enumerate(sorted(abro.items()), 1):
-        x.update(id=f"ABR{i:03d}", tipo="abrogada", motivo_fin="abrogada")
+    sig = max((int(i[3:]) for i in claves.values()), default=0)
+    for k, x in sorted(abro.items()):
+        if llano(x["nombre"]) not in claves:
+            sig += 1
+            claves[llano(x["nombre"])] = f"ABR{sig:03d}"
+        x.update(id=claves[llano(x["nombre"])], tipo="abrogada", motivo_fin="abrogada")
+    for x in sorted(abro.values(), key=lambda x: x["id"]):
         C.append(x)
         alta(x["nombre"], x["id"], "actual"); alta(x["corto"], x["id"], "actual")
         if x["antes"]:

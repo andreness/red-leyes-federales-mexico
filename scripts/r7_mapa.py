@@ -39,6 +39,19 @@ MATERIAS = {
     "Relaciones exteriores y migración": "LSEM LMIGRA LRPCAP LCID LSCT LATIME LCCAIF LCCBID LMCCBDC LCNP LUPDECR LNAC LGP",
 }
 VIEJAS = "Leyes abrogadas que todavía se citan"
+NUEVAS = "Leyes nuevas, por clasificar"
+
+
+def materias(vivas):
+    """{materia: leyes}. Las leyes de ingresos y los presupuestos cambian de clave cada año; lo que nadie ha clasificado va aparte."""
+    puestas = [i for v in MATERIAS.values() for i in v.split()]
+    if rep := [k for k, v in collections.Counter(puestas).items() if v > 1]:
+        raise SystemExit(f"materias repetidas: {rep}")
+    nuevas = [i for i in vivas if i not in puestas]
+    anuales = [i for i in nuevas if re.fullmatch(r"(?:LIF|PEF)_\d{4}", i)]
+    out = {m: [i for i in v.split() if i in vivas] + (anuales if m == "Impuestos y presupuesto" else []) for m, v in MATERIAS.items()}
+    out[NUEVAS] = [i for i in nuevas if i not in anuales]
+    return {m: v for m, v in out.items() if v}
 
 
 def lee(p):
@@ -62,16 +75,15 @@ def main():
     cat, rem = {x["id"]: x for x in lee(RED / "catalogo.json")}, lee(RED / "remisiones.json")
     citadas = collections.Counter(r["candidatos"][0].partition(".art")[0] for r in rem if r["candidatos"])
     vivas = [i for i, x in cat.items() if x["tipo"] == "ley"]
-    puestas = [i for v in MATERIAS.values() for i in v.split()]
-    if collections.Counter(puestas) != collections.Counter(vivas):
-        raise SystemExit(f"materias incompletas o repetidas: faltan {set(vivas) - set(puestas)}, sobran {set(puestas) - set(vivas)}, repetidas {[k for k, v in collections.Counter(puestas).items() if v > 1]}")
-    grupos = {**{m: v.split() for m, v in MATERIAS.items()}, VIEJAS: [i for i, x in cat.items() if x["tipo"] != "ley" and citadas[i]]}
+    grupos = {**materias(vivas), VIEJAS: [i for i, x in cat.items() if x["tipo"] != "ley" and citadas[i]]}
+    man = lee(RAIZ / "fuentes/leyes.json")
+    pdf = {x["id"]: x["sha256"][:12] for x in man["leyes"]}           # con esto la página sabe si una ley cambió después de hacer el mapa
     leyes, ix, artix, textos = [], {}, {}, {}
     for g, (_, ids) in enumerate(grupos.items()):
         for i in ids:
             x = cat[i]
             ix[i] = len(leyes)
-            L = {"id": i, "n": x["nombre"], "g": g, "pub": x["publicada"], "fin": x["fin"], "mot": x["motivo_fin"], "url": x.get("url"), "ficha": x.get("ficha"), "antes": x.get("antes"), "div": [], "art": []}
+            L = {"id": i, "n": x["nombre"], "g": g, "pub": x["publicada"], "fin": x["fin"], "mot": x["motivo_fin"], "url": x.get("url"), "ficha": x.get("ficha"), "antes": x.get("antes"), "h": pdf.get(i), "div": [], "art": []}
             if x["tipo"] == "ley":
                 d, T = lee(RED / f"leyes/{i}.json"), []
                 L["div"] = [[v["tipo"], v["num"], v["nombre"], v["padre"]] for v in d["divisiones"]]
@@ -110,9 +122,7 @@ def main():
             if m and m.group() in artix and [ix[m[1]], artix[m.group()]] not in lugares:
                 lugares.append([ix[m[1]], artix[m.group()]])
         casos.append({"id": c["id"], "t": c["titulo"], "p": c["prioridad"], "c": c["causa"], "q": c["pregunta"], "a": lugares})
-    man = lee(RAIZ / "fuentes/leyes.json")
-    man = man if isinstance(man, dict) else {"leyes": man}
-    datos = {"fecha": datetime.date.today().isoformat(), "corte": man.get("consultado") or man.get("fecha"), "grupos": list(grupos), "leyes": leyes, "ref": filas, "notas": list(notas), "nombres": list(nombres),
+    datos = {"fecha": man.get("consultado") or datetime.date.today().isoformat(), "corte": man.get("consultado"), "grupos": list(grupos), "leyes": leyes, "ref": filas, "notas": list(notas), "nombres": list(nombres),
              "casos": casos, "lean": {k: lean[k] for k in ("nodos", "parrafos", "remisiones", "clases", "comprobados", "axiomas")},
              "alteradas": sum(not x["aceptada"] for x in lee(RED / "reporte_alteraciones.json"))}
     html = (Path(__file__).with_name("plantilla_red.html")).read_text("utf-8")
