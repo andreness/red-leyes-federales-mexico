@@ -1,9 +1,9 @@
 {
- "revisado": "2026-12-31T18:27-06:00",
+ "revisado": "2027-01-01T16:22-06:00",
  "leyes": 321,
  "sin_word": [],
  "articulos": 43635,
- "coinciden": 43547,
+ "coinciden": 43550,
  "diferencias": {
   "CCF": [
    {
@@ -163,16 +163,18 @@
   ],
   "LCS": [
    {
+    "et": "",
+    "tipo": "transitorios con diferencias",
+    "bloque": 1,
+    "decreto": "1935-09-13",
+    "letras": 2413,
+    "tramos_sin_pareja": 539
+   },
+   {
     "et": "203",
     "tipo": "el Word trae texto de más al final",
     "pdf": "",
     "word": "disposicionesfinales"
-   },
-   {
-    "et": "207",
-    "tipo": "texto distinto",
-    "pdf": "alejecutivodelauniónpordecreto … conocer … osproducirálosmismosofect … pague … c … personasylaomisiónoinexactadeclaración … noserefieren … otrapersonaqueconel … elaseguradohabite … edificioatengaensupoder … demás … lasprimasmayoresque … ndicedebedecir … cuandoporhechosdelaseguradose … agraven … quei",
-    "word": "alejecutivodelauniónpordecreto … conocer … producirálosmismosofectos … pague … c … personasylaomisiónoinexactadeclaraciónnoserefieren … aseguradohabiteeledificioatengaensupoderotrapersonaqueconel … demás … nlasprimasmayoresque … cuandoporhechosdelaseguradoseagraven … queincurrieron … hayatenidoconoc"
    }
   ],
   "LFCSQ": [
@@ -817,6 +819,14 @@
    {
     "et": "",
     "tipo": "transitorios con diferencias",
+    "bloque": 1,
+    "decreto": null,
+    "letras": 59046,
+    "tramos_sin_pareja": 30
+   },
+   {
+    "et": "",
+    "tipo": "transitorios con diferencias",
     "bloque": 2,
     "decreto": "2015-11-18",
     "letras": 41914,
@@ -836,10 +846,6 @@
    },
    {
     "et": "113-F",
-    "tipo": "mismo texto en otro orden (tabla)"
-   },
-   {
-    "et": "215",
     "tipo": "mismo texto en otro orden (tabla)"
    }
   ],
@@ -931,38 +937,6 @@
     "decreto": "2003-06-13",
     "letras": 859,
     "tramos_sin_pareja": 0
-   }
-  ],
-  "LRASCAP": [
-   {
-    "et": "",
-    "tipo": "transitorios con diferencias",
-    "bloque": 1,
-    "decreto": null,
-    "letras": 18841,
-    "tramos_sin_pareja": 10781
-   },
-   {
-    "et": "",
-    "tipo": "transitorios con diferencias",
-    "bloque": 2,
-    "decreto": "2009-08-21",
-    "letras": 838,
-    "tramos_sin_pareja": 678
-   },
-   {
-    "et": "",
-    "tipo": "transitorios con diferencias",
-    "bloque": 3,
-    "decreto": "2013-01-04",
-    "letras": 1355,
-    "tramos_sin_pareja": 149
-   },
-   {
-    "et": "132",
-    "tipo": "el Word trae texto de más al final",
-    "pdf": "",
-    "word": "artículotransitoriocuartolassociedadescooperativasquetenganporobjetolacaptaciónderecursosdesussociosparasucolocaciónentreéstosquenosehayanajustadoaloprevistoenlosartículosprimerosegundoytercerotransitoriosdelapresenteleyenlostérminosplazosycondicionesenellosseñaladosdeberánabstenersederealizaroperac"
    }
   ],
   "OGA": [

@@ -21,11 +21,13 @@ TXT, SAL = RAIZ / "datos/red/texto", RAIZ / "datos/red/leyes"
 LAT = ("bis", "ter", "quater", "quintus", "quinquies", "quinque", "sexties", "sexies", "sextus", "septies", "septimus", "octies", "octavus", "nonies", "novenus",
        "decies", "undecies", "duodecies", "terdecies", "quaterdecies", "quindecies")
 _l = r"(?:" + "|".join(sorted((x.replace("quater", "qu[aá]ter") for x in LAT), key=len, reverse=True)) + r")"
-# 15, 1o., 1,099, 15-A, 15 A, 15 Bis, 15 Bis 1, 32-B Bis, 684-A
-SUF = rf"(?:\s*[-–]\s*[A-ZÑ]{{1,2}}(?![\wáéíóúÁÉÍÓÚ])|[-–]\d{{1,2}}(?=\s*[.\-–])|\s+[A-Za-zÑ](?=\s*[.\-–]|\s*$|\s+bis)|\s*[-–]?\s*{_l}(?![\wáéíóú])(?:\s*[-–]?\s*(?:\d{{1,2}}(?![\d.,]\d)|[A-Z](?![\wáéíóú])))?)"
-RE_CAB = re.compile(rf"\s*(?:ART[IÍ]CULO|Art[ií]culo|Art\.)\s+(\d{{1,3}},\d{{3}}|\d{{1,4}})\s*(?:/?[oO](?![\wáéíóú])|º|°|(?-i:a)(?=\.))?(?:\.(?=\s?[-–]\s?[A-ZÑ]{{1,2}}(?:\s+bis)?\s*[.\-–]|\s+{_l}))?((?:{SUF}){{0,2}})\s*(\.\s*[-–—]?|[-–—]|:|(?=\s*$)|(?=\s+[A-ZÁÉÍÓÚ(]))", re.I)
-RE_CAB1 = re.compile(r"\s*(?:ART|Art)")
-RE_TRANS = re.compile(r"(?i)^\s*(?:art[ií]culos?\s+)?t\s?r\s?a\s?n\s?s\s?i\s?t\s?o\s?r\s?i\s?[oa]\s?s?\s*[.:]?\s*-?$")
+# 15, 1o., 1,099, 15-A, 15 A, 15 Bis, 15 Bis 1, 32-B Bis, 684-A, 26-LL. En «Artículo 74- El Ejecutivo» o «890- Se deroga» el guion solo separa: no hay 74-EL ni 890-SE
+SUF = rf"(?:\s*[-–]\s*(?-i:LL|[A-ZÑ])(?![\wáéíóúÁÉÍÓÚ])|[-–]\d{{1,2}}(?=\s*[.\-–])|\s+[A-Za-zÑ](?=\s*[.\-–]|\s*$|\s+bis)|\s*[-–]?\s*{_l}(?![\wáéíóú])(?:\s*[-–]?\s*(?:\d{{1,2}}(?![\d.,]\d)|[A-Z](?![\wáéíóú])))?)"
+RE_CAB = re.compile(rf"\s*[\"“]?(?:ART[IÍ]CULO|Art[ií]culo|Art\.)\s+(\d{{1,3}},\d{{3}}|\d{{1,4}})\s*(?:/?[oO](?![\wáéíóú])|º|°|(?-i:a)(?=\.))?(?:\.(?=\s?[-–]\s?[A-ZÑ]{{1,2}}(?:\s+bis)?\s*[.\-–]|\s+{_l}))?((?:{SUF}){{0,2}})\s*(\.\s*[-–—]?|[-–—]|:|(?=\s*$)|(?=\s+[A-ZÁÉÍÓÚ(]))", re.I)
+RE_CAB1 = re.compile(r"\s*[\"“]?(?:ART|Art)")
+_t = r"(?:(?:art[ií]culos?|disposiciones)\s+)?t\s?r\s?a\s?n\s?s\s?i\s?t\s?o\s?r\s?i\s?[oa]\s?s?"
+# «TRANSITORIOS»; con complemento, solo en mayúsculas: «ARTÍCULOS TRANSITORIOS DE DECRETOS DE REFORMA»; o anunciados: «ARTÍCULO SEGUNDO. Se establecen las siguientes disposiciones transitorias de la Ley…»
+RE_TRANS = re.compile(rf"^\s*(?:(?i:{_t})\s*[.:]?\s*-?$|(?:(?:ART[IÍ]CULOS?|DISPOSICIONES)\s+)?TRANSITORI[OA]S?\s+DEL?\s[^a-záéíóúñ]+$|ART[IÍ]CULO\s[A-ZÁÉÍÓÚ ]+\.\s*-?\s*Se establecen las siguientes disposiciones transitorias\b)")
 ORD = r"(?:primer[oa]?|segund[oa]|tercer[oa]?|cuart[oa]|quint[oa]|sext[oa]|s[eé]ptim[oa]|octav[oa]|noven[oa]|d[eé]cim[oa]\s?\w*|und[eé]cim[oa]|duod[eé]cim[oa]|vig[eé]sim[oa]\s?\w*|trig[eé]sim[oa]\s?\w*|[uú]nic[oa]|preliminar|[IVXLC]+(?:\s*[-–]?\s*(?:bis|ter|qu[aá]ter|[A-Z]))?(?:\s\d)?|\d{1,2}|[A-Z])"
 RE_DIV = re.compile(rf"^\s*(LIBRO|T[IÍ]TULO|CAP[IÍ]TULO|SECCI[OÓ]N|APARTADO)\s+({ORD})(?![\wáéíóú])\s*[.:\-–]*\s*(.*)$", re.I)
 NIVEL = {"libro": 1, "titulo": 2, "capitulo": 3, "seccion": 4, "apartado": 5}
@@ -106,12 +108,19 @@ def cadena(cands):
     return sal[::-1]
 
 
+def en_palabras(L):
+    """Encabezados con el número en palabras, «ARTÍCULO PRIMERO.-»: [(línea, número, fin del encabezado)]"""
+    return [(i, ORDINALES[llano(m.group(1))], m.end()) for i, (_, l) in enumerate(L) if (m := RE_PAL.match(l)) and llano(m.group(1)) in ORDINALES]
+
+
 def corta_cuerpo(L):
     """Posición donde empiezan los transitorios: el primer rótulo tras el cual la numeración no continúa."""
     cab = []
     for i, (_, l) in enumerate(L):
         if RE_CAB1.match(l) and (m := RE_CAB.match(l)):
             cab.append((i, int(m.group(1).replace(",", ""))))
+    if len(cab) < 2:
+        cab = [(i, n) for i, n, _ in en_palabras(L)]
     pos = [c[0] for c in cab]
     for i, (_, l) in enumerate(L):
         if RE_TRANS.match(l):
@@ -138,10 +147,7 @@ def encabezados(L):
             previa = L[i - 1][1].strip() if i else ""
             cands.append((i, int(m.group(1).replace(",", "")), etiqueta(m.group(1), m.group(2)), m.end(), 1.0 if fuerte and not previa else .55 if fuerte else .3))
     if len(cands) < 2:                                                # leyes breves con «ARTÍCULO PRIMERO»
-        for i, (_, l) in enumerate(L):
-            if (m := RE_PAL.match(l)) and llano(m.group(1)) in ORDINALES:
-                n = ORDINALES[llano(m.group(1))]
-                cands.append((i, n, str(n), m.end(), 1.0))
+        cands += [(i, n, str(n), fin, 1.0) for i, n, fin in en_palabras(L)]
     vistos, dup = {}, []
     for k in cadena(cands):
         i, n, et, fin, peso = cands[k]

@@ -115,8 +115,7 @@ noncomputable def lotes : List (Nodos × Citas) := [
   (parrafos91, citas91),
   (parrafos92, citas92),
   (parrafos93, citas93),
-  (parrafos94, citas94),
-  (parrafos95, citas95)]
+  (parrafos94, citas94)]
 
 theorem lotes_bien : ∀ l ∈ lotes, ∃ a b, LoteBien indice l.1 l.2 a b :=
   List.forall_mem_cons.mpr ⟨⟨_, _, lote1⟩,
@@ -213,8 +212,7 @@ theorem lotes_bien : ∀ l ∈ lotes, ∃ a b, LoteBien indice l.1 l.2 a b :=
   List.forall_mem_cons.mpr ⟨⟨_, _, lote92⟩,
   List.forall_mem_cons.mpr ⟨⟨_, _, lote93⟩,
   List.forall_mem_cons.mpr ⟨⟨_, _, lote94⟩,
-  List.forall_mem_cons.mpr ⟨⟨_, _, lote95⟩,
-  fun _ h => nomatch h⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩
+  fun _ h => nomatch h⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩⟩
 
 /-- No hay dos leyes ni dos artículos con el mismo identificador. -/
 theorem red_ids_unicos : (indice.lista.map Nodo.id).Nodup := Arbol.sin_repetir indice_ordenado
@@ -244,13 +242,13 @@ theorem red_rojas : ∀ l ∈ lotes, ∀ c ∈ l.2.lista, c.roja = true →
 
 /-- Los totales que muestra el mapa. -/
 theorem red_cuentas :
-    (lotes.map (fun l => totalCitas l.2 .valida)).sum = 26214 ∧
-    (lotes.map (fun l => totalCitas l.2 .derogada)).sum = 598 ∧
-    (lotes.map (fun l => totalCitas l.2 .inexistente)).sum = 181 ∧
+    (lotes.map (fun l => totalCitas l.2 .valida)).sum = 26015 ∧
+    (lotes.map (fun l => totalCitas l.2 .derogada)).sum = 555 ∧
+    (lotes.map (fun l => totalCitas l.2 .inexistente)).sum = 161 ∧
     (lotes.map (fun l => totalCitas l.2 .ambigua)).sum = 0 ∧
-    (lotes.map (fun l => totalCitas l.2 .fuera)).sum = 1292 ∧
-    (lotes.map (fun l => totalRojas l.2)).sum = 443 ∧
-    (lotes.map (fun l => l.2.cuenta (fun _ => true))).sum = 28285 := by decide +kernel
+    (lotes.map (fun l => totalCitas l.2 .fuera)).sum = 1285 ∧
+    (lotes.map (fun l => totalRojas l.2)).sum = 430 ∧
+    (lotes.map (fun l => l.2.cuenta (fun _ => true))).sum = 28016 := by decide +kernel
 
 #print axioms red_ids_unicos
 #print axioms red_padres

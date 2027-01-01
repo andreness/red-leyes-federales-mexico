@@ -76,7 +76,7 @@
 "faltan": [],
 "repetidos": [],
 "divisiones": 86,
-"letras": 362826
+"letras": 360040
 },
 {
 "ley": "CNPCF",
@@ -131,7 +131,7 @@
 "faltan": [],
 "repetidos": [],
 "divisiones": 0,
-"letras": 3363
+"letras": 2032
 },
 {
 "ley": "LADUA",
@@ -568,7 +568,7 @@
 "faltan": [],
 "repetidos": [],
 "divisiones": 0,
-"letras": 18731
+"letras": 18339
 },
 {
 "ley": "LEI",
@@ -711,7 +711,7 @@
 "faltan": [],
 "repetidos": [],
 "divisiones": 16,
-"letras": 78855
+"letras": 72838
 },
 {
 "ley": "LIC",
@@ -735,7 +735,7 @@
 "faltan": [],
 "repetidos": [],
 "divisiones": 95,
-"letras": 818241
+"letras": 804320
 },
 {
 "ley": "LIE",
@@ -1153,7 +1153,7 @@
 "faltan": [],
 "repetidos": [],
 "divisiones": 0,
-"letras": 4105
+"letras": 3471
 },
 {
 "ley": "LSSS",
@@ -1263,7 +1263,7 @@
 "faltan": [],
 "repetidos": [],
 "divisiones": 5,
-"letras": 32435
+"letras": 30731
 },
 {
 "ley": "LIVA",
@@ -1296,7 +1296,7 @@
 "faltan": [],
 "repetidos": [],
 "divisiones": 50,
-"letras": 940746
+"letras": 869752
 },
 {
 "ley": "LISSFAM",
@@ -1708,7 +1708,7 @@
 "faltan": [],
 "repetidos": [],
 "divisiones": 26,
-"letras": 212832
+"letras": 212835
 },
 {
 "ley": "LFPA",
@@ -2464,7 +2464,7 @@
 "faltan": [],
 "repetidos": [],
 "divisiones": 29,
-"letras": 63391
+"letras": 60549
 },
 {
 "ley": "LGV",
@@ -2719,7 +2719,7 @@
 "faltan": [],
 "repetidos": [],
 "divisiones": 5,
-"letras": 18500
+"letras": 13285
 },
 {
 "ley": "LNEP",
@@ -3047,11 +3047,9 @@
 "vacios": [],
 "ultimo": 4,
 "faltan": [],
-"repetidos": [
-"4"
-],
+"repetidos": [],
 "divisiones": 0,
-"letras": 2418
+"letras": 1195
 },
 {
 "ley": "LDVUMA",
@@ -3186,7 +3184,7 @@
 "78"
 ],
 "divisiones": 33,
-"letras": 259595
+"letras": 241552
 },
 {
 "ley": "LRAF",
@@ -3197,7 +3195,7 @@
 "faltan": [],
 "repetidos": [],
 "divisiones": 37,
-"letras": 293588
+"letras": 290833
 },
 {
 "ley": "LRITF",
@@ -3208,7 +3206,7 @@
 "faltan": [],
 "repetidos": [],
 "divisiones": 22,
-"letras": 225314
+"letras": 218987
 },
 {
 "ley": "LRSIC",
@@ -3318,7 +3316,7 @@
 "faltan": [],
 "repetidos": [],
 "divisiones": 0,
-"letras": 4745
+"letras": 3805
 },
 {
 "ley": "LRFV_ART76",
@@ -3362,7 +3360,7 @@
 "faltan": [],
 "repetidos": [],
 "divisiones": 0,
-"letras": 1953
+"letras": 1010
 },
 {
 "ley": "LRFIYII_ART105",
@@ -3450,7 +3448,7 @@
 "faltan": [],
 "repetidos": [],
 "divisiones": 14,
-"letras": 74424
+"letras": 68257
 },
 {
 "ley": "LEBHN",

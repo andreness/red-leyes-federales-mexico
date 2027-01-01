@@ -21,21 +21,21 @@ theorem lote34 : LoteBien indice parrafos34 citas34 9900 10201 := ⟨by decide +
 theorem cuenta34 : totalCitas citas34 .valida = 300 ∧ totalCitas citas34 .derogada = 0 ∧ totalCitas citas34 .inexistente = 0 ∧ totalCitas citas34 .ambigua = 0 ∧ totalCitas citas34 .fuera = 0 ∧
     totalRojas citas34 = 0 ∧ citas34.cuenta (fun _ => true) = 300 := by decide +kernel
 theorem lote35 : LoteBien indice parrafos35 citas35 10200 10501 := ⟨by decide +kernel, by decide +kernel⟩
-theorem cuenta35 : totalCitas citas35 .valida = 268 ∧ totalCitas citas35 .derogada = 19 ∧ totalCitas citas35 .inexistente = 1 ∧ totalCitas citas35 .ambigua = 0 ∧ totalCitas citas35 .fuera = 12 ∧
-    totalRojas citas35 = 12 ∧ citas35.cuenta (fun _ => true) = 300 := by decide +kernel
+theorem cuenta35 : totalCitas citas35 .valida = 277 ∧ totalCitas citas35 .derogada = 6 ∧ totalCitas citas35 .inexistente = 1 ∧ totalCitas citas35 .ambigua = 0 ∧ totalCitas citas35 .fuera = 16 ∧
+    totalRojas citas35 = 7 ∧ citas35.cuenta (fun _ => true) = 300 := by decide +kernel
 theorem lote36 : LoteBien indice parrafos36 citas36 10500 10801 := ⟨by decide +kernel, by decide +kernel⟩
 theorem cuenta36 : totalCitas citas36 .valida = 271 ∧ totalCitas citas36 .derogada = 0 ∧ totalCitas citas36 .inexistente = 0 ∧ totalCitas citas36 .ambigua = 0 ∧ totalCitas citas36 .fuera = 29 ∧
     totalRojas citas36 = 0 ∧ citas36.cuenta (fun _ => true) = 300 := by decide +kernel
 theorem lote37 : LoteBien indice parrafos37 citas37 10800 11101 := ⟨by decide +kernel, by decide +kernel⟩
-theorem cuenta37 : totalCitas citas37 .valida = 226 ∧ totalCitas citas37 .derogada = 8 ∧ totalCitas citas37 .inexistente = 42 ∧ totalCitas citas37 .ambigua = 0 ∧ totalCitas citas37 .fuera = 24 ∧
-    totalRojas citas37 = 8 ∧ citas37.cuenta (fun _ => true) = 300 := by decide +kernel
+theorem cuenta37 : totalCitas citas37 .valida = 223 ∧ totalCitas citas37 .derogada = 10 ∧ totalCitas citas37 .inexistente = 49 ∧ totalCitas citas37 .ambigua = 0 ∧ totalCitas citas37 .fuera = 18 ∧
+    totalRojas citas37 = 14 ∧ citas37.cuenta (fun _ => true) = 300 := by decide +kernel
 theorem lote38 : LoteBien indice parrafos38 citas38 11100 11401 := ⟨by decide +kernel, by decide +kernel⟩
-theorem cuenta38 : totalCitas citas38 .valida = 278 ∧ totalCitas citas38 .derogada = 7 ∧ totalCitas citas38 .inexistente = 9 ∧ totalCitas citas38 .ambigua = 0 ∧ totalCitas citas38 .fuera = 6 ∧
-    totalRojas citas38 = 13 ∧ citas38.cuenta (fun _ => true) = 300 := by decide +kernel
+theorem cuenta38 : totalCitas citas38 .valida = 283 ∧ totalCitas citas38 .derogada = 7 ∧ totalCitas citas38 .inexistente = 2 ∧ totalCitas citas38 .ambigua = 0 ∧ totalCitas citas38 .fuera = 8 ∧
+    totalRojas citas38 = 9 ∧ citas38.cuenta (fun _ => true) = 300 := by decide +kernel
 theorem lote39 : LoteBien indice parrafos39 citas39 11400 11701 := ⟨by decide +kernel, by decide +kernel⟩
-theorem cuenta39 : totalCitas citas39 .valida = 290 ∧ totalCitas citas39 .derogada = 3 ∧ totalCitas citas39 .inexistente = 2 ∧ totalCitas citas39 .ambigua = 0 ∧ totalCitas citas39 .fuera = 5 ∧
-    totalRojas citas39 = 3 ∧ citas39.cuenta (fun _ => true) = 300 := by decide +kernel
+theorem cuenta39 : totalCitas citas39 .valida = 288 ∧ totalCitas citas39 .derogada = 5 ∧ totalCitas citas39 .inexistente = 3 ∧ totalCitas citas39 .ambigua = 0 ∧ totalCitas citas39 .fuera = 4 ∧
+    totalRojas citas39 = 5 ∧ citas39.cuenta (fun _ => true) = 300 := by decide +kernel
 theorem lote40 : LoteBien indice parrafos40 citas40 11700 12001 := ⟨by decide +kernel, by decide +kernel⟩
-theorem cuenta40 : totalCitas citas40 .valida = 257 ∧ totalCitas citas40 .derogada = 21 ∧ totalCitas citas40 .inexistente = 2 ∧ totalCitas citas40 .ambigua = 0 ∧ totalCitas citas40 .fuera = 20 ∧
-    totalRojas citas40 = 11 ∧ citas40.cuenta (fun _ => true) = 300 := by decide +kernel
+theorem cuenta40 : totalCitas citas40 .valida = 259 ∧ totalCitas citas40 .derogada = 19 ∧ totalCitas citas40 .inexistente = 1 ∧ totalCitas citas40 .ambigua = 0 ∧ totalCitas citas40 .fuera = 21 ∧
+    totalRojas citas40 = 9 ∧ citas40.cuenta (fun _ => true) = 300 := by decide +kernel
 end Auditoria
