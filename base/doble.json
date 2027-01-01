@@ -1,0 +1,987 @@
+{
+ "revisado": "2026-12-31T18:25-06:00",
+ "leyes": 321,
+ "sin_word": [],
+ "articulos": 43635,
+ "coinciden": 43547,
+ "diferencias": {
+  "CCF": [
+   {
+    "et": "1791",
+    "tipo": "el Word trae texto de más al final",
+    "pdf": "",
+    "word": "primeraparteengeneral"
+   },
+   {
+    "et": "1823",
+    "tipo": "el Word trae texto de más al final",
+    "pdf": "",
+    "word": "delobjetoydelmotivoofindelos"
+   },
+   {
+    "et": "1834 Bis",
+    "tipo": "el Word trae texto de más al final",
+    "pdf": "",
+    "word": "divisióndelos"
+   },
+   {
+    "et": "1838",
+    "tipo": "el Word trae texto de más al final",
+    "pdf": "",
+    "word": "cláusulasquepuedencontenerlos"
+   },
+   {
+    "et": "2061",
+    "tipo": "texto distinto",
+    "pdf": "",
+    "word": "titulocuartoefectosdelasobligaciones … cumplimientodelasobligacionescapituloidelpago"
+   },
+   {
+    "et": "2103",
+    "tipo": "el Word trae texto de más al final",
+    "pdf": "",
+    "word": "incumplimiento"
+   },
+   {
+    "et": "2242",
+    "tipo": "el Word trae texto de más al final",
+    "pdf": "",
+    "word": "partesegundadelasdiversasespeciesde"
+   }
+  ],
+  "CCOM": [
+   {
+    "et": "726",
+    "tipo": "texto distinto",
+    "pdf": "derogadodof21111963",
+    "word": "sederogatitulotercerodeloscontratosespecialesdelcomerciomarítimosederogacapituloidelcontratodefletamento"
+   }
+  ],
+  "CPF": [
+   {
+    "et": "",
+    "tipo": "transitorios con diferencias",
+    "bloque": 1,
+    "decreto": null,
+    "letras": 4087,
+    "tramos_sin_pareja": 1118
+   },
+   {
+    "et": "209 Ter",
+    "tipo": "texto distinto",
+    "pdf": "",
+    "word": "apítuloixc"
+   }
+  ],
+  "LADUA": [
+   {
+    "et": "",
+    "tipo": "transitorios con diferencias",
+    "bloque": 42,
+    "decreto": "2025-12-27",
+    "letras": 1778,
+    "tramos_sin_pareja": 24
+   },
+   {
+    "et": "99",
+    "tipo": "texto distinto",
+    "pdf": "pcomecdvce100",
+    "word": ""
+   },
+   {
+    "et": "112",
+    "tipo": "el Word trae texto de más al final",
+    "pdf": "",
+    "word": "i"
+   }
+  ],
+  "LAN": [
+   {
+    "et": "13 Bis",
+    "tipo": "mismo texto en otro orden (tabla)"
+   }
+  ],
+  "LAPP": [
+   {
+    "et": "75",
+    "tipo": "el Word trae texto de más al final",
+    "pdf": "",
+    "word": "subdeladeclaracióndeutilidadpública"
+   },
+   {
+    "et": "79",
+    "tipo": "el Word trae texto de más al final",
+    "pdf": "",
+    "word": "sub"
+   }
+  ],
+  "LAmp": [
+   {
+    "et": "124",
+    "tipo": "el Word trae texto de más al final",
+    "pdf": "",
+    "word": "primeraparte"
+   }
+  ],
+  "LCF": [
+   {
+    "et": "2",
+    "tipo": "tabla extensa",
+    "letras": 6557,
+    "difieren": 131
+   },
+   {
+    "et": "4",
+    "tipo": "texto distinto",
+    "pdf": "cvit1nipibit1c1itcvipibit1niit1vmit1nic2itvmit1nii … i",
+    "word": "d"
+   },
+   {
+    "et": "4-A",
+    "tipo": "texto distinto",
+    "pdf": "1pibpcit1titfct1ipibpcit1 … i",
+    "word": ""
+   },
+   {
+    "et": "4-B",
+    "tipo": "texto distinto",
+    "pdf": "i",
+    "word": ""
+   },
+   {
+    "et": "34",
+    "tipo": "texto distinto",
+    "pdf": "",
+    "word": "s"
+   },
+   {
+    "et": "46",
+    "tipo": "texto distinto",
+    "pdf": "titti07fafef07tcit1nicitpibpci1ipibpcnii … i",
+    "word": ""
+   }
+  ],
+  "LCS": [
+   {
+    "et": "203",
+    "tipo": "el Word trae texto de más al final",
+    "pdf": "",
+    "word": "disposicionesfinales"
+   },
+   {
+    "et": "207",
+    "tipo": "texto distinto",
+    "pdf": "alejecutivodelauniónpordecreto … conocer … osproducirálosmismosofect … pague … c … personasylaomisiónoinexactadeclaración … noserefieren … otrapersonaqueconel … elaseguradohabite … edificioatengaensupoder … demás … lasprimasmayoresque … ndicedebedecir … cuandoporhechosdelaseguradose … agraven … quei",
+    "word": "alejecutivodelauniónpordecreto … conocer … producirálosmismosofectos … pague … c … personasylaomisiónoinexactadeclaraciónnoserefieren … aseguradohabiteeledificioatengaensupoderotrapersonaqueconel … demás … nlasprimasmayoresque … cuandoporhechosdelaseguradoseagraven … queincurrieron … hayatenidoconoc"
+   }
+  ],
+  "LFCSQ": [
+   {
+    "et": "",
+    "tipo": "transitorios con diferencias",
+    "bloque": 2,
+    "decreto": "2009-07-03",
+    "letras": 602,
+    "tramos_sin_pareja": 166
+   },
+   {
+    "et": "75",
+    "tipo": "tabla extensa",
+    "letras": 9696,
+    "difieren": 84
+   }
+  ],
+  "LFD": [
+   {
+    "et": "",
+    "tipo": "transitorios con diferencias",
+    "bloque": 20,
+    "decreto": "1995-01-04",
+    "letras": 329,
+    "tramos_sin_pareja": 69
+   },
+   {
+    "et": "",
+    "tipo": "transitorios con diferencias",
+    "bloque": 23,
+    "decreto": "1996-12-30",
+    "letras": 12363,
+    "tramos_sin_pareja": 343
+   },
+   {
+    "et": "",
+    "tipo": "transitorios con diferencias",
+    "bloque": 24,
+    "decreto": "1997-12-29",
+    "letras": 15889,
+    "tramos_sin_pareja": 339
+   },
+   {
+    "et": "",
+    "tipo": "transitorios con diferencias",
+    "bloque": 25,
+    "decreto": "1998-12-31",
+    "letras": 20507,
+    "tramos_sin_pareja": 583
+   },
+   {
+    "et": "",
+    "tipo": "transitorios con diferencias",
+    "bloque": 27,
+    "decreto": "1999-12-31",
+    "letras": 39721,
+    "tramos_sin_pareja": 503
+   },
+   {
+    "et": "",
+    "tipo": "transitorios con diferencias",
+    "bloque": 29,
+    "decreto": "2002-01-01",
+    "letras": 15929,
+    "tramos_sin_pareja": 394
+   },
+   {
+    "et": "",
+    "tipo": "transitorios con diferencias",
+    "bloque": 31,
+    "decreto": "2002-12-30",
+    "letras": 15552,
+    "tramos_sin_pareja": 352
+   },
+   {
+    "et": "",
+    "tipo": "transitorios con diferencias",
+    "bloque": 32,
+    "decreto": "2003-12-31",
+    "letras": 17582,
+    "tramos_sin_pareja": 333
+   },
+   {
+    "et": "",
+    "tipo": "transitorios con diferencias",
+    "bloque": 68,
+    "decreto": "2005-12-02",
+    "letras": 7508,
+    "tramos_sin_pareja": 29
+   },
+   {
+    "et": "",
+    "tipo": "transitorios con diferencias",
+    "bloque": 83,
+    "decreto": "2020-12-08",
+    "letras": 7160,
+    "tramos_sin_pareja": 30
+   },
+   {
+    "et": "",
+    "tipo": "transitorios con diferencias",
+    "bloque": 91,
+    "decreto": "2023-11-13",
+    "letras": 11374,
+    "tramos_sin_pareja": 654
+   },
+   {
+    "et": "172-I",
+    "tipo": "mismo texto en otro orden (tabla)"
+   },
+   {
+    "et": "175",
+    "tipo": "texto distinto",
+    "pdf": "",
+    "word": "acapituloxdelasecretaríadeeducaciónpúblic"
+   },
+   {
+    "et": "194-H",
+    "tipo": "mismo texto en otro orden (tabla)"
+   },
+   {
+    "et": "195",
+    "tipo": "el Word trae texto de más al final",
+    "pdf": "",
+    "word": "adicionadoyreubicadodof31122003"
+   },
+   {
+    "et": "195-L",
+    "tipo": "texto distinto",
+    "pdf": "",
+    "word": "cciónquintase"
+   },
+   {
+    "et": "199-A",
+    "tipo": "mismo texto en otro orden (tabla)"
+   },
+   {
+    "et": "223",
+    "tipo": "mismo texto en otro orden (tabla)"
+   },
+   {
+    "et": "223 Bis",
+    "tipo": "texto distinto",
+    "pdf": "im … ex … zonade … im … ex … zonade … im … ex … zonade … exportadordisponibilizonade … dad … a … im … ex … zonade … im … ex … zonade … ttt1itjitititjtj … t … ti … tj … t1itj … tjtiti … tjti",
+    "word": "ex … zonade … im … ex … zonade … im … ex … zonade … im … exportadorazonadedisponibilidad … ex … zonade … im … ex … zonade … im"
+   },
+   {
+    "et": "231",
+    "tipo": "mismo texto en otro orden (tabla)"
+   },
+   {
+    "et": "232-C",
+    "tipo": "mismo texto en otro orden (tabla)"
+   },
+   {
+    "et": "244",
+    "tipo": "mismo texto en otro orden (tabla)"
+   },
+   {
+    "et": "244-A",
+    "tipo": "mismo texto en otro orden (tabla)"
+   },
+   {
+    "et": "244-B",
+    "tipo": "mismo texto en otro orden (tabla)"
+   },
+   {
+    "et": "244-C",
+    "tipo": "mismo texto en otro orden (tabla)"
+   },
+   {
+    "et": "244-D",
+    "tipo": "mismo texto en otro orden (tabla)"
+   },
+   {
+    "et": "244-E",
+    "tipo": "mismo texto en otro orden (tabla)"
+   },
+   {
+    "et": "244-F",
+    "tipo": "mismo texto en otro orden (tabla)"
+   },
+   {
+    "et": "244-G",
+    "tipo": "mismo texto en otro orden (tabla)"
+   },
+   {
+    "et": "244-H",
+    "tipo": "mismo texto en otro orden (tabla)"
+   },
+   {
+    "et": "244-I",
+    "tipo": "mismo texto en otro orden (tabla)"
+   },
+   {
+    "et": "244-J",
+    "tipo": "mismo texto en otro orden (tabla)"
+   },
+   {
+    "et": "277-B",
+    "tipo": "mismo texto en otro orden (tabla)"
+   },
+   {
+    "et": "278",
+    "tipo": "mismo texto en otro orden (tabla)"
+   },
+   {
+    "et": "278-B",
+    "tipo": "mismo texto en otro orden (tabla)"
+   },
+   {
+    "et": "279",
+    "tipo": "mismo texto en otro orden (tabla)"
+   },
+   {
+    "et": "282",
+    "tipo": "mismo texto en otro orden (tabla)"
+   },
+   {
+    "et": "289",
+    "tipo": "mismo texto en otro orden (tabla)"
+   },
+   {
+    "et": "290",
+    "tipo": "mismo texto en otro orden (tabla)"
+   }
+  ],
+  "LFPED": [
+   {
+    "et": "42",
+    "tipo": "el Word trae texto de más al final",
+    "pdf": "",
+    "word": "delprocedimientodequeja"
+   }
+  ],
+  "LFPIORPI": [
+   {
+    "et": "17",
+    "tipo": "tabla extensa",
+    "letras": 13698,
+    "difieren": 48
+   }
+  ],
+  "LFPRH": [
+   {
+    "et": "",
+    "tipo": "transitorios con diferencias",
+    "bloque": 9,
+    "decreto": "2014-08-11",
+    "letras": 13340,
+    "tramos_sin_pareja": 38
+   }
+  ],
+  "LFSA": [
+   {
+    "et": "170",
+    "tipo": "texto distinto",
+    "pdf": "ensucasolamultaseaplicarásanción … conformealenelartículo167 … artículo168por … tipo … 5",
+    "word": "taenelartículo167ensucasolamul … seaplicarásanciónconformealartículo168portipo … 5 … capítuloivdelosdelitos"
+   }
+  ],
+  "LFT": [
+   {
+    "et": "385",
+    "tipo": "texto distinto",
+    "pdf": "",
+    "word": "apituloiiic"
+   },
+   {
+    "et": "513",
+    "tipo": "mismo texto en otro orden (tabla)"
+   }
+  ],
+  "LGDP": [
+   {
+    "et": "",
+    "tipo": "transitorios con diferencias",
+    "bloque": 6,
+    "decreto": "2014-08-11",
+    "letras": 10939,
+    "tramos_sin_pareja": 43
+   }
+  ],
+  "LGEEPA": [
+   {
+    "et": "43",
+    "tipo": "el Word trae texto de más al final",
+    "pdf": "",
+    "word": "nstrumentosdelapolíticaecológicasederoga"
+   }
+  ],
+  "LGN": [
+   {
+    "et": "40",
+    "tipo": "mismo texto en otro orden (tabla)"
+   },
+   {
+    "et": "45",
+    "tipo": "mismo texto en otro orden (tabla)"
+   }
+  ],
+  "LGOAAC": [
+   {
+    "et": "80",
+    "tipo": "el Word trae texto de más al final",
+    "pdf": "",
+    "word": "delacompraventahabitualyprofesionaldedivisasnumeracióndelcapítuloreformadaantescapítuloúnicodof18072006"
+   }
+  ],
+  "LGS": [
+   {
+    "et": "234",
+    "tipo": "tabla extensa",
+    "letras": 7650,
+    "difieren": 10
+   },
+   {
+    "et": "245",
+    "tipo": "mismo texto en otro orden (tabla)"
+   },
+   {
+    "et": "479",
+    "tipo": "mismo texto en otro orden (tabla)"
+   }
+  ],
+  "LIC": [
+   {
+    "et": "73",
+    "tipo": "el Word trae texto de más al final",
+    "pdf": "",
+    "word": "antesadicionadopordof15021995ysexto"
+   },
+   {
+    "et": "103",
+    "tipo": "el Word trae texto de más al final",
+    "pdf": "",
+    "word": "pordof23071993yúltimoantesreformadopordof09061992y30041996"
+   },
+   {
+    "et": "106",
+    "tipo": "el Word trae texto de más al final",
+    "pdf": "",
+    "word": "yúltimoantesadicionadopordof15021995yreformadopordof04062001"
+   }
+  ],
+  "LIEPS": [
+   {
+    "et": "",
+    "tipo": "transitorios con diferencias",
+    "bloque": 24,
+    "decreto": "1995-01-04",
+    "letras": 329,
+    "tramos_sin_pareja": 71
+   },
+   {
+    "et": "",
+    "tipo": "transitorios con diferencias",
+    "bloque": 34,
+    "decreto": "2002-12-30",
+    "letras": 2841,
+    "tramos_sin_pareja": 160
+   },
+   {
+    "et": "2",
+    "tipo": "mismo texto en otro orden (tabla)"
+   },
+   {
+    "et": "2-D",
+    "tipo": "mismo texto en otro orden (tabla)"
+   },
+   {
+    "et": "26-P",
+    "tipo": "el Word trae texto de más al final",
+    "pdf": "",
+    "word": "antestítuloiii"
+   },
+   {
+    "et": "27",
+    "tipo": "texto distinto",
+    "pdf": "seexceptúandeloanteriorlosimpuestoslocalesalaventaoconsumofinaldelosbienesobjetodelimpuestoprevistoenestaleyqueentérminosdeloestablecidoenelartículo10cdelaleydecoordinaciónfiscalestablezcanlasentidadesfederativasadheridasalsistemanacionaldecoordinaciónfiscalenlaporciónnormativaqueseñala",
+    "word": ""
+   }
+  ],
+  "LIF_2026": [
+   {
+    "et": "1",
+    "tipo": "texto distinto",
+    "pdf": "artículo2ofraccióniincisod432487902artículo2oa40791202bebidasconcontenidoalcohólicoycerveza81518801bebidasalcohólicas27780202cervezasybebidasrefrescantes53738603tabacoslabradosyotros62097504juegosconapuestasysorteos5024705redespúblicasdetelecomunicaciones8486806bebidasenergetizantes100207bebidassabo",
+    "word": ""
+   },
+   {
+    "et": "2",
+    "tipo": "texto distinto",
+    "pdf": "seautorizaalejecutivo … ederalporconductodelasecretaríadehaciendaycréditopúblicopa … ontrataryejercercréditosempréstitosyotrasformasdelejerciciodelcréditopúblicoinclusomediantelaemisióndevaloresenlostérminosdelaleyfederaldedeudapúblicayparaelfinanciamientodelpresupuestodeegresosdelafedera … paraelej",
+    "word": "i … 43 … 4879"
+   }
+  ],
+  "LIF_2027": [
+   {
+    "et": "1",
+    "tipo": "texto distinto",
+    "pdf": "artículo2ofraccióniincisod494322602artículo2oa44226602bebidasconcontenidoalcohólicoycerveza76990001bebidasalcohólicas25902602cervezasybebidasrefrescantes51087403tabacoslabradosyotros64889504juegosconapuestasysorteos4318805redespúblicasdetelecomunicaciones8305706bebidasenergetizantes94807bebidassabor",
+    "word": ""
+   },
+   {
+    "et": "2",
+    "tipo": "texto distinto",
+    "pdf": "seautorizaalejecutivo … ederalporconductodelasecretaríadehaciendaycréditopúblicopa … ontrataryejercercréditosempréstitosyotrasformasdelejerciciodelcréditopúblicoinclusomediantelaemisióndevaloresenlostérminosdelaleyfederaldedeudapúblicayparaelfinanciamientodelpresupuestodeegresosdelafedera … paraelej",
+    "word": "i … 4943 … 26"
+   }
+  ],
+  "LIGIE_2022": [
+   {
+    "et": "",
+    "tipo": "transitorios con diferencias",
+    "bloque": 2,
+    "decreto": "2022-11-18",
+    "letras": 1663,
+    "tramos_sin_pareja": 572
+   },
+   {
+    "et": "",
+    "tipo": "transitorios con diferencias",
+    "bloque": 3,
+    "decreto": "2022-11-18",
+    "letras": 7169,
+    "tramos_sin_pareja": 2202
+   },
+   {
+    "et": "",
+    "tipo": "transitorios con diferencias",
+    "bloque": 4,
+    "decreto": "2023-01-06",
+    "letras": 8683,
+    "tramos_sin_pareja": 1037
+   },
+   {
+    "et": "",
+    "tipo": "transitorios con diferencias",
+    "bloque": 5,
+    "decreto": "2023-01-16",
+    "letras": 768,
+    "tramos_sin_pareja": 58
+   },
+   {
+    "et": "",
+    "tipo": "transitorios con diferencias",
+    "bloque": 6,
+    "decreto": "2023-05-18",
+    "letras": 1141,
+    "tramos_sin_pareja": 95
+   },
+   {
+    "et": "",
+    "tipo": "transitorios con diferencias",
+    "bloque": 7,
+    "decreto": "2023-06-23",
+    "letras": 1316,
+    "tramos_sin_pareja": 53
+   },
+   {
+    "et": "",
+    "tipo": "transitorios con diferencias",
+    "bloque": 8,
+    "decreto": "2023-08-15",
+    "letras": 5516,
+    "tramos_sin_pareja": 3045
+   },
+   {
+    "et": "",
+    "tipo": "transitorios con diferencias",
+    "bloque": 10,
+    "decreto": "2024-04-22",
+    "letras": 5915,
+    "tramos_sin_pareja": 4284
+   },
+   {
+    "et": "",
+    "tipo": "transitorios con diferencias",
+    "bloque": 11,
+    "decreto": "2024-05-08",
+    "letras": 1461,
+    "tramos_sin_pareja": 51
+   },
+   {
+    "et": "",
+    "tipo": "transitorios con diferencias",
+    "bloque": 13,
+    "decreto": "2022-06-07",
+    "letras": 1634,
+    "tramos_sin_pareja": 1197
+   },
+   {
+    "et": "",
+    "tipo": "transitorios con diferencias",
+    "bloque": 14,
+    "decreto": "2023-01-06",
+    "letras": 2319,
+    "tramos_sin_pareja": 291
+   },
+   {
+    "et": "",
+    "tipo": "transitorios con diferencias",
+    "bloque": 16,
+    "decreto": "2025-11-10",
+    "letras": 1045,
+    "tramos_sin_pareja": 181
+   },
+   {
+    "et": "",
+    "tipo": "transitorios con diferencias",
+    "bloque": 17,
+    "decreto": "2025-12-29",
+    "letras": 13214,
+    "tramos_sin_pareja": 11247
+   },
+   {
+    "et": "",
+    "tipo": "transitorios con diferencias",
+    "bloque": 18,
+    "decreto": "2025-12-31",
+    "letras": 2295,
+    "tramos_sin_pareja": 241
+   },
+   {
+    "et": "",
+    "tipo": "transitorios con diferencias",
+    "bloque": 19,
+    "decreto": "2026-04-23",
+    "letras": 2076,
+    "tramos_sin_pareja": 1477
+   },
+   {
+    "et": "",
+    "tipo": "transitorios con diferencias",
+    "bloque": 20,
+    "decreto": "2026-10-13",
+    "letras": 1021,
+    "tramos_sin_pareja": 92
+   },
+   {
+    "et": "1",
+    "tipo": "tabla extensa",
+    "letras": 1196830,
+    "difieren": 32342
+   }
+  ],
+  "LIH": [
+   {
+    "et": "",
+    "tipo": "transitorios con diferencias",
+    "bloque": 2,
+    "decreto": "2016-04-01",
+    "letras": 1196,
+    "tramos_sin_pareja": 66
+   },
+   {
+    "et": "",
+    "tipo": "transitorios con diferencias",
+    "bloque": 4,
+    "decreto": "2017-01-06",
+    "letras": 1099,
+    "tramos_sin_pareja": 64
+   },
+   {
+    "et": "",
+    "tipo": "transitorios con diferencias",
+    "bloque": 5,
+    "decreto": "2018-12-24",
+    "letras": 1161,
+    "tramos_sin_pareja": 64
+   },
+   {
+    "et": "",
+    "tipo": "transitorios con diferencias",
+    "bloque": 7,
+    "decreto": "2020-01-17",
+    "letras": 1319,
+    "tramos_sin_pareja": 64
+   },
+   {
+    "et": "",
+    "tipo": "transitorios con diferencias",
+    "bloque": 8,
+    "decreto": "2021-01-11",
+    "letras": 1148,
+    "tramos_sin_pareja": 65
+   },
+   {
+    "et": "",
+    "tipo": "transitorios con diferencias",
+    "bloque": 9,
+    "decreto": "2022-01-13",
+    "letras": 1150,
+    "tramos_sin_pareja": 65
+   },
+   {
+    "et": "",
+    "tipo": "transitorios con diferencias",
+    "bloque": 10,
+    "decreto": "2022-12-27",
+    "letras": 1336,
+    "tramos_sin_pareja": 64
+   },
+   {
+    "et": "",
+    "tipo": "transitorios con diferencias",
+    "bloque": 11,
+    "decreto": "2023-12-29",
+    "letras": 1425,
+    "tramos_sin_pareja": 64
+   },
+   {
+    "et": "",
+    "tipo": "transitorios con diferencias",
+    "bloque": 12,
+    "decreto": "2024-12-30",
+    "letras": 1371,
+    "tramos_sin_pareja": 66
+   },
+   {
+    "et": "23",
+    "tipo": "mismo texto en otro orden (tabla)"
+   },
+   {
+    "et": "24",
+    "tipo": "mismo texto en otro orden (tabla)"
+   }
+  ],
+  "LISR": [
+   {
+    "et": "",
+    "tipo": "transitorios con diferencias",
+    "bloque": 2,
+    "decreto": "2015-11-18",
+    "letras": 41914,
+    "tramos_sin_pareja": 2097
+   },
+   {
+    "et": "",
+    "tipo": "transitorios con diferencias",
+    "bloque": 10,
+    "decreto": "2026-11-13",
+    "letras": 20865,
+    "tramos_sin_pareja": 519
+   },
+   {
+    "et": "113-E",
+    "tipo": "mismo texto en otro orden (tabla)"
+   },
+   {
+    "et": "113-F",
+    "tipo": "mismo texto en otro orden (tabla)"
+   },
+   {
+    "et": "215",
+    "tipo": "mismo texto en otro orden (tabla)"
+   }
+  ],
+  "LISSFAM": [
+   {
+    "et": "",
+    "tipo": "transitorios con diferencias",
+    "bloque": 2,
+    "decreto": "2004-02-24",
+    "letras": 284,
+    "tramos_sin_pareja": 69
+   },
+   {
+    "et": "",
+    "tipo": "transitorios con diferencias",
+    "bloque": 6,
+    "decreto": "2012-04-03",
+    "letras": 1815,
+    "tramos_sin_pareja": 29
+   }
+  ],
+  "LISSSTE": [
+   {
+    "et": "",
+    "tipo": "transitorios con diferencias",
+    "bloque": 1,
+    "decreto": null,
+    "letras": 37540,
+    "tramos_sin_pareja": 72
+   }
+  ],
+  "LOAPF": [
+   {
+    "et": "27",
+    "tipo": "el Word trae texto de más al final",
+    "pdf": "",
+    "word": "0201201320052014artículocondeclaratoriasdeinvalidezparcialporsentenciadelascjnaaccióndeinconstitucionalidaddof11022015publicadaporsegundaocasióndof19032015artículoreformadodof130520150903201830112018"
+   }
+  ],
+  "LOCG": [
+   {
+    "et": "",
+    "tipo": "transitorios con diferencias",
+    "bloque": 1,
+    "decreto": null,
+    "letras": 10839,
+    "tramos_sin_pareja": 246
+   },
+   {
+    "et": "",
+    "tipo": "transitorios con diferencias",
+    "bloque": 42,
+    "decreto": "2018-10-05",
+    "letras": 2196,
+    "tramos_sin_pareja": 121
+   }
+  ],
+  "LOEFAM": [
+   {
+    "et": "130",
+    "tipo": "mismo texto en otro orden (tabla)"
+   },
+   {
+    "et": "175 Bis",
+    "tipo": "mismo texto en otro orden (tabla)"
+   }
+  ],
+  "LOPSRM": [
+   {
+    "et": "16",
+    "tipo": "el Word trae texto de más al final",
+    "pdf": "",
+    "word": "sederogareferenciaalcapítuloreferenciaalcapítuloderogadadof28052009"
+   }
+  ],
+  "LPF": [
+   {
+    "et": "17",
+    "tipo": "texto distinto",
+    "pdf": "",
+    "word": "sintenerotranacionalidadenlasporcionesnormativasqueseñalanpornacimientoy … capítulovdelrégimendisciplinario"
+   }
+  ],
+  "LPLAN": [
+   {
+    "et": "",
+    "tipo": "transitorios con diferencias",
+    "bloque": 4,
+    "decreto": "2003-06-13",
+    "letras": 859,
+    "tramos_sin_pareja": 0
+   }
+  ],
+  "LRASCAP": [
+   {
+    "et": "",
+    "tipo": "transitorios con diferencias",
+    "bloque": 1,
+    "decreto": null,
+    "letras": 18841,
+    "tramos_sin_pareja": 10781
+   },
+   {
+    "et": "",
+    "tipo": "transitorios con diferencias",
+    "bloque": 2,
+    "decreto": "2009-08-21",
+    "letras": 838,
+    "tramos_sin_pareja": 678
+   },
+   {
+    "et": "",
+    "tipo": "transitorios con diferencias",
+    "bloque": 3,
+    "decreto": "2013-01-04",
+    "letras": 1355,
+    "tramos_sin_pareja": 149
+   },
+   {
+    "et": "132",
+    "tipo": "el Word trae texto de más al final",
+    "pdf": "",
+    "word": "artículotransitoriocuartolassociedadescooperativasquetenganporobjetolacaptaciónderecursosdesussociosparasucolocaciónentreéstosquenosehayanajustadoaloprevistoenlosartículosprimerosegundoytercerotransitoriosdelapresenteleyenlostérminosplazosycondicionesenellosseñaladosdeberánabstenersederealizaroperac"
+   }
+  ],
+  "OGA": [
+   {
+    "et": "336",
+    "tipo": "el Word trae texto de más al final",
+    "pdf": "",
+    "word": "subalternos"
+   }
+  ],
+  "PEF_2026": [
+   {
+    "et": "",
+    "tipo": "transitorios con diferencias",
+    "bloque": 1,
+    "decreto": null,
+    "letras": 161904,
+    "tramos_sin_pareja": 9994
+   }
+  ],
+  "PEF_2027": [
+   {
+    "et": "",
+    "tipo": "transitorios con diferencias",
+    "bloque": 1,
+    "decreto": null,
+    "letras": 334765,
+    "tramos_sin_pareja": 38672
+   }
+  ]
+ }
+}

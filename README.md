@@ -1,11 +1,11 @@
 # Red de leyes federales de México
 
-**Borrador, no validado jurídicamente.** Dibuja en forma de ramas las 321 leyes del sitio de la Cámara de Diputados y las 28,214 conexiones que hay entre sus artículos.
+**Borrador, no validado jurídicamente.** Dibuja en forma de ramas las 321 leyes del sitio de la Cámara de Diputados y las 28,288 conexiones que hay entre sus artículos.
 
 **[Abrir el mapa en el navegador](https://andreness.github.io/red-leyes-federales-mexico/)**. También puedes descargar `mapa/red.html` y abrirlo con doble clic; así no necesita Internet ni instalar nada.
 
-- **Rojo, comprobado en el texto (442):** se cita algo derogado, abrogado, invalidado o que no aparece. El texto dice de qué ley habla y dos lecturas del PDF coinciden.
-- **Ámbar, por confirmar (475):** hay señales de un problema, pero falta algo. Incluye las 33 dudas del mapa a detalle de la Constitución y la Ley de Amparo.
+- **Rojo, comprobado en el texto (443):** se cita algo derogado, abrogado, invalidado o que no aparece. El texto dice de qué ley habla y dos lecturas del PDF coinciden.
+- **Ámbar, por confirmar (456):** hay señales de un problema, pero falta algo. Incluye las 33 dudas del mapa a detalle de la Constitución y la Ley de Amparo.
 - **Gris:** sin problemas encontrados.
 
 «Comprobado» se refiere al texto, no a su efecto legal; eso lo decide un abogado. En la sección Problemas cada caso se puede confirmar, descartar o anotar. Las respuestas se guardan en el navegador y se pueden exportar.
@@ -20,6 +20,8 @@ Para rehacerla se necesita Python 3.12, Lean 4 y `pdftotext`. Los PDF de las ley
 python -X utf8 scripts/r1_catalogo.py
 python ejecutar.py --red
 ```
+
+**Corrección del 31 de diciembre de 2026.** La primera versión partía mal unos párrafos en los cambios de página, perdía unas 16,000 palabras (0.3 %) y confundía el destino de 158 citas. Uno de los casos en rojo era falso: el artículo 17 de la Ley de Obras Públicas sí cita una ley vigente. Ahora el mapa y la base usan el mismo lector, comprobado contra las versiones Word.
 
 Si alguna ley se reformó desde el corte, el resultado puede cambiar. Los programas son `scripts/r1` a `r7` y los datos están en `datos/red/`.
 
@@ -36,6 +38,31 @@ Si alguna ley se reformó desde el corte, el resultado puede cambiar. Los progra
 **Límites:** no es un texto oficial. Los decretos pendientes se detectan sobre todo por su título: comparado con la relación de 2026 de la Cámara hasta el 18 de diciembre, el programa encontró 58 de 65 cambios; los demás aparecen cuando la Cámara actualiza la ley. Las sentencias de la Suprema Corte se señalan solo si el índice de la Cámara las advierte, sin analizar qué artículos afectan. No incluye reglamentos ni leyes estatales.
 
 `base/supabase.sql` arma una copia en Postgres (Supabase) para buscar en todas las leyes y cruzar datos; se actualiza sola a partir de estos archivos.
+
+### Doble lectura
+
+`base/doble.py` compara todo con otra fuente oficial: las versiones Word que publica la Cámara, leídas con otro programa. El resultado está en `base/doble.json`:
+
+- **Nombre y última reforma:** iguales en las 321 leyes.
+- **Artículos:** 43,547 de 43,635 (99.8 %) coinciden letra por letra. Los otros 88 son tablas y fórmulas que cada archivo acomoda distinto, notas y títulos.
+- **Fecha de reforma por artículo:** igual en todos los que la tienen.
+- **Transitorios:** 3,456 de 3,512 bloques son idénticos; los otros 56 contienen tablas o notas que se leen en otro orden.
+
+Esto descarta casi cualquier error de lectura, pero no un error que la Cámara haya puesto en los dos archivos. Necesita LibreOffice:
+
+```bash
+python base/doble.py
+```
+
+### Verla en Obsidian
+
+`base/boveda.py` arma una bóveda con una nota por ley, enlazada con las que cita. Con `--articulos` agrega una nota por cada artículo que cita o es citado (unas 17,000):
+
+```bash
+python base/boveda.py boveda
+```
+
+Obsidian la dibuja en 2D. Para verla en 3D se instala el complemento de la comunidad «New 3D Graph»; los colores por materia ya van puestos.
 
 Los datos están en `base/leyes/CLAVE.json` (texto vigente por artículo y transitorios), `base/cambios/` (antes y después) y `base/estado.json` (qué se revisó y cuándo). Para correrla se necesita Python 3.12 y `pdftotext` de Poppler:
 

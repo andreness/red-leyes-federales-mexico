@@ -27,13 +27,13 @@ theorem lote4 : LoteBien indice parrafos4 citas4 900 1201 := ⟨by decide +kerne
 theorem cuenta4 : totalCitas citas4 .valida = 286 ∧ totalCitas citas4 .derogada = 2 ∧ totalCitas citas4 .inexistente = 0 ∧ totalCitas citas4 .ambigua = 0 ∧ totalCitas citas4 .fuera = 12 ∧
     totalRojas citas4 = 1 ∧ citas4.cuenta (fun _ => true) = 300 := by decide +kernel
 theorem lote5 : LoteBien indice parrafos5 citas5 1200 1501 := ⟨by decide +kernel, by decide +kernel⟩
-theorem cuenta5 : totalCitas citas5 .valida = 283 ∧ totalCitas citas5 .derogada = 4 ∧ totalCitas citas5 .inexistente = 1 ∧ totalCitas citas5 .ambigua = 0 ∧ totalCitas citas5 .fuera = 12 ∧
+theorem cuenta5 : totalCitas citas5 .valida = 285 ∧ totalCitas citas5 .derogada = 4 ∧ totalCitas citas5 .inexistente = 1 ∧ totalCitas citas5 .ambigua = 0 ∧ totalCitas citas5 .fuera = 10 ∧
     totalRojas citas5 = 4 ∧ citas5.cuenta (fun _ => true) = 300 := by decide +kernel
 theorem lote6 : LoteBien indice parrafos6 citas6 1500 1801 := ⟨by decide +kernel, by decide +kernel⟩
-theorem cuenta6 : totalCitas citas6 .valida = 292 ∧ totalCitas citas6 .derogada = 5 ∧ totalCitas citas6 .inexistente = 0 ∧ totalCitas citas6 .ambigua = 0 ∧ totalCitas citas6 .fuera = 3 ∧
+theorem cuenta6 : totalCitas citas6 .valida = 291 ∧ totalCitas citas6 .derogada = 5 ∧ totalCitas citas6 .inexistente = 0 ∧ totalCitas citas6 .ambigua = 0 ∧ totalCitas citas6 .fuera = 4 ∧
     totalRojas citas6 = 5 ∧ citas6.cuenta (fun _ => true) = 300 := by decide +kernel
 theorem lote7 : LoteBien indice parrafos7 citas7 1800 2101 := ⟨by decide +kernel, by decide +kernel⟩
-theorem cuenta7 : totalCitas citas7 .valida = 288 ∧ totalCitas citas7 .derogada = 7 ∧ totalCitas citas7 .inexistente = 0 ∧ totalCitas citas7 .ambigua = 0 ∧ totalCitas citas7 .fuera = 5 ∧
+theorem cuenta7 : totalCitas citas7 .valida = 289 ∧ totalCitas citas7 .derogada = 7 ∧ totalCitas citas7 .inexistente = 0 ∧ totalCitas citas7 .ambigua = 0 ∧ totalCitas citas7 .fuera = 4 ∧
     totalRojas citas7 = 6 ∧ citas7.cuenta (fun _ => true) = 300 := by decide +kernel
 theorem lote8 : LoteBien indice parrafos8 citas8 2100 2401 := ⟨by decide +kernel, by decide +kernel⟩
 theorem cuenta8 : totalCitas citas8 .valida = 296 ∧ totalCitas citas8 .derogada = 3 ∧ totalCitas citas8 .inexistente = 0 ∧ totalCitas citas8 .ambigua = 0 ∧ totalCitas citas8 .fuera = 1 ∧

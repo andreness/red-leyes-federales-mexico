@@ -5,11 +5,11 @@ create extension if not exists pg_cron;
 
 create table public.ley (
   id text primary key, nombre text not null, reforma date, url text not null, ficha text not null,
-  vigente boolean not null, abrogada boolean not null, sha256 text not null, actualizado timestamptz not null default now());
+  vigente boolean not null, abrogada boolean not null, datos text not null, actualizado timestamptz not null default now());
 
 create table public.articulo (
   ley text not null references public.ley on delete cascade, et text not null, orden integer not null, lugar text not null, texto text not null,
-  derogado boolean not null, dof date, primary key (ley, et));
+  derogado boolean not null, dof date, corte text[], primary key (ley, et));
 create index articulo_busca on public.articulo using gin (to_tsvector('spanish', left(texto, 200000)));
 
 create table public.transitorio (
@@ -25,7 +25,8 @@ create index cambio_ley on public.cambio (ley);
 create table public.decreto_pendiente (
   codigo bigint primary key, fecha date not null, titulo text not null, url text not null, leyes text[] not null, nuevas text[] not null);
 
-comment on table public.articulo is 'Texto vigente según la Cámara de Diputados. dof es la fecha de la última nota de reforma del artículo, no la de entrada en vigor.';
+comment on table public.articulo is 'Texto vigente según la Cámara de Diputados. dof es la fecha de la última nota de reforma del artículo, no la de entrada en vigor; corte, las notas sobre sentencias de la SCJN.';
+comment on column public.ley.datos is 'Huella del archivo de la ley en el repositorio: si cambia, se vuelve a traer.';
 comment on table public.cambio_articulo is 'Texto de cada artículo antes y después de cada cambio.';
 comment on table public.decreto_pendiente is 'Decretos publicados en el DOF que la Cámara aún no integra al texto.';
 
@@ -56,12 +57,13 @@ begin
   perform set_config('http.timeout_msec', '60000', true);
   e := interno.trae('estado.json');
   for k, v in select t.key, t.value from jsonb_each(e->'leyes') t left join public.ley l on l.id = t.key
-              where l.sha256 is distinct from t.value->>'sha256' order by t.key limit lote loop
+              where l.datos is distinct from t.value->>'datos' order by t.key limit lote loop
     d := interno.trae('leyes/' || k || '.json');
     delete from public.ley where id = k;
-    insert into public.ley values (k, v->>'nombre', (v->>'reforma')::date, v->>'url', v->>'ficha', (v->>'vigente')::boolean, (v->>'abrogada')::boolean, v->>'sha256');
+    insert into public.ley values (k, v->>'nombre', (v->>'reforma')::date, v->>'url', v->>'ficha', (v->>'vigente')::boolean, (v->>'abrogada')::boolean, v->>'datos');
     insert into public.articulo
-      select k, a->>'et', n, a->>'lugar', a->>'texto', (a->>'derogado')::boolean, (a->>'dof')::date from jsonb_array_elements(d->'articulos') with ordinality x(a, n);
+      select k, a->>'et', n, a->>'lugar', a->>'texto', (a->>'derogado')::boolean, (a->>'dof')::date,
+             case when a ? 'corte' then array(select jsonb_array_elements_text(a->'corte')) end from jsonb_array_elements(d->'articulos') with ordinality x(a, n);
     insert into public.transitorio
       select k, n, (a->>'publicado')::date, a->>'titulo', (select string_agg(p, E'\n') from jsonb_array_elements_text(a->'texto') p)
       from jsonb_array_elements(d->'transitorios') with ordinality x(a, n) where jsonb_array_length(a->'texto') > 0;
@@ -79,7 +81,7 @@ begin
   insert into public.decreto_pendiente
     select (x->>'codigo')::bigint, (x->>'fecha')::date, x->>'titulo', x->>'url', array(select jsonb_array_elements_text(x->'faltan')), array(select jsonb_array_elements_text(x->'nuevas'))
     from jsonb_array_elements(e->'decretos') x;
-  select count(*) into faltan from jsonb_each(e->'leyes') t left join public.ley l on l.id = t.key where l.sha256 is distinct from t.value->>'sha256';
+  select count(*) into faltan from jsonb_each(e->'leyes') t left join public.ley l on l.id = t.key where l.datos is distinct from t.value->>'datos';
   return faltan;
 end $$;
 revoke all on schema interno from public;
