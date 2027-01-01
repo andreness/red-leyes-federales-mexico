@@ -15,27 +15,27 @@ cargar_lote "datos/red/lean/p72.json" parrafos72 citas72
 
 namespace Auditoria
 theorem lote65 : LoteBien indice parrafos65 citas65 19200 19501 := ⟨by decide +kernel, by decide +kernel⟩
-theorem cuenta65 : totalCitas citas65 .valida = 103 ∧ totalCitas citas65 .derogada = 0 ∧ totalCitas citas65 .inexistente = 0 ∧ totalCitas citas65 .ambigua = 0 ∧ totalCitas citas65 .fuera = 197 ∧
-    totalRojas citas65 = 0 ∧ citas65.cuenta (fun _ => true) = 300 := by decide +kernel
+theorem cuenta65 : totalCitas citas65 .valida = 225 ∧ totalCitas citas65 .derogada = 4 ∧ totalCitas citas65 .inexistente = 0 ∧ totalCitas citas65 .ambigua = 0 ∧ totalCitas citas65 .fuera = 71 ∧
+    totalRojas citas65 = 3 ∧ citas65.cuenta (fun _ => true) = 300 := by decide +kernel
 theorem lote66 : LoteBien indice parrafos66 citas66 19500 19801 := ⟨by decide +kernel, by decide +kernel⟩
-theorem cuenta66 : totalCitas citas66 .valida = 294 ∧ totalCitas citas66 .derogada = 5 ∧ totalCitas citas66 .inexistente = 0 ∧ totalCitas citas66 .ambigua = 0 ∧ totalCitas citas66 .fuera = 1 ∧
-    totalRojas citas66 = 3 ∧ citas66.cuenta (fun _ => true) = 300 := by decide +kernel
+theorem cuenta66 : totalCitas citas66 .valida = 280 ∧ totalCitas citas66 .derogada = 6 ∧ totalCitas citas66 .inexistente = 0 ∧ totalCitas citas66 .ambigua = 0 ∧ totalCitas citas66 .fuera = 14 ∧
+    totalRojas citas66 = 1 ∧ citas66.cuenta (fun _ => true) = 300 := by decide +kernel
 theorem lote67 : LoteBien indice parrafos67 citas67 19800 20101 := ⟨by decide +kernel, by decide +kernel⟩
-theorem cuenta67 : totalCitas citas67 .valida = 277 ∧ totalCitas citas67 .derogada = 6 ∧ totalCitas citas67 .inexistente = 0 ∧ totalCitas citas67 .ambigua = 0 ∧ totalCitas citas67 .fuera = 17 ∧
-    totalRojas citas67 = 2 ∧ citas67.cuenta (fun _ => true) = 300 := by decide +kernel
+theorem cuenta67 : totalCitas citas67 .valida = 262 ∧ totalCitas citas67 .derogada = 12 ∧ totalCitas citas67 .inexistente = 2 ∧ totalCitas citas67 .ambigua = 0 ∧ totalCitas citas67 .fuera = 24 ∧
+    totalRojas citas67 = 12 ∧ citas67.cuenta (fun _ => true) = 300 := by decide +kernel
 theorem lote68 : LoteBien indice parrafos68 citas68 20100 20401 := ⟨by decide +kernel, by decide +kernel⟩
-theorem cuenta68 : totalCitas citas68 .valida = 264 ∧ totalCitas citas68 .derogada = 14 ∧ totalCitas citas68 .inexistente = 2 ∧ totalCitas citas68 .ambigua = 0 ∧ totalCitas citas68 .fuera = 20 ∧
-    totalRojas citas68 = 14 ∧ citas68.cuenta (fun _ => true) = 300 := by decide +kernel
+theorem cuenta68 : totalCitas citas68 .valida = 268 ∧ totalCitas citas68 .derogada = 10 ∧ totalCitas citas68 .inexistente = 1 ∧ totalCitas citas68 .ambigua = 0 ∧ totalCitas citas68 .fuera = 21 ∧
+    totalRojas citas68 = 11 ∧ citas68.cuenta (fun _ => true) = 300 := by decide +kernel
 theorem lote69 : LoteBien indice parrafos69 citas69 20400 20701 := ⟨by decide +kernel, by decide +kernel⟩
-theorem cuenta69 : totalCitas citas69 .valida = 258 ∧ totalCitas citas69 .derogada = 12 ∧ totalCitas citas69 .inexistente = 1 ∧ totalCitas citas69 .ambigua = 0 ∧ totalCitas citas69 .fuera = 29 ∧
-    totalRojas citas69 = 12 ∧ citas69.cuenta (fun _ => true) = 300 := by decide +kernel
+theorem cuenta69 : totalCitas citas69 .valida = 284 ∧ totalCitas citas69 .derogada = 6 ∧ totalCitas citas69 .inexistente = 0 ∧ totalCitas citas69 .ambigua = 0 ∧ totalCitas citas69 .fuera = 10 ∧
+    totalRojas citas69 = 5 ∧ citas69.cuenta (fun _ => true) = 300 := by decide +kernel
 theorem lote70 : LoteBien indice parrafos70 citas70 20700 21001 := ⟨by decide +kernel, by decide +kernel⟩
-theorem cuenta70 : totalCitas citas70 .valida = 294 ∧ totalCitas citas70 .derogada = 1 ∧ totalCitas citas70 .inexistente = 0 ∧ totalCitas citas70 .ambigua = 0 ∧ totalCitas citas70 .fuera = 5 ∧
-    totalRojas citas70 = 1 ∧ citas70.cuenta (fun _ => true) = 300 := by decide +kernel
+theorem cuenta70 : totalCitas citas70 .valida = 293 ∧ totalCitas citas70 .derogada = 0 ∧ totalCitas citas70 .inexistente = 0 ∧ totalCitas citas70 .ambigua = 0 ∧ totalCitas citas70 .fuera = 7 ∧
+    totalRojas citas70 = 0 ∧ citas70.cuenta (fun _ => true) = 300 := by decide +kernel
 theorem lote71 : LoteBien indice parrafos71 citas71 21000 21301 := ⟨by decide +kernel, by decide +kernel⟩
-theorem cuenta71 : totalCitas citas71 .valida = 293 ∧ totalCitas citas71 .derogada = 1 ∧ totalCitas citas71 .inexistente = 0 ∧ totalCitas citas71 .ambigua = 0 ∧ totalCitas citas71 .fuera = 6 ∧
-    totalRojas citas71 = 1 ∧ citas71.cuenta (fun _ => true) = 300 := by decide +kernel
+theorem cuenta71 : totalCitas citas71 .valida = 267 ∧ totalCitas citas71 .derogada = 26 ∧ totalCitas citas71 .inexistente = 1 ∧ totalCitas citas71 .ambigua = 0 ∧ totalCitas citas71 .fuera = 6 ∧
+    totalRojas citas71 = 6 ∧ citas71.cuenta (fun _ => true) = 300 := by decide +kernel
 theorem lote72 : LoteBien indice parrafos72 citas72 21300 21601 := ⟨by decide +kernel, by decide +kernel⟩
-theorem cuenta72 : totalCitas citas72 .valida = 266 ∧ totalCitas citas72 .derogada = 27 ∧ totalCitas citas72 .inexistente = 1 ∧ totalCitas citas72 .ambigua = 0 ∧ totalCitas citas72 .fuera = 6 ∧
-    totalRojas citas72 = 7 ∧ citas72.cuenta (fun _ => true) = 300 := by decide +kernel
+theorem cuenta72 : totalCitas citas72 .valida = 293 ∧ totalCitas citas72 .derogada = 4 ∧ totalCitas citas72 .inexistente = 0 ∧ totalCitas citas72 .ambigua = 0 ∧ totalCitas citas72 .fuera = 3 ∧
+    totalRojas citas72 = 2 ∧ citas72.cuenta (fun _ => true) = 300 := by decide +kernel
 end Auditoria

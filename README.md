@@ -29,6 +29,8 @@ python ejecutar.py --red
 
 **Corrección del 31 de diciembre de 2026.** La primera versión partía mal unos párrafos en los cambios de página, perdía unas 16,000 palabras (0.3 %) y confundía el destino de 158 citas. Uno de los casos en rojo era falso: el artículo 17 de la Ley de Obras Públicas sí cita una ley vigente. Ahora el mapa y la base usan el mismo lector, comprobado contra las versiones Word.
 
+**Corrección del 1 de enero de 2027.** El lector guardaba transitorios como si fueran texto de un artículo en 17 leyes, y leía mal el número de dos artículos: el 74 de la Ley Federal de Presupuesto y Responsabilidad Hacendaria y el 890 de la Ley Federal del Trabajo. Del mapa salieron 13 casos en rojo que no debían estar (12 citas hechas en transitorios y una al artículo 74, que sí existe) y unas 270 conexiones. En la base, el caso más grave era el impuesto sobre servicios de interés público de 1968 (`LISIPL`): en lugar de sus siete artículos tenía los transitorios.
+
 Si alguna ley se reformó desde el corte, el resultado puede cambiar. Los programas son `scripts/r1` a `r7` y los datos están en `datos/red/`.
 
 ---
@@ -50,9 +52,9 @@ Si alguna ley se reformó desde el corte, el resultado puede cambiar. Los progra
 `base/doble.py` compara todo con otra fuente oficial: las versiones Word que publica la Cámara, leídas con otro programa. El resultado está en `base/doble.json`:
 
 - **Nombre y última reforma:** iguales en las 321 leyes.
-- **Artículos:** 43,547 de 43,635 (99.8 %) coinciden letra por letra. Los otros 88 son tablas y fórmulas que cada archivo acomoda distinto, notas y títulos. No falta ningún artículo: el «2-A» de las dos leyes de ingresos que señala el reporte es un renglón de una tabla.
+- **Artículos:** 43,550 de 43,635 (99.8 %) coinciden letra por letra. Los otros 85 son tablas y fórmulas que cada archivo acomoda distinto, notas y títulos. No falta ningún artículo: el «2-A» de las dos leyes de ingresos que señala el reporte es un renglón de una tabla.
 - **Fecha de reforma por artículo:** igual en todos los que la tienen.
-- **Transitorios:** 3,456 de 3,512 bloques son idénticos; los otros 56 contienen tablas o notas que se leen en otro orden.
+- **Transitorios:** 3,485 de 3,540 bloques son idénticos; los otros 55 contienen tablas o notas que se leen en otro orden.
 
 Esto descarta casi cualquier error de lectura, pero no un error que la Cámara haya puesto en los dos archivos. Necesita LibreOffice:
 

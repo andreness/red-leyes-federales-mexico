@@ -582,7 +582,7 @@
     "299",
     "361"
    ],
-   "datos": "e19e098827d01823f0402e22a9da1041a5cf5b6e1be469e3e23062cfa9bb13aa",
+   "datos": "8d31122ad511845072f9431c8193e92a0d3f1d995ecebfbe1970400137806d33",
    "etag": "\"182acf-64470197e56c0\"",
    "archivo_del": "Tue, 25 Nov 2025 19:15:15 GMT"
   },
@@ -1594,9 +1594,13 @@
    "sha256": "acd6dc67820b7cb3bfa7f1f5f35f25b94d0531fdd24aa1165344cab0a5dabec7",
    "reforma": "2014-12-29",
    "articulos": 12,
-   "decretos": [],
+   "decretos": [
+    "1996-05-10",
+    "2012-05-14",
+    "2014-12-29"
+   ],
    "corte": [],
-   "datos": "c18fcbde987299c468cd70de3c16897b58bcebddf6a9d1545d2daaa32165a2a7",
+   "datos": "e3b975ed5d539004a956bba33a865cadd1159ca7490367dacff94abc3fdfd537",
    "etag": "\"4709a-5766b15361f40\"",
    "archivo_del": "Sat, 22 Sep 2018 00:46:13 GMT"
   },
@@ -1868,9 +1872,11 @@
    "sha256": "b1de107a982a73c02c12c952586d16063c9fc51c8e1e29594924f24d0107395a",
    "reforma": "2018-06-21",
    "articulos": 4,
-   "decretos": [],
+   "decretos": [
+    "2018-06-21"
+   ],
    "corte": [],
-   "datos": "28c626b24ea32c6247a243180df5ec91e8f113016ff5a21fb286f74c272a9524",
+   "datos": "5e7e56729da356ae158981be68c55a861d2be1d04f16bb70dcd12525ed64aba5",
    "etag": "\"4d087-5763ecebb8900\"",
    "archivo_del": "Wed, 19 Sep 2018 19:56:52 GMT"
   },
@@ -1930,9 +1936,19 @@
    "sha256": "8b5abc3a8b409df55685b2337fc723b196bcaece68eb37a25e65c0a4f64a7e06",
    "reforma": "2013-04-04",
    "articulos": 210,
-   "decretos": [],
+   "decretos": [
+    "1935-09-13",
+    "1946-04-15",
+    "1946-08-02",
+    "1966-01-05",
+    "2002-01-02",
+    "2006-04-24",
+    "2009-05-06",
+    "2012-04-09",
+    "2013-04-04"
+   ],
    "corte": [],
-   "datos": "c87ac3eaa79828e62436a47971f6250c7f936d2f39341d83f2bfd42422e21e38",
+   "datos": "1ff32fb165ba40cc4e17ddf63b4f38ac4b2a1b8bbb786d7697073ca6f3740f31",
    "etag": "\"84298-5774902368a40\"",
    "archivo_del": "Wed, 03 Oct 2018 01:32:17 GMT"
   },
@@ -2354,9 +2370,16 @@
    "sha256": "40f5c7459f53df7a14ee5aaf70cbb819f8808b14691a63dfd773e36a9f5dd1cb",
    "reforma": "2012-01-27",
    "articulos": 25,
-   "decretos": [],
+   "decretos": [
+    "1949-12-30",
+    "1993-12-22",
+    "1997-12-04",
+    "2009-06-05",
+    "2012-01-16",
+    "2012-01-27"
+   ],
    "corte": [],
-   "datos": "7f60bf8ef2d3681470a5adab6fbf70697b54459712c3e335bbfa280258929536",
+   "datos": "d01f62d841b60e1f8a86ebbaafffb978743dd076e0371e9bbc16e53a05760905",
    "etag": "\"47212-576a87a7aba40\"",
    "archivo_del": "Tue, 25 Sep 2018 02:01:05 GMT"
   },
@@ -3181,7 +3204,7 @@
     "2025-03-18"
    ],
    "corte": [],
-   "datos": "4813e754b4dadd3cf273b32dc45e9460e9d58a68eedc64ae8724469f1ae082fc",
+   "datos": "17dd0ff4e4fc17e2d9c150810d02e40e96a113456274afa86f10a508cd7a28bb",
    "etag": "\"6aac5-633a291513200\"",
    "archivo_del": "Fri, 25 Apr 2025 23:19:36 GMT"
   },
@@ -3515,7 +3538,7 @@
     "19 Ter",
     "61"
    ],
-   "datos": "08bb557932f40d6e0a176c3c6b5c7aa39d096c47b1491d2ac59e113580518c2d",
+   "datos": "53d78c92c8e7782e37732b34abeb84448ab78d8edf512f7fb7350e99d4d03042",
    "etag": "\"158ae3-64fb300f41380\"",
    "archivo_del": "Sat, 18 Apr 2026 02:41:34 GMT"
   },
@@ -3771,7 +3794,7 @@
     "2026-05-14"
    ],
    "corte": [],
-   "datos": "b2f85ae236e670bf50d4124d4fe04e33ad6d8440876d0f14f8f83c68e04e06e0",
+   "datos": "93188a0ac7f1ca05c959f8a540fa64c9f59653af38c770e2f87053cdea552c8a",
    "etag": "\"407b2b-65220088aa900\"",
    "archivo_del": "Mon, 18 May 2026 23:36:36 GMT"
   },
@@ -5635,10 +5658,9 @@
    "corte": [
     "39",
     "48",
-    "54",
-    "73"
+    "54"
    ],
-   "datos": "4a5c70fa51fc10b98b63903d695996b22d0e2d79ee91da0d9c25a789380ebbd2",
+   "datos": "babb1495b4214b72bbf0f3dc65e98bba59ee7ecc3a87e411c3db3e91fc9540a6",
    "etag": "\"ab3d1-660f8b976f200\"",
    "archivo_del": "Mon, 23 Nov 2026 22:00:40 GMT"
   },
@@ -6124,7 +6146,7 @@
     "2025-12-28"
    ],
    "corte": [],
-   "datos": "025ef8a614362adeef380993e488928a373a2633cab7fb593ee5b346dd5d5f62",
+   "datos": "04e1d5d73f9f2556abfd8439915264baf9ed3cfc153ca395deddb566f03ff770",
    "etag": "\"95f5c-64862a22b3740\"",
    "archivo_del": "Thu, 15 Jan 2026 00:52:05 GMT"
   },
@@ -6251,7 +6273,7 @@
     "2025-11-14"
    ],
    "corte": [],
-   "datos": "52b6835dab4db0b576ac15e6bf5a94170547ba666ec88a5201ece5f36a074331",
+   "datos": "640fadb1aafa49862acb57c7d3e84c190c90d83f777606dc96cf2ed05db75bd7",
    "etag": "\"21547f-64486bff3db40\"",
    "archivo_del": "Wed, 26 Nov 2025 22:16:37 GMT"
   },
@@ -6266,7 +6288,7 @@
    "articulos": 7,
    "decretos": [],
    "corte": [],
-   "datos": "58e69ea302ad56b02d6e80a8ed5017f3f0efa515e6bceb5bd403ddb6f0ac5bd3",
+   "datos": "66bc091033397fe708ea4262aadd82134f8feeeae94926189c9e68ac8d36351f",
    "etag": "\"4049c-5763e8da4f000\"",
    "archivo_del": "Wed, 19 Sep 2018 19:38:40 GMT"
   },
@@ -6292,7 +6314,7 @@
     "2026-11-13"
    ],
    "corte": [],
-   "datos": "aeca994a2c333bd47ec8553dbdd1314335d3cda17f5f3b445043f2fe6eced96c",
+   "datos": "e069da5864b39f73a2980ecf4daabc56e52f5eb5f894e7bf3c15bba6c022863c",
    "etag": "\"332950-6619887c4aa40\"",
    "archivo_del": "Tue, 01 Dec 2026 20:40:01 GMT"
   },
@@ -6460,9 +6482,18 @@
    "sha256": "0ba3f805964135cf2eac4cd05888a7c63c4c116657f25039d3d93af9102264be",
    "reforma": "2026-01-19",
    "articulos": 24,
-   "decretos": [],
+   "decretos": [
+    "1990-07-23",
+    "1992-06-22",
+    "1992-12-08",
+    "1993-09-09",
+    "1993-12-23",
+    "2004-05-11",
+    "2009-01-20",
+    "2026-01-19"
+   ],
    "corte": [],
-   "datos": "1277d519ac6fc7bd0d664153554c360c3293af775e6668dbe356e5a8b87cf166",
+   "datos": "8bba1ae029d8db8bc63d90bbee2291747b67714263951353b2ed0514181f2f7a",
    "etag": "\"9e6be-64b46eb9d1c40\"",
    "archivo_del": "Fri, 20 Feb 2026 20:03:53 GMT"
   },
@@ -7586,7 +7617,7 @@
     "2025-11-14"
    ],
    "corte": [],
-   "datos": "a713a239bbf5c43ea87ac6e413c20e385b827b04c7260d20815a97e215429baf",
+   "datos": "26537dd6a427a540e16b27f9ad2b4ea131faf0fcdb99d47c287eee9cd1bacb71",
    "etag": "\"105795-64516aa6affc0\"",
    "archivo_del": "Thu, 04 Dec 2025 01:58:31 GMT"
   },
@@ -7722,7 +7753,7 @@
     "2025-11-14"
    ],
    "corte": [],
-   "datos": "ed79149720fea8766720fca9719c07d2bc8c826d527050d98a19c02741869ceb",
+   "datos": "3600c80686986bbe0dc38ea76f29b412da9aebcef7c0635a0512339221048838",
    "etag": "\"1069e4-6451544bb0180\"",
    "archivo_del": "Thu, 04 Dec 2025 00:18:30 GMT"
   },
@@ -7818,7 +7849,7 @@
    "articulos": 2,
    "decretos": [],
    "corte": [],
-   "datos": "54e29664fe9302f6c324f2226300252a1019e37fc5b6d3dd89b9e8ae96d59146",
+   "datos": "e205a769799e89ce37e9a3611a1af4eadbb90ea986a9aca8826c270759d382f4",
    "etag": "\"2fbfd-5763fa40ebdc0\"",
    "archivo_del": "Wed, 19 Sep 2018 20:56:31 GMT"
   },
@@ -7837,7 +7868,7 @@
     "2025-11-14"
    ],
    "corte": [],
-   "datos": "80e0797f1a6e4e5bf14c8de33646da4b7ae862816827c758117d7369687f71b1",
+   "datos": "5cd841ee9a2d1ba4f079faa4dee47f540fb8d6b84014170adfa1116605ee2003",
    "etag": "\"ce2e2-64519b5fcb380\"",
    "archivo_del": "Thu, 04 Dec 2025 05:36:30 GMT"
   },
@@ -8257,9 +8288,11 @@
    "sha256": "18a1d80243cd419c3ffc7173cf90b8509ab8d78b4b5f64de97025fb51a170613",
    "reforma": "2012-04-09",
    "articulos": 13,
-   "decretos": [],
+   "decretos": [
+    "2012-04-09"
+   ],
    "corte": [],
-   "datos": "10b653d7a3691c705e530d0dde06c294618f227668989488c75ce81a98e8d8a6",
+   "datos": "a26319617e72735c99454d66e36d65855c71139036f57cc252a58d934a1e8448",
    "etag": "\"50062-5763d3dc5a940\"",
    "archivo_del": "Wed, 19 Sep 2018 18:04:45 GMT"
   },

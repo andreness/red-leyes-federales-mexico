@@ -1,18 +1,18 @@
 {
  "huellas": {
-  "nodos.json": "43d2b828b5d3b2523415ccc3af42d1d9f2335e338ad9f5ea96f069b54e6ba7c4",
-  "remisiones.json": "91966f34674f0e69ce8e0e61eb7ed92c3d0fca962b2c4a6a89e9bb9a36d2bac5"
+  "nodos.json": "ef50842247fe0c32d70fa473787bf5acddc2196848775ad56545c10b01232302",
+  "remisiones.json": "930c91f51d94a0b09d53e5927bd6ebf8bacf938a659b91fd5d4e5759ca1c5ce6"
  },
  "nodos": 44067,
- "parrafos": 19521,
- "remisiones": 28285,
+ "parrafos": 19371,
+ "remisiones": 28016,
  "clases": {
-  "valida": 26214,
-  "fuera": 1292,
-  "derogada": 598,
-  "inexistente": 181
+  "valida": 26015,
+  "fuera": 1285,
+  "derogada": 555,
+  "inexistente": 161
  },
- "comprobados": 443,
+ "comprobados": 430,
  "lotes": 12,
  "axiomas": [
   "Classical.choice",
@@ -22,82 +22,82 @@
  "pasos": {
   "RedGeneral": {
    "bien": true,
-   "segundos": 15.4,
+   "segundos": 0.2,
    "mensajes": ""
   },
   "RedCarga": {
    "bien": true,
-   "segundos": 21.6,
+   "segundos": 0.3,
    "mensajes": ""
   },
   "RedIndice": {
    "bien": true,
-   "segundos": 45.1,
+   "segundos": 42.1,
    "mensajes": "Índice: 44067 nodos"
   },
   "RedLote1": {
    "bien": true,
-   "segundos": 7.5,
+   "segundos": 6.7,
    "mensajes": "Lote: 248 párrafos y 300 citas\nLote: 232 párrafos y 300 citas\nLote: 234 párrafos y 300 citas\nLote: 204 párrafos y 300 citas\nLote: 233 párrafos y 300 citas\nLote: 211 párrafos y 300 citas\nLote: 214 párrafos y 300 citas\nLote: 200 párrafos y 300 citas"
   },
   "RedLote2": {
    "bien": true,
-   "segundos": 8.5,
-   "mensajes": "Lote: 242 párrafos y 300 citas\nLote: 230 párrafos y 300 citas\nLote: 125 párrafos y 300 citas\nLote: 230 párrafos y 300 citas\nLote: 222 párrafos y 300 citas\nLote: 202 párrafos y 300 citas\nLote: 217 párrafos y 300 citas\nLote: 213 párrafos y 300 citas"
+   "segundos": 6.9,
+   "mensajes": "Lote: 242 párrafos y 300 citas\nLote: 228 párrafos y 300 citas\nLote: 127 párrafos y 300 citas\nLote: 231 párrafos y 300 citas\nLote: 221 párrafos y 300 citas\nLote: 199 párrafos y 300 citas\nLote: 221 párrafos y 300 citas\nLote: 215 párrafos y 300 citas"
   },
   "RedLote3": {
    "bien": true,
-   "segundos": 7.6,
-   "mensajes": "Lote: 225 párrafos y 300 citas\nLote: 246 párrafos y 300 citas\nLote: 223 párrafos y 300 citas\nLote: 208 párrafos y 300 citas\nLote: 213 párrafos y 300 citas\nLote: 229 párrafos y 300 citas\nLote: 210 párrafos y 300 citas\nLote: 224 párrafos y 300 citas"
+   "segundos": 6.6,
+   "mensajes": "Lote: 226 párrafos y 300 citas\nLote: 244 párrafos y 300 citas\nLote: 224 párrafos y 300 citas\nLote: 207 párrafos y 300 citas\nLote: 214 párrafos y 300 citas\nLote: 228 párrafos y 300 citas\nLote: 210 párrafos y 300 citas\nLote: 221 párrafos y 300 citas"
   },
   "RedLote4": {
    "bien": true,
-   "segundos": 6.9,
-   "mensajes": "Lote: 70 párrafos y 300 citas\nLote: 151 párrafos y 300 citas\nLote: 210 párrafos y 300 citas\nLote: 177 párrafos y 300 citas\nLote: 108 párrafos y 300 citas\nLote: 147 párrafos y 300 citas\nLote: 205 párrafos y 300 citas\nLote: 165 párrafos y 300 citas"
+   "segundos": 6.5,
+   "mensajes": "Lote: 68 párrafos y 300 citas\nLote: 161 párrafos y 300 citas\nLote: 208 párrafos y 300 citas\nLote: 166 párrafos y 300 citas\nLote: 115 párrafos y 300 citas\nLote: 149 párrafos y 300 citas\nLote: 203 párrafos y 300 citas\nLote: 171 párrafos y 300 citas"
   },
   "RedLote5": {
    "bien": true,
-   "segundos": 7.9,
-   "mensajes": "Lote: 155 párrafos y 300 citas\nLote: 150 párrafos y 300 citas\nLote: 158 párrafos y 300 citas\nLote: 206 párrafos y 300 citas\nLote: 191 párrafos y 300 citas\nLote: 235 párrafos y 300 citas\nLote: 248 párrafos y 300 citas\nLote: 242 párrafos y 300 citas"
+   "segundos": 6.8,
+   "mensajes": "Lote: 151 párrafos y 300 citas\nLote: 142 párrafos y 300 citas\nLote: 182 párrafos y 300 citas\nLote: 201 párrafos y 300 citas\nLote: 188 párrafos y 300 citas\nLote: 249 párrafos y 300 citas\nLote: 237 párrafos y 300 citas\nLote: 239 párrafos y 300 citas"
   },
   "RedLote6": {
    "bien": true,
-   "segundos": 7.7,
-   "mensajes": "Lote: 226 párrafos y 300 citas\nLote: 222 párrafos y 300 citas\nLote: 198 párrafos y 300 citas\nLote: 218 párrafos y 300 citas\nLote: 213 párrafos y 300 citas\nLote: 177 párrafos y 300 citas\nLote: 217 párrafos y 300 citas\nLote: 234 párrafos y 300 citas"
+   "segundos": 6.3,
+   "mensajes": "Lote: 222 párrafos y 300 citas\nLote: 226 párrafos y 300 citas\nLote: 204 párrafos y 300 citas\nLote: 209 párrafos y 300 citas\nLote: 218 párrafos y 300 citas\nLote: 174 párrafos y 300 citas\nLote: 243 párrafos y 300 citas\nLote: 178 párrafos y 300 citas"
   },
   "RedLote7": {
    "bien": true,
-   "segundos": 8.8,
-   "mensajes": "Lote: 123 párrafos y 300 citas\nLote: 189 párrafos y 300 citas\nLote: 154 párrafos y 300 citas\nLote: 177 párrafos y 300 citas\nLote: 231 párrafos y 300 citas\nLote: 231 párrafos y 300 citas\nLote: 158 párrafos y 300 citas\nLote: 205 párrafos y 300 citas"
+   "segundos": 6.9,
+   "mensajes": "Lote: 160 párrafos y 300 citas\nLote: 156 párrafos y 300 citas\nLote: 171 párrafos y 300 citas\nLote: 203 párrafos y 300 citas\nLote: 244 párrafos y 300 citas\nLote: 186 párrafos y 300 citas\nLote: 163 párrafos y 300 citas\nLote: 209 párrafos y 300 citas"
   },
   "RedLote8": {
    "bien": true,
-   "segundos": 7.7,
-   "mensajes": "Lote: 204 párrafos y 300 citas\nLote: 237 párrafos y 300 citas\nLote: 234 párrafos y 300 citas\nLote: 209 párrafos y 300 citas\nLote: 164 párrafos y 300 citas\nLote: 249 párrafos y 300 citas\nLote: 241 párrafos y 300 citas\nLote: 248 párrafos y 300 citas"
+   "segundos": 7.0,
+   "mensajes": "Lote: 218 párrafos y 300 citas\nLote: 245 párrafos y 300 citas\nLote: 223 párrafos y 300 citas\nLote: 217 párrafos y 300 citas\nLote: 170 párrafos y 300 citas\nLote: 253 párrafos y 300 citas\nLote: 241 párrafos y 300 citas\nLote: 273 párrafos y 300 citas"
   },
   "RedLote9": {
    "bien": true,
-   "segundos": 7.9,
-   "mensajes": "Lote: 286 párrafos y 300 citas\nLote: 190 párrafos y 300 citas\nLote: 211 párrafos y 300 citas\nLote: 241 párrafos y 300 citas\nLote: 233 párrafos y 300 citas\nLote: 245 párrafos y 300 citas\nLote: 235 párrafos y 300 citas\nLote: 261 párrafos y 300 citas"
+   "segundos": 6.9,
+   "mensajes": "Lote: 230 párrafos y 300 citas\nLote: 208 párrafos y 300 citas\nLote: 223 párrafos y 300 citas\nLote: 233 párrafos y 300 citas\nLote: 236 párrafos y 300 citas\nLote: 260 párrafos y 300 citas\nLote: 234 párrafos y 300 citas\nLote: 230 párrafos y 300 citas"
   },
   "RedLote10": {
    "bien": true,
-   "segundos": 7.9,
-   "mensajes": "Lote: 208 párrafos y 300 citas\nLote: 240 párrafos y 300 citas\nLote: 155 párrafos y 300 citas\nLote: 204 párrafos y 300 citas\nLote: 151 párrafos y 300 citas\nLote: 204 párrafos y 300 citas\nLote: 253 párrafos y 300 citas\nLote: 229 párrafos y 300 citas"
+   "segundos": 7.1,
+   "mensajes": "Lote: 228 párrafos y 300 citas\nLote: 242 párrafos y 300 citas\nLote: 149 párrafos y 300 citas\nLote: 154 párrafos y 300 citas\nLote: 173 párrafos y 300 citas\nLote: 243 párrafos y 300 citas\nLote: 237 párrafos y 300 citas\nLote: 245 párrafos y 300 citas"
   },
   "RedLote11": {
    "bien": true,
-   "segundos": 6.2,
-   "mensajes": "Lote: 225 párrafos y 300 citas\nLote: 250 párrafos y 300 citas\nLote: 250 párrafos y 300 citas\nLote: 236 párrafos y 300 citas\nLote: 185 párrafos y 300 citas\nLote: 173 párrafos y 300 citas\nLote: 202 párrafos y 300 citas\nLote: 225 párrafos y 300 citas"
+   "segundos": 7.0,
+   "mensajes": "Lote: 219 párrafos y 300 citas\nLote: 257 párrafos y 300 citas\nLote: 242 párrafos y 300 citas\nLote: 232 párrafos y 300 citas\nLote: 125 párrafos y 300 citas\nLote: 195 párrafos y 300 citas\nLote: 247 párrafos y 300 citas\nLote: 209 párrafos y 300 citas"
   },
   "RedLote12": {
    "bien": true,
-   "segundos": 4.9,
-   "mensajes": "Lote: 225 párrafos y 300 citas\nLote: 211 párrafos y 300 citas\nLote: 217 párrafos y 300 citas\nLote: 186 párrafos y 300 citas\nLote: 83 párrafos y 300 citas\nLote: 253 párrafos y 300 citas\nLote: 74 párrafos y 85 citas"
+   "segundos": 5.2,
+   "mensajes": "Lote: 231 párrafos y 300 citas\nLote: 244 párrafos y 300 citas\nLote: 196 párrafos y 300 citas\nLote: 70 párrafos y 300 citas\nLote: 245 párrafos y 300 citas\nLote: 99 párrafos y 116 citas"
   },
   "RedAuditoria": {
    "bien": true,
-   "segundos": 15.1,
+   "segundos": 16.0,
    "mensajes": "'Auditoria.red_ids_unicos' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Auditoria.red_padres' depends on axioms: [propext, Quot.sound]\n'Auditoria.red_literales' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Auditoria.red_destinos' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Auditoria.red_clases' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Auditoria.red_rojas' depends on axioms: [propext, Classical.choice, Quot.sound]\n'Auditoria.red_cuentas' does not depend on any axioms"
   }
  }
