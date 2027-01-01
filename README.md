@@ -54,6 +54,16 @@ Esto descarta casi cualquier error de lectura, pero no un error que la Cámara h
 python base/doble.py
 ```
 
+`base/paginas.py` hace otra comparación con [Blood Browser](https://github.com/context-dot-dev/blood-browser), que lee páginas en lote sin abrir un navegador: revisa el índice de la Cámara y los decretos pendientes del DOF. No forma parte de la revisión diaria porque es un programa nuevo y sin auditoría de seguridad; conviene usarlo solo con sitios oficiales.
+
+```bash
+npm install -g --ignore-scripts @context-dot-dev/blood-browser@0.1.14
+```
+
+```bash
+python base/paginas.py
+```
+
 ### Verla en Obsidian
 
 `base/boveda.py` arma una bóveda con una nota por ley, enlazada con las que cita. Con `--articulos` agrega una nota por cada artículo que cita o es citado (unas 17,000):
