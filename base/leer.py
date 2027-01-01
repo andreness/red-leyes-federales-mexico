@@ -16,7 +16,7 @@ import r3_articulos as r3  # noqa: E402
 
 MESES = {m: i for i, m in enumerate("enero febrero marzo abril mayo junio julio agosto septiembre octubre noviembre diciembre".split(), 1)}
 RE_PUB = re.compile(r"^\s*\(?Publicad[oa]s? en el (?:Diario Oficial(?: de la Federaci[oó]n)?|DOF)\D{0,20}(\d{1,2})[o°º]?\.? de ([a-záéíóú]+) del? (\d{4})", re.I)
-RE_SECCION = re.compile(r"TRANSITORIOS? DE (?:LOS )?DECRETOS?", re.I)
+RE_SECCION = re.compile(r"TRANSITORIOS? DE (?:LOS )?DECRETOS?")                # solo el título, en mayúsculas: «los Artículos Tercero Transitorios de los Decretos…» es texto
 RE_VIGOR = re.compile(r"entrar[aá]n?\s+en\s+vigor|inicia\w*\s+(?:su\s+)?vigencia|surtir[aá]n?\s+(?:sus\s+)?efectos", re.I)
 ENCABEZADO = {"articulo", "art", "libro", "titulo", "capitulo", "seccion", "apartado", *r3.LAT}  # palabras que se guardan como etiqueta
 RE_REFORMA = re.compile(r"(?:[ÚU]ltima Reforma|[ÚU]ltimas Reformas|Nuev[oa] \w+(?: \w+)?) (?:publicad[ao]s? )?DOF (\d{2})-(\d{2})-(\d{4})", re.I)

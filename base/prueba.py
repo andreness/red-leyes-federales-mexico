@@ -87,6 +87,54 @@ class Lectura(unittest.TestCase):
         a = self.lee("   Artículo 1.- Según la documentación a que se refiere el", "Artículo 2 de la presente Ley.", "", "   Artículo 2.- El bueno.", "", "   Artículo 3.- Otro.")
         self.assertEqual((a["1"]["p"], a["2"]["p"]), (["Según la documentación a que se refiere el Artículo 2 de la presente Ley."], ["El bueno."]))
 
+    def test_guion_que_solo_separa(self):
+        """LFPRH 74 y LFT 890: «74- El» no es el artículo 74-EL. LIEPS 26-LL sí existe."""
+        for linea, et, p in (("   Artículo 2- El Ejecutivo autorizará.", "2", "El Ejecutivo autorizará."), ("   Artículo 2- Se deroga.", "2", "Se deroga."),
+                             ("   Artículo 2-A. Otro.", "2-A", "Otro."), ("   Artículo 2-LL.- Otro.", "2-LL", "Otro.")):
+            with self.subTest(linea):
+                a = self.lee("   Artículo 1.- Uno.", "", linea, "", "   Artículo 3.- Tres.")
+                self.assertEqual((list(a), a[et]["p"]), (["1", et, "3"], [p]))
+
+    def test_articulos_entre_comillas(self):
+        """LISIPL: la ley viene citada dentro del decreto que la expide."""
+        a = self.lee('   "ARTICULO 1o.- Uno.', "", '   "ARTICULO 2o.- Dos".', "", "   ARTICULO DECIMO.- ...")
+        self.assertEqual((list(a), a["1"]["p"]), (["1", "2"], ["Uno."]))
+
+
+class Transitorios(unittest.TestCase):
+    """Los transitorios no son parte del último artículo, se llamen como se llamen."""
+    def corta(self, rotulo, *sigue, antes=("   Artículo 1.- Uno.", "", "   Artículo 2.- Dos.", "")):
+        L = [(1, l) for l in (*antes, rotulo, "", *(sigue or ("   Primero.- Esta Ley entrará en vigor mañana.",)))]
+        return leer.r3.corta_cuerpo(L), len(antes), len(L)
+
+    def test_rotulos(self):
+        for r in ("TRANSITORIOS", "T R A N S I T O R I O S", "Transitorio", "Artículos Transitorios", "DISPOSICIONES TRANSITORIAS", "Disposiciones transitorias",
+                  "DISPOSICIONES TRANSITORIAS DE LA LEY DEL IMPUESTO SOBRE LA RENTA", "ARTÍCULOS TRANSITORIOS DE LA LEY GENERAL DE TURISMO",
+                  "ARTÍCULOS TRANSITORIOS DE DECRETOS DE REFORMA", "TRANSITORIOS DEL ARTÍCULO PRIMERO",
+                  "ARTÍCULO SEGUNDO. Se establecen las siguientes disposiciones transitorias de la Ley de Ingresos"):
+            with self.subTest(r):
+                corte, espera, _ = self.corta(" " * 30 + r)
+                self.assertEqual(corte, espera)
+
+    def test_frases_que_no_son_rotulo(self):
+        for r in ("Transitorias de la Ley del Impuesto sobre la Renta, publicadas en el Diario", "de sobretensión transitoria, tomas", "en problemas financieros transitorios siempre y cuando:"):
+            with self.subTest(r):
+                corte, _, fin = self.corta(r)
+                self.assertEqual(corte, fin)
+
+    def test_capitulo_de_disposiciones_transitorias_a_media_ley(self):
+        corte, _, fin = self.corta("DISPOSICIONES TRANSITORIAS", *(f"   Artículo {n}.- Otro." for n in (3, 4, 5)))
+        self.assertEqual(corte, fin)
+
+    def test_ley_con_articulos_en_palabras(self):
+        corte, espera, _ = self.corta("TRANSITORIO", "   ARTICULO UNICO.- Entrará en vigor mañana.", antes=("   ARTICULO PRIMERO.- Uno.", "", "   ARTICULO SEGUNDO.- Dos.", ""))
+        self.assertEqual(corte, espera)
+
+    def test_una_frase_no_abre_la_seccion_de_decretos(self):
+        t = leer.transitorios([(1, l) for l in ("TRANSITORIOS", "", "Primero.- Las sociedades que, según los Artículos", "Cuarto y Tercero Transitorios de los Decretos anteriormente señalados,", "deban registrarse.", "",
+                                                "ARTÍCULOS TRANSITORIOS DE DECRETOS DE REFORMA", "", "DECRETO por el que se reforma la Ley.", "Publicado en el Diario Oficial de la Federación el 4 de enero de 2013", "", "Único.- Entra en vigor mañana.")])
+        self.assertEqual([(x["publicado"], x["texto"][-1][-12:]) for x in t], [(None, "registrarse."), ("2013-01-04", "igor mañana.")])
+
 
 class Mapa(unittest.TestCase):
     def test_cuando_deja_de_regir_una_ley(self):
