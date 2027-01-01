@@ -35,7 +35,7 @@ Si alguna ley se reformó desde el corte, el resultado puede cambiar. Los progra
 
 # Base de leyes: qué cambió
 
-**[Ver los cambios](https://andreness.github.io/red-leyes-federales-mexico/base/)**. Una revisión diaria compara las leyes federales con lo que publican la Cámara de Diputados y el Diario Oficial, y guarda cada artículo antes y después de su reforma. El historial empieza el 3 de marzo de 2026, fecha de la última compilación completa que ofrece la Cámara.
+**[Ver los cambios](https://andreness.github.io/red-leyes-federales-mexico/base/)**. Una revisión diaria compara las leyes federales con lo que publican la Cámara de Diputados y el Diario Oficial, y guarda cada artículo antes y después de su reforma. Corre a las 9:23 a. m. (hora del centro); si GitHub se la salta o queda incompleta, se intenta otra vez a las 11:47 y a las 15:47. El historial empieza el 3 de marzo de 2026, fecha de la última compilación completa que ofrece la Cámara.
 
 - **Publicado en el DOF, texto pendiente:** el decreto ya salió, pero la Cámara aún no lo integra a la ley.
 - **Texto actualizado:** la Cámara ya cambió su archivo; se muestra qué se quitó y qué se agregó.
