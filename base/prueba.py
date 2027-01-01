@@ -107,6 +107,19 @@ class Mapa(unittest.TestCase):
         self.assertEqual(g, {"Constitución, Congreso y elecciones": ["CPEUM"], "Impuestos y presupuesto": ["LIF_2028"], r7.NUEVAS: ["LNUEVA"]})
 
 
+class Respaldo(unittest.TestCase):
+    def test_solo_repite_si_hace_falta(self):
+        ahora = dt.datetime(2027, 1, 5, 11, 47, tzinfo=dt.timezone(dt.timedelta(hours=-6)))
+        for revisado, errores, espera in (
+            ("2027-01-05T09:26-06:00", [], True),
+            ("2027-01-05T09:26-06:00", ["LFT: sin conexión"], False),     # quedó incompleta
+            ("2027-01-05T00:10-06:00", [], False),                         # fue la de ayer, que empezó tarde
+            ("2027-01-04T15:50-06:00", [], False),
+        ):
+            with self.subTest(revisado=revisado, errores=errores):
+                self.assertIs(ac.al_corriente({"revisado": revisado, "errores": errores}, ahora), espera)
+
+
 class Diario(unittest.TestCase):
     LEYES = [{"id": "LGS", "nombre": "LEY General de Salud"}, {"id": "LAmp", "nombre": "LEY de Amparo, Reglamentaria de los artículos 103 y 107 de la Constitución Política de los Estados Unidos Mexicanos"},
              {"id": "CPEUM", "nombre": "CONSTITUCIÓN Política de los Estados Unidos Mexicanos"}, {"id": "LFC", "nombre": "LEY Federal de Cinematografía"}]

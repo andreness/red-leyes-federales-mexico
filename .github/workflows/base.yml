@@ -3,6 +3,7 @@ name: Base de leyes
 on:
   schedule:
     - cron: "23 15 * * *"          # 9:23 en el centro de México
+    - cron: "47 17,21 * * *"       # respaldo, 11:47 y 15:47: GitHub a veces se salta un horario. Si hoy ya se revisó, no hace nada
   workflow_dispatch:
     inputs:
       aceptar:
@@ -28,6 +29,8 @@ jobs:
       GH_REPO: ${{ github.repository }}
     steps:
       - uses: actions/checkout@v4
+        with:
+          ref: ${{ github.ref }}   # lo último guardado, aunque esta corrida haya esperado a que terminara otra
       - run: sudo apt-get update -qq && sudo apt-get install -y -qq poppler-utils && pdftotext -v 2>&1 | head -1
       - name: Probar las reglas
         run: python3 base/prueba.py
@@ -38,7 +41,9 @@ jobs:
         run: |
           set -o pipefail
           read -ra claves <<< "${ACEPTAR//MAPA/}"
-          python3 base/actualizar.py ${claves:+--aceptar "${claves[@]}"} | tee salida.txt
+          op=(); [ "$GITHUB_EVENT_NAME" = schedule ] && op=(--si-falta)
+          [ ${#claves[@]} -gt 0 ] && op=(--aceptar "${claves[@]}")
+          python3 base/actualizar.py "${op[@]}" | tee salida.txt
       - name: Guardar
         if: ${{ !cancelled() && steps.revisar.outcome != 'skipped' && github.ref == 'refs/heads/main' }}
         run: |
@@ -55,7 +60,7 @@ jobs:
           titulo="La base de leyes necesita revisión"
           { echo "La revisión diaria encontró algo que no publicó o no pudo consultar:"; echo; echo '```'; grep -E "^(POR REVISAR|ERROR)" salida.txt || echo "El programa se detuvo antes de terminar."; echo '```'
             echo; echo "[Ver la corrida]($GITHUB_SERVER_URL/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID)"
-            echo; echo "Si un texto por revisar es correcto, ve a **Actions → Base de leyes → Run workflow** y escribe su clave. Los errores de conexión suelen resolverse solos al día siguiente."; } > aviso.md
+            echo; echo "Si un texto por revisar es correcto, ve a **Actions → Base de leyes → Run workflow** y escribe su clave. Los errores de conexión suelen resolverse solos en el siguiente intento."; } > aviso.md
           n=$(gh issue list --state open --search "in:title \"$titulo\"" --json number --jq '.[0].number // empty')
           if [ -n "$n" ]; then gh issue comment "$n" --body-file aviso.md; else gh issue create --title "$titulo" --body-file aviso.md; fi
 
@@ -119,5 +124,5 @@ jobs:
           if [ -n "$n" ]; then echo "El aviso $n sigue abierto: no se repite."; exit 0; fi
           { echo "El mapa no se actualizó; sigue publicada la versión anterior. Esto dijo el programa:"; echo; echo '```'; tail -c 6000 salida.txt 2>/dev/null || echo "Se detuvo antes de empezar."; echo '```'
             echo; echo "[Ver la corrida]($GITHUB_SERVER_URL/$GITHUB_REPOSITORY/actions/runs/$GITHUB_RUN_ID)"
-            echo; echo "Si dice POR REVISAR MAPA y los problemas nuevos son correctos, ve a **Actions → Base de leyes → Run workflow** y escribe MAPA. Un error de conexión suele resolverse solo al día siguiente. Cierra este aviso cuando quede resuelto."; } > aviso.md
+            echo; echo "Si dice POR REVISAR MAPA y los problemas nuevos son correctos, ve a **Actions → Base de leyes → Run workflow** y escribe MAPA. Un error de conexión suele resolverse solo en el siguiente intento. Cierra este aviso cuando quede resuelto."; } > aviso.md
           gh issue create --title "$titulo" --body-file aviso.md

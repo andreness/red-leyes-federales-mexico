@@ -87,5 +87,5 @@ end $$;
 revoke all on schema interno from public;
 revoke all on all functions in schema interno from public;
 
--- después de la revisión diaria de GitHub (15:23 UTC); se repite por si tarda o cambian muchas leyes
-select cron.schedule('sincroniza-leyes', '*/15 16-17 * * *', 'select interno.sincroniza()');
+-- después de la revisión diaria de GitHub (15:23 UTC, respaldo 17:47 y 21:47); se repite por si tarda o cambian muchas leyes
+select cron.schedule('sincroniza-leyes', '5,35 16-23 * * *', 'select interno.sincroniza()');

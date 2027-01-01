@@ -1,10 +1,11 @@
-"""Pone al día la base de leyes federales.  python base/actualizar.py [--aceptar CLAVE ...]
+"""Pone al día la base de leyes federales.  python base/actualizar.py [--aceptar CLAVE ... | --si-falta]
 
 1. Pregunta a la Cámara de Diputados qué archivos cambiaron (no vuelve a descargar los que siguen igual).
 2. Separa en artículos las leyes que cambiaron, las compara con la copia anterior y guarda el antes y el después.
 3. Si algo no cuadra, conserva la copia anterior y deja la ley «por revisar». Con --aceptar se admite después de revisarla.
 4. Busca en el Diario Oficial los decretos que la Cámara todavía no integra a su texto.
 
+Con --si-falta no repite una revisión que ya salió bien hoy: lo usan los horarios de respaldo.
 Termina con código 1 si hubo errores o leyes nuevas por revisar: así GitHub avisa por correo.
 Necesita Python 3.12 y pdftotext.
 """
@@ -166,14 +167,23 @@ def pendientes(est, hoy):
     est["decretos"] = sorted(out, key=lambda x: (x["fecha"], x["codigo"]), reverse=True)
 
 
+def al_corriente(est, ahora):
+    """¿Ya hubo hoy una revisión completa? Antes de las 9:00 no cuenta: la Cámara puede publicar durante la mañana."""
+    return est["revisado"] >= f"{ahora.date()}T09:00" and not est["errores"]
+
+
 def main():
     sys.stdout.reconfigure(encoding="utf-8")
     aceptar = set(sys.argv[2:]) if sys.argv[1:2] == ["--aceptar"] else set()
-    if sys.argv[1:] and not aceptar:
+    si_falta = sys.argv[1:] == ["--si-falta"]
+    if sys.argv[1:] and not aceptar and not si_falta:
         raise SystemExit(__doc__)
     ahora = dt.datetime.now(ZoneInfo("America/Mexico_City"))
     hoy = str(ahora.date())
     est = json.loads(ESTADO.read_text("utf-8"))
+    if si_falta and al_corriente(est, ahora):
+        print("Hoy ya se revisó:", est["revisado"])
+        return
     if malas := aceptar - set(est["por_revisar"]):
         raise SystemExit("No están por revisar: " + ", ".join(sorted(malas)))
     cat = r1.catalogo(pide(r1.BASE + "index.htm")[0].decode("cp1252", "replace"))
