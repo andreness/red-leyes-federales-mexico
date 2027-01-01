@@ -7,8 +7,8 @@
 "ultimo": 136,
 "faltan": [],
 "repetidos": [],
-"divisiones": 25,
-"letras": 480714
+"divisiones": 23,
+"letras": 482351
 },
 {
 "ley": "CCF",
@@ -18,8 +18,8 @@
 "ultimo": 3074,
 "faltan": [],
 "repetidos": [],
-"divisiones": 274,
-"letras": 746238
+"divisiones": 276,
+"letras": 747178
 },
 {
 "ley": "CCOM",
@@ -29,8 +29,8 @@
 "ultimo": 1500,
 "faltan": [],
 "repetidos": [],
-"divisiones": 166,
-"letras": 449373
+"divisiones": 180,
+"letras": 450231
 },
 {
 "ley": "CJM",
@@ -42,8 +42,8 @@
 "repetidos": [
 "30"
 ],
-"divisiones": 152,
-"letras": 235560
+"divisiones": 159,
+"letras": 235921
 },
 {
 "ley": "CFPC",
@@ -53,8 +53,8 @@
 "ultimo": 626,
 "faltan": [],
 "repetidos": [],
-"divisiones": 96,
-"letras": 253392
+"divisiones": 97,
+"letras": 253310
 },
 {
 "ley": "CFF",
@@ -64,8 +64,8 @@
 "ultimo": 263,
 "faltan": [],
 "repetidos": [],
-"divisiones": 26,
-"letras": 793397
+"divisiones": 24,
+"letras": 774483
 },
 {
 "ley": "CMPP",
@@ -76,7 +76,7 @@
 "faltan": [],
 "repetidos": [],
 "divisiones": 86,
-"letras": 362174
+"letras": 362826
 },
 {
 "ley": "CNPCF",
@@ -86,8 +86,8 @@
 "ultimo": 1191,
 "faltan": [],
 "repetidos": [],
-"divisiones": 130,
-"letras": 821690
+"divisiones": 148,
+"letras": 819817
 },
 {
 "ley": "CNPP",
@@ -98,18 +98,18 @@
 "faltan": [],
 "repetidos": [],
 "divisiones": 95,
-"letras": 395551
+"letras": 396159
 },
 {
 "ley": "CPF",
 "articulos": 563,
-"derogados": 91,
+"derogados": 92,
 "vacios": [],
 "ultimo": 434,
 "faltan": [],
 "repetidos": [],
-"divisiones": 186,
-"letras": 356360
+"divisiones": 190,
+"letras": 356113
 },
 {
 "ley": "EGDF",
@@ -131,7 +131,7 @@
 "faltan": [],
 "repetidos": [],
 "divisiones": 0,
-"letras": 3618
+"letras": 3363
 },
 {
 "ley": "LADUA",
@@ -141,8 +141,8 @@
 "ultimo": 203,
 "faltan": [],
 "repetidos": [],
-"divisiones": 40,
-"letras": 464574
+"divisiones": 43,
+"letras": 458392
 },
 {
 "ley": "LAGRA",
@@ -164,7 +164,7 @@
 "faltan": [],
 "repetidos": [],
 "divisiones": 20,
-"letras": 208060
+"letras": 208435
 },
 {
 "ley": "LAERO",
@@ -180,7 +180,7 @@
 "73"
 ],
 "divisiones": 19,
-"letras": 86143
+"letras": 86309
 },
 {
 "ley": "LAN",
@@ -192,8 +192,8 @@
 "repetidos": [
 "37 Bis"
 ],
-"divisiones": 60,
-"letras": 307469
+"divisiones": 63,
+"letras": 308203
 },
 {
 "ley": "LACP",
@@ -209,8 +209,8 @@
 "74",
 "103"
 ],
-"divisiones": 34,
-"letras": 305602
+"divisiones": 37,
+"letras": 305300
 },
 {
 "ley": "LAMN",
@@ -242,8 +242,8 @@
 "ultimo": 271,
 "faltan": [],
 "repetidos": [],
-"divisiones": 50,
-"letras": 233572
+"divisiones": 48,
+"letras": 234213
 },
 {
 "ley": "LAAM",
@@ -265,7 +265,7 @@
 "faltan": [],
 "repetidos": [],
 "divisiones": 11,
-"letras": 46700
+"letras": 47600
 },
 {
 "ley": "LASOC",
@@ -276,7 +276,7 @@
 "faltan": [],
 "repetidos": [],
 "divisiones": 9,
-"letras": 40007
+"letras": 39987
 },
 {
 "ley": "LAPP",
@@ -314,8 +314,8 @@
 "78",
 "78"
 ],
-"divisiones": 37,
-"letras": 178351
+"divisiones": 39,
+"letras": 178390
 },
 {
 "ley": "LAAT",
@@ -337,7 +337,7 @@
 "faltan": [],
 "repetidos": [],
 "divisiones": 15,
-"letras": 56412
+"letras": 56491
 },
 {
 "ley": "LBOGM",
@@ -392,7 +392,7 @@
 "faltan": [],
 "repetidos": [],
 "divisiones": 28,
-"letras": 61880
+"letras": 61898
 },
 {
 "ley": "LCE",
@@ -408,13 +408,13 @@
 {
 "ley": "LCM",
 "articulos": 355,
-"derogados": 0,
+"derogados": 1,
 "vacios": [],
 "ultimo": 342,
 "faltan": [],
 "repetidos": [],
-"divisiones": 49,
-"letras": 247851
+"divisiones": 52,
+"letras": 247814
 },
 {
 "ley": "LCMOPFIH",
@@ -435,8 +435,8 @@
 "ultimo": 42,
 "faltan": [],
 "repetidos": [],
-"divisiones": 5,
-"letras": 26542
+"divisiones": 10,
+"letras": 26149
 },
 {
 "ley": "LCF",
@@ -447,7 +447,7 @@
 "faltan": [],
 "repetidos": [],
 "divisiones": 5,
-"letras": 134610
+"letras": 135087
 },
 {
 "ley": "LDRS",
@@ -458,7 +458,7 @@
 "faltan": [],
 "repetidos": [],
 "divisiones": 26,
-"letras": 171889
+"letras": 171899
 },
 {
 "ley": "LDSC",
@@ -469,7 +469,7 @@
 "faltan": [],
 "repetidos": [],
 "divisiones": 25,
-"letras": 56367
+"letras": 56081
 },
 {
 "ley": "LDSCA",
@@ -479,8 +479,8 @@
 "ultimo": 150,
 "faltan": [],
 "repetidos": [],
-"divisiones": 35,
-"letras": 105102
+"divisiones": 36,
+"letras": 105023
 },
 {
 "ley": "LDEFAM",
@@ -491,7 +491,7 @@
 "faltan": [],
 "repetidos": [],
 "divisiones": 6,
-"letras": 16918
+"letras": 16924
 },
 {
 "ley": "LDFEFM",
@@ -502,7 +502,7 @@
 "faltan": [],
 "repetidos": [],
 "divisiones": 16,
-"letras": 86287
+"letras": 86643
 },
 {
 "ley": "LDPARM",
@@ -513,7 +513,7 @@
 "faltan": [],
 "repetidos": [],
 "divisiones": 10,
-"letras": 29975
+"letras": 29956
 },
 {
 "ley": "LEDPDE",
@@ -524,7 +524,7 @@
 "faltan": [],
 "repetidos": [],
 "divisiones": 13,
-"letras": 11863
+"letras": 11729
 },
 {
 "ley": "LEMEFAM",
@@ -546,7 +546,7 @@
 "faltan": [],
 "repetidos": [],
 "divisiones": 6,
-"letras": 9922
+"letras": 9903
 },
 {
 "ley": "LEC",
@@ -568,7 +568,7 @@
 "faltan": [],
 "repetidos": [],
 "divisiones": 0,
-"letras": 18611
+"letras": 18731
 },
 {
 "ley": "LEI",
@@ -590,7 +590,7 @@
 "faltan": [],
 "repetidos": [],
 "divisiones": 12,
-"letras": 26240
+"letras": 26366
 },
 {
 "ley": "LFRCF",
@@ -601,7 +601,7 @@
 "faltan": [],
 "repetidos": [],
 "divisiones": 23,
-"letras": 125993
+"letras": 125992
 },
 {
 "ley": "LFCC",
@@ -623,7 +623,7 @@
 "faltan": [],
 "repetidos": [],
 "divisiones": 8,
-"letras": 20526
+"letras": 20585
 },
 {
 "ley": "LFLL",
@@ -655,8 +655,8 @@
 "ultimo": 97,
 "faltan": [],
 "repetidos": [],
-"divisiones": 35,
-"letras": 298126
+"divisiones": 38,
+"letras": 299498
 },
 {
 "ley": "LGEO",
@@ -666,8 +666,8 @@
 "ultimo": 66,
 "faltan": [],
 "repetidos": [],
-"divisiones": 13,
-"letras": 55260
+"divisiones": 14,
+"letras": 55219
 },
 {
 "ley": "LICAL",
@@ -677,8 +677,8 @@
 "ultimo": 165,
 "faltan": [],
 "repetidos": [],
-"divisiones": 45,
-"letras": 177769
+"divisiones": 51,
+"letras": 177609
 },
 {
 "ley": "LIF_2027",
@@ -688,8 +688,8 @@
 "ultimo": 34,
 "faltan": [],
 "repetidos": [],
-"divisiones": 4,
-"letras": 157094
+"divisiones": 3,
+"letras": 157997
 },
 {
 "ley": "LIF_2026",
@@ -699,8 +699,8 @@
 "ultimo": 34,
 "faltan": [],
 "repetidos": [],
-"divisiones": 4,
-"letras": 129563
+"divisiones": 3,
+"letras": 130701
 },
 {
 "ley": "LIH",
@@ -710,8 +710,8 @@
 "ultimo": 64,
 "faltan": [],
 "repetidos": [],
-"divisiones": 13,
-"letras": 78869
+"divisiones": 16,
+"letras": 78855
 },
 {
 "ley": "LIC",
@@ -724,7 +724,7 @@
 "112"
 ],
 "divisiones": 39,
-"letras": 709888
+"letras": 710943
 },
 {
 "ley": "LISF",
@@ -735,7 +735,7 @@
 "faltan": [],
 "repetidos": [],
 "divisiones": 95,
-"letras": 817972
+"letras": 818241
 },
 {
 "ley": "LIE",
@@ -745,8 +745,8 @@
 "ultimo": 39,
 "faltan": [],
 "repetidos": [],
-"divisiones": 18,
-"letras": 35948
+"divisiones": 21,
+"letras": 36124
 },
 {
 "ley": "LANSI",
@@ -757,7 +757,7 @@
 "faltan": [],
 "repetidos": [],
 "divisiones": 12,
-"letras": 46080
+"letras": 46234
 },
 {
 "ley": "LCMM",
@@ -779,7 +779,7 @@
 "faltan": [],
 "repetidos": [],
 "divisiones": 9,
-"letras": 47390
+"letras": 47389
 },
 {
 "ley": "LCNE",
@@ -790,7 +790,7 @@
 "faltan": [],
 "repetidos": [],
 "divisiones": 13,
-"letras": 33453
+"letras": 33321
 },
 {
 "ley": "LCNDH",
@@ -800,8 +800,8 @@
 "ultimo": 76,
 "faltan": [],
 "repetidos": [],
-"divisiones": 19,
-"letras": 60819
+"divisiones": 20,
+"letras": 60736
 },
 {
 "ley": "LESS",
@@ -823,7 +823,7 @@
 "faltan": [],
 "repetidos": [],
 "divisiones": 25,
-"letras": 153946
+"letras": 154211
 },
 {
 "ley": "LEPEPM",
@@ -834,7 +834,7 @@
 "faltan": [],
 "repetidos": [],
 "divisiones": 25,
-"letras": 146542
+"letras": 146853
 },
 {
 "ley": "LFGR",
@@ -845,7 +845,7 @@
 "faltan": [],
 "repetidos": [],
 "divisiones": 56,
-"letras": 148624
+"letras": 148410
 },
 {
 "ley": "LGN",
@@ -855,8 +855,8 @@
 "ultimo": 96,
 "faltan": [],
 "repetidos": [],
-"divisiones": 27,
-"letras": 84361
+"divisiones": 26,
+"letras": 84476
 },
 {
 "ley": "LPF",
@@ -867,7 +867,7 @@
 "faltan": [],
 "repetidos": [],
 "divisiones": 12,
-"letras": 58812
+"letras": 58908
 },
 {
 "ley": "LDPAM",
@@ -899,8 +899,8 @@
 "ultimo": 2,
 "faltan": [],
 "repetidos": [],
-"divisiones": 65,
-"letras": 1486701
+"divisiones": 72,
+"letras": 1552021
 },
 {
 "ley": "LINS",
@@ -921,8 +921,8 @@
 "ultimo": 123,
 "faltan": [],
 "repetidos": [],
-"divisiones": 18,
-"letras": 207559
+"divisiones": 19,
+"letras": 207531
 },
 {
 "ley": "LMIGRA",
@@ -933,7 +933,7 @@
 "faltan": [],
 "repetidos": [],
 "divisiones": 29,
-"letras": 137268
+"letras": 137269
 },
 {
 "ley": "LMIN",
@@ -944,7 +944,7 @@
 "faltan": [],
 "repetidos": [],
 "divisiones": 10,
-"letras": 85597
+"letras": 85690
 },
 {
 "ley": "LNAC",
@@ -966,7 +966,7 @@
 "faltan": [],
 "repetidos": [],
 "divisiones": 58,
-"letras": 211733
+"letras": 211849
 },
 {
 "ley": "LOPSRM",
@@ -976,8 +976,8 @@
 "ultimo": 104,
 "faltan": [],
 "repetidos": [],
-"divisiones": 22,
-"letras": 209495
+"divisiones": 21,
+"letras": 209380
 },
 {
 "ley": "LOG",
@@ -1010,7 +1010,7 @@
 "faltan": [],
 "repetidos": [],
 "divisiones": 26,
-"letras": 73968
+"letras": 73751
 },
 {
 "ley": "LPERC",
@@ -1021,7 +1021,7 @@
 "faltan": [],
 "repetidos": [],
 "divisiones": 29,
-"letras": 55457
+"letras": 55436
 },
 {
 "ley": "LPO",
@@ -1065,7 +1065,7 @@
 "faltan": [],
 "repetidos": [],
 "divisiones": 6,
-"letras": 20064
+"letras": 20333
 },
 {
 "ley": "LPDUSF",
@@ -1076,7 +1076,7 @@
 "faltan": [],
 "repetidos": [],
 "divisiones": 23,
-"letras": 109892
+"letras": 109844
 },
 {
 "ley": "LPUE",
@@ -1153,7 +1153,7 @@
 "faltan": [],
 "repetidos": [],
 "divisiones": 0,
-"letras": 4118
+"letras": 4105
 },
 {
 "ley": "LSSS",
@@ -1175,7 +1175,7 @@
 "faltan": [],
 "repetidos": [],
 "divisiones": 18,
-"letras": 52768
+"letras": 53122
 },
 {
 "ley": "LTFCCG",
@@ -1197,7 +1197,7 @@
 "faltan": [],
 "repetidos": [],
 "divisiones": 23,
-"letras": 190210
+"letras": 190514
 },
 {
 "ley": "LVZMM",
@@ -1208,7 +1208,7 @@
 "faltan": [],
 "repetidos": [],
 "divisiones": 12,
-"letras": 53742
+"letras": 53907
 },
 {
 "ley": "LVGC",
@@ -1218,7 +1218,7 @@
 "ultimo": 592,
 "faltan": [],
 "repetidos": [],
-"divisiones": 97,
+"divisiones": 107,
 "letras": 105933
 },
 {
@@ -1230,7 +1230,7 @@
 "faltan": [],
 "repetidos": [],
 "divisiones": 29,
-"letras": 88471
+"letras": 88475
 },
 {
 "ley": "LBM",
@@ -1241,7 +1241,7 @@
 "faltan": [],
 "repetidos": [],
 "divisiones": 7,
-"letras": 67462
+"letras": 67464
 },
 {
 "ley": "LDOFGG",
@@ -1263,7 +1263,7 @@
 "faltan": [],
 "repetidos": [],
 "divisiones": 5,
-"letras": 32422
+"letras": 32435
 },
 {
 "ley": "LIVA",
@@ -1285,7 +1285,7 @@
 "faltan": [],
 "repetidos": [],
 "divisiones": 8,
-"letras": 127897
+"letras": 128488
 },
 {
 "ley": "LISR",
@@ -1295,8 +1295,8 @@
 "ultimo": 215,
 "faltan": [],
 "repetidos": [],
-"divisiones": 53,
-"letras": 940444
+"divisiones": 50,
+"letras": 940746
 },
 {
 "ley": "LISSFAM",
@@ -1307,7 +1307,7 @@
 "faltan": [],
 "repetidos": [],
 "divisiones": 12,
-"letras": 171946
+"letras": 172109
 },
 {
 "ley": "LISSSTE",
@@ -1318,7 +1318,7 @@
 "faltan": [],
 "repetidos": [],
 "divisiones": 56,
-"letras": 225437
+"letras": 225553
 },
 {
 "ley": "LIFNVT",
@@ -1329,7 +1329,7 @@
 "faltan": [],
 "repetidos": [],
 "divisiones": 0,
-"letras": 113431
+"letras": 113510
 },
 {
 "ley": "LIFNCT",
@@ -1362,7 +1362,7 @@
 "faltan": [],
 "repetidos": [],
 "divisiones": 0,
-"letras": 39327
+"letras": 39855
 },
 {
 "ley": "LMV",
@@ -1372,8 +1372,8 @@
 "ultimo": 423,
 "faltan": [],
 "repetidos": [],
-"divisiones": 72,
-"letras": 662037
+"divisiones": 88,
+"letras": 661262
 },
 {
 "ley": "LRPV",
@@ -1394,8 +1394,8 @@
 "ultimo": 188,
 "faltan": [],
 "repetidos": [],
-"divisiones": 40,
-"letras": 203789
+"divisiones": 39,
+"letras": 204047
 },
 {
 "ley": "LSH",
@@ -1405,8 +1405,8 @@
 "ultimo": 166,
 "faltan": [],
 "repetidos": [],
-"divisiones": 26,
-"letras": 218402
+"divisiones": 25,
+"letras": 218787
 },
 {
 "ley": "LSS",
@@ -1417,7 +1417,7 @@
 "faltan": [],
 "repetidos": [],
 "divisiones": 73,
-"letras": 307334
+"letras": 307346
 },
 {
 "ley": "LSAT",
@@ -1427,8 +1427,8 @@
 "ultimo": 35,
 "faltan": [],
 "repetidos": [],
-"divisiones": 14,
-"letras": 48942
+"divisiones": 15,
+"letras": 48887
 },
 {
 "ley": "LSEM",
@@ -1439,7 +1439,7 @@
 "faltan": [],
 "repetidos": [],
 "divisiones": 12,
-"letras": 84603
+"letras": 84642
 },
 {
 "ley": "LSM",
@@ -1483,7 +1483,7 @@
 "faltan": [],
 "repetidos": [],
 "divisiones": 30,
-"letras": 97492
+"letras": 97572
 },
 {
 "ley": "LSNIIMSP",
@@ -1493,8 +1493,8 @@
 "ultimo": 51,
 "faltan": [],
 "repetidos": [],
-"divisiones": 24,
-"letras": 83647
+"divisiones": 25,
+"letras": 83580
 },
 {
 "ley": "LSPREM",
@@ -1505,7 +1505,7 @@
 "faltan": [],
 "repetidos": [],
 "divisiones": 8,
-"letras": 28759
+"letras": 28763
 },
 {
 "ley": "LMTR",
@@ -1515,8 +1515,8 @@
 "ultimo": 299,
 "faltan": [],
 "repetidos": [],
-"divisiones": 98,
-"letras": 355085
+"divisiones": 88,
+"letras": 354471
 },
 {
 "ley": "LFCDO",
@@ -1527,7 +1527,7 @@
 "faltan": [],
 "repetidos": [],
 "divisiones": 16,
-"letras": 44048
+"letras": 43923
 },
 {
 "ley": "LFAFE",
@@ -1538,7 +1538,7 @@
 "faltan": [],
 "repetidos": [],
 "divisiones": 15,
-"letras": 75906
+"letras": 76152
 },
 {
 "ley": "LFAR",
@@ -1559,19 +1559,19 @@
 "ultimo": 68,
 "faltan": [],
 "repetidos": [],
-"divisiones": 17,
-"letras": 61416
+"divisiones": 15,
+"letras": 61471
 },
 {
 "ley": "LFCE",
 "articulos": 153,
-"derogados": 16,
+"derogados": 17,
 "vacios": [],
 "ultimo": 145,
 "faltan": [],
 "repetidos": [],
-"divisiones": 86,
-"letras": 184460
+"divisiones": 90,
+"letras": 185298
 },
 {
 "ley": "LFCPO",
@@ -1620,7 +1620,7 @@
 {
 "ley": "LFD",
 "articulos": 785,
-"derogados": 371,
+"derogados": 369,
 "vacios": [],
 "ultimo": 292,
 "faltan": [],
@@ -1630,8 +1630,8 @@
 "195-Z",
 "257"
 ],
-"divisiones": 100,
-"letras": 739821
+"divisiones": 108,
+"letras": 754022
 },
 {
 "ley": "LGDP",
@@ -1642,7 +1642,7 @@
 "faltan": [],
 "repetidos": [],
 "divisiones": 8,
-"letras": 18526
+"letras": 18515
 },
 {
 "ley": "LFFAOSC",
@@ -1697,7 +1697,7 @@
 "faltan": [],
 "repetidos": [],
 "divisiones": 33,
-"letras": 86186
+"letras": 86554
 },
 {
 "ley": "LFPRH",
@@ -1708,7 +1708,7 @@
 "faltan": [],
 "repetidos": [],
 "divisiones": 26,
-"letras": 211722
+"letras": 212832
 },
 {
 "ley": "LFPA",
@@ -1718,7 +1718,7 @@
 "ultimo": 96,
 "faltan": [],
 "repetidos": [],
-"divisiones": 28,
+"divisiones": 30,
 "letras": 58638
 },
 {
@@ -1730,7 +1730,7 @@
 "faltan": [],
 "repetidos": [],
 "divisiones": 26,
-"letras": 171879
+"letras": 171971
 },
 {
 "ley": "LFPCCS",
@@ -1751,8 +1751,8 @@
 "ultimo": 410,
 "faltan": [],
 "repetidos": [],
-"divisiones": 41,
-"letras": 283471
+"divisiones": 42,
+"letras": 286232
 },
 {
 "ley": "LFPC",
@@ -1763,7 +1763,7 @@
 "faltan": [],
 "repetidos": [],
 "divisiones": 19,
-"letras": 147981
+"letras": 147379
 },
 {
 "ley": "LFPDPPP",
@@ -1773,8 +1773,8 @@
 "ultimo": 64,
 "faltan": [],
 "repetidos": [],
-"divisiones": 8,
-"letras": 44399
+"divisiones": 11,
+"letras": 44184
 },
 {
 "ley": "LFPPCPCIA",
@@ -1784,8 +1784,8 @@
 "ultimo": 75,
 "faltan": [],
 "repetidos": [],
-"divisiones": 13,
-"letras": 50129
+"divisiones": 14,
+"letras": 50054
 },
 {
 "ley": "LFREMSP",
@@ -1828,8 +1828,8 @@
 "ultimo": 93,
 "faltan": [],
 "repetidos": [],
-"divisiones": 14,
-"letras": 27953
+"divisiones": 12,
+"letras": 27931
 },
 {
 "ley": "LFRM",
@@ -1840,7 +1840,7 @@
 "faltan": [],
 "repetidos": [],
 "divisiones": 18,
-"letras": 34072
+"letras": 34180
 },
 {
 "ley": "LFSA",
@@ -1850,8 +1850,8 @@
 "ultimo": 175,
 "faltan": [],
 "repetidos": [],
-"divisiones": 43,
-"letras": 163159
+"divisiones": 44,
+"letras": 163087
 },
 {
 "ley": "LFSV",
@@ -1894,8 +1894,8 @@
 "ultimo": 50,
 "faltan": [],
 "repetidos": [],
-"divisiones": 13,
-"letras": 80717
+"divisiones": 14,
+"letras": 81426
 },
 {
 "ley": "LFDA",
@@ -1907,8 +1907,8 @@
 135
 ],
 "repetidos": [],
-"divisiones": 47,
-"letras": 142863
+"divisiones": 49,
+"letras": 142749
 },
 {
 "ley": "LFISAN",
@@ -1919,7 +1919,7 @@
 "faltan": [],
 "repetidos": [],
 "divisiones": 0,
-"letras": 15068
+"letras": 14536
 },
 {
 "ley": "LFM",
@@ -1940,8 +1940,8 @@
 "ultimo": 1010,
 "faltan": [],
 "repetidos": [],
-"divisiones": 119,
-"letras": 1032837
+"divisiones": 121,
+"letras": 1037804
 },
 {
 "ley": "LFCPQ",
@@ -1952,7 +1952,7 @@
 "faltan": [],
 "repetidos": [],
 "divisiones": 13,
-"letras": 24196
+"letras": 25157
 },
 {
 "ley": "LFCSQ",
@@ -1963,7 +1963,7 @@
 "faltan": [],
 "repetidos": [],
 "divisiones": 17,
-"letras": 89965
+"letras": 90310
 },
 {
 "ley": "LFFMAA",
@@ -1984,8 +1984,8 @@
 "ultimo": 13,
 "faltan": [],
 "repetidos": [],
-"divisiones": 4,
-"letras": 7969
+"divisiones": 6,
+"letras": 7809
 },
 {
 "ley": "LFAEBSP",
@@ -2007,7 +2007,7 @@
 "faltan": [],
 "repetidos": [],
 "divisiones": 14,
-"letras": 84883
+"letras": 85235
 },
 {
 "ley": "LFPPIPP",
@@ -2031,8 +2031,8 @@
 "15",
 "63"
 ],
-"divisiones": 21,
-"letras": 62526
+"divisiones": 23,
+"letras": 62527
 },
 {
 "ley": "LFPSDMH",
@@ -2064,8 +2064,8 @@
 "ultimo": 60,
 "faltan": [],
 "repetidos": [],
-"divisiones": 29,
-"letras": 135824
+"divisiones": 32,
+"letras": 135511
 },
 {
 "ley": "LGAG",
@@ -2075,8 +2075,8 @@
 "ultimo": 45,
 "faltan": [],
 "repetidos": [],
-"divisiones": 18,
-"letras": 35973
+"divisiones": 20,
+"letras": 35888
 },
 {
 "ley": "LGA",
@@ -2087,7 +2087,7 @@
 "faltan": [],
 "repetidos": [],
 "divisiones": 41,
-"letras": 97723
+"letras": 97724
 },
 {
 "ley": "LGAHOTDU",
@@ -2098,7 +2098,7 @@
 "faltan": [],
 "repetidos": [],
 "divisiones": 48,
-"letras": 150619
+"letras": 150641
 },
 {
 "ley": "LGB",
@@ -2109,7 +2109,7 @@
 "faltan": [],
 "repetidos": [],
 "divisiones": 10,
-"letras": 28669
+"letras": 28678
 },
 {
 "ley": "LGBN",
@@ -2119,8 +2119,8 @@
 "ultimo": 154,
 "faltan": [],
 "repetidos": [],
-"divisiones": 25,
-"letras": 179123
+"divisiones": 26,
+"letras": 179188
 },
 {
 "ley": "LGCC",
@@ -2141,8 +2141,8 @@
 "ultimo": 45,
 "faltan": [],
 "repetidos": [],
-"divisiones": 14,
-"letras": 33745
+"divisiones": 15,
+"letras": 33405
 },
 {
 "ley": "LGCG",
@@ -2153,7 +2153,7 @@
 "faltan": [],
 "repetidos": [],
 "divisiones": 22,
-"letras": 85840
+"letras": 85874
 },
 {
 "ley": "LGCFD",
@@ -2163,8 +2163,8 @@
 "ultimo": 155,
 "faltan": [],
 "repetidos": [],
-"divisiones": 20,
-"letras": 140014
+"divisiones": 21,
+"letras": 139947
 },
 {
 "ley": "LGCDC",
@@ -2175,7 +2175,7 @@
 "faltan": [],
 "repetidos": [],
 "divisiones": 9,
-"letras": 23511
+"letras": 23578
 },
 {
 "ley": "LGDLPI",
@@ -2196,8 +2196,8 @@
 "ultimo": 163,
 "faltan": [],
 "repetidos": [],
-"divisiones": 40,
-"letras": 204238
+"divisiones": 48,
+"letras": 205776
 },
 {
 "ley": "LGDS",
@@ -2208,7 +2208,7 @@
 "faltan": [],
 "repetidos": [],
 "divisiones": 23,
-"letras": 45930
+"letras": 45935
 },
 {
 "ley": "LGEC",
@@ -2219,7 +2219,7 @@
 "faltan": [],
 "repetidos": [],
 "divisiones": 22,
-"letras": 62147
+"letras": 62081
 },
 {
 "ley": "LGE",
@@ -2230,7 +2230,7 @@
 "faltan": [],
 "repetidos": [],
 "divisiones": 42,
-"letras": 199431
+"letras": 200108
 },
 {
 "ley": "LGES",
@@ -2240,8 +2240,8 @@
 "ultimo": 77,
 "faltan": [],
 "repetidos": [],
-"divisiones": 17,
-"letras": 131211
+"divisiones": 23,
+"letras": 130908
 },
 {
 "ley": "LGIPE",
@@ -2251,8 +2251,8 @@
 "ultimo": 535,
 "faltan": [],
 "repetidos": [],
-"divisiones": 166,
-"letras": 611330
+"divisiones": 168,
+"letras": 609739
 },
 {
 "ley": "LGAAS",
@@ -2262,8 +2262,8 @@
 "ultimo": 111,
 "faltan": [],
 "repetidos": [],
-"divisiones": 25,
-"letras": 86041
+"divisiones": 36,
+"letras": 85220
 },
 {
 "ley": "LGDNNA",
@@ -2273,8 +2273,8 @@
 "ultimo": 154,
 "faltan": [],
 "repetidos": [],
-"divisiones": 31,
-"letras": 196177
+"divisiones": 38,
+"letras": 195750
 },
 {
 "ley": "LGMIME",
@@ -2285,7 +2285,7 @@
 "faltan": [],
 "repetidos": [],
 "divisiones": 43,
-"letras": 76838
+"letras": 76743
 },
 {
 "ley": "LGMASC",
@@ -2295,8 +2295,8 @@
 "ultimo": 144,
 "faltan": [],
 "repetidos": [],
-"divisiones": 24,
-"letras": 101521
+"divisiones": 25,
+"letras": 101487
 },
 {
 "ley": "LGMSV",
@@ -2306,8 +2306,8 @@
 "ultimo": 82,
 "faltan": [],
 "repetidos": [],
-"divisiones": 16,
-"letras": 136177
+"divisiones": 17,
+"letras": 136144
 },
 {
 "ley": "LGOAAC",
@@ -2317,8 +2317,8 @@
 "ultimo": 103,
 "faltan": [],
 "repetidos": [],
-"divisiones": 25,
-"letras": 305823
+"divisiones": 24,
+"letras": 306796
 },
 {
 "ley": "LGPP",
@@ -2329,7 +2329,7 @@
 "faltan": [],
 "repetidos": [],
 "divisiones": 37,
-"letras": 133471
+"letras": 132689
 },
 {
 "ley": "LGPAS",
@@ -2340,7 +2340,7 @@
 "faltan": [],
 "repetidos": [],
 "divisiones": 51,
-"letras": 160976
+"letras": 160891
 },
 {
 "ley": "LGP",
@@ -2351,7 +2351,7 @@
 "faltan": [],
 "repetidos": [],
 "divisiones": 10,
-"letras": 22600
+"letras": 22601
 },
 {
 "ley": "LGPSACDII",
@@ -2362,7 +2362,7 @@
 "faltan": [],
 "repetidos": [],
 "divisiones": 12,
-"letras": 51593
+"letras": 51640
 },
 {
 "ley": "LGPC",
@@ -2383,8 +2383,8 @@
 "ultimo": 137,
 "faltan": [],
 "repetidos": [],
-"divisiones": 32,
-"letras": 111406
+"divisiones": 31,
+"letras": 111888
 },
 {
 "ley": "LGRA",
@@ -2394,19 +2394,19 @@
 "ultimo": 229,
 "faltan": [],
 "repetidos": [],
-"divisiones": 37,
-"letras": 167360
+"divisiones": 46,
+"letras": 166536
 },
 {
 "ley": "LGS",
 "articulos": 733,
-"derogados": 41,
+"derogados": 42,
 "vacios": [],
 "ultimo": 482,
 "faltan": [],
 "repetidos": [],
 "divisiones": 105,
-"letras": 512241
+"letras": 513024
 },
 {
 "ley": "LGSC",
@@ -2416,8 +2416,8 @@
 "ultimo": 94,
 "faltan": [],
 "repetidos": [],
-"divisiones": 13,
-"letras": 68903
+"divisiones": 14,
+"letras": 68847
 },
 {
 "ley": "LGSM",
@@ -2428,7 +2428,7 @@
 "faltan": [],
 "repetidos": [],
 "divisiones": 20,
-"letras": 129192
+"letras": 129379
 },
 {
 "ley": "LGTOC",
@@ -2441,8 +2441,8 @@
 "228",
 "228"
 ],
-"divisiones": 45,
-"letras": 251104
+"divisiones": 46,
+"letras": 251283
 },
 {
 "ley": "LGTAIP",
@@ -2452,8 +2452,8 @@
 "ultimo": 216,
 "faltan": [],
 "repetidos": [],
-"divisiones": 45,
-"letras": 210024
+"divisiones": 43,
+"letras": 210382
 },
 {
 "ley": "LGT",
@@ -2464,7 +2464,7 @@
 "faltan": [],
 "repetidos": [],
 "divisiones": 29,
-"letras": 63340
+"letras": 63391
 },
 {
 "ley": "LGV",
@@ -2476,8 +2476,8 @@
 "repetidos": [
 "84"
 ],
-"divisiones": 53,
-"letras": 206244
+"divisiones": 52,
+"letras": 206391
 },
 {
 "ley": "LGVS",
@@ -2488,7 +2488,7 @@
 "faltan": [],
 "repetidos": [],
 "divisiones": 40,
-"letras": 131600
+"letras": 132176
 },
 {
 "ley": "LGEEPA",
@@ -2499,7 +2499,7 @@
 "faltan": [],
 "repetidos": [],
 "divisiones": 49,
-"letras": 262949
+"letras": 263415
 },
 {
 "ley": "LGSMIME",
@@ -2510,7 +2510,7 @@
 "faltan": [],
 "repetidos": [],
 "divisiones": 76,
-"letras": 113980
+"letras": 114484
 },
 {
 "ley": "LGSNA",
@@ -2520,8 +2520,8 @@
 "ultimo": 60,
 "faltan": [],
 "repetidos": [],
-"divisiones": 17,
-"letras": 50780
+"divisiones": 18,
+"letras": 50717
 },
 {
 "ley": "LGSNSP",
@@ -2532,7 +2532,7 @@
 "faltan": [],
 "repetidos": [],
 "divisiones": 60,
-"letras": 163316
+"letras": 162822
 },
 {
 "ley": "LGSCMM",
@@ -2542,8 +2542,8 @@
 "ultimo": 107,
 "faltan": [],
 "repetidos": [],
-"divisiones": 19,
-"letras": 99700
+"divisiones": 21,
+"letras": 100357
 },
 {
 "ley": "LGMDE",
@@ -2554,7 +2554,7 @@
 "faltan": [],
 "repetidos": [],
 "divisiones": 8,
-"letras": 32842
+"letras": 32949
 },
 {
 "ley": "LGMDFP",
@@ -2565,7 +2565,7 @@
 "faltan": [],
 "repetidos": [],
 "divisiones": 39,
-"letras": 175923
+"letras": 178690
 },
 {
 "ley": "LGMHCTI",
@@ -2575,8 +2575,8 @@
 "ultimo": 100,
 "faltan": [],
 "repetidos": [],
-"divisiones": 28,
-"letras": 150315
+"divisiones": 30,
+"letras": 150153
 },
 {
 "ley": "LGCT",
@@ -2586,8 +2586,8 @@
 "ultimo": 57,
 "faltan": [],
 "repetidos": [],
-"divisiones": 19,
-"letras": 30518
+"divisiones": 20,
+"letras": 30433
 },
 {
 "ley": "LGFACR",
@@ -2598,7 +2598,7 @@
 "faltan": [],
 "repetidos": [],
 "divisiones": 18,
-"letras": 22596
+"letras": 22660
 },
 {
 "ley": "LGAPPCEA",
@@ -2619,8 +2619,8 @@
 "ultimo": 32,
 "faltan": [],
 "repetidos": [],
-"divisiones": 8,
-"letras": 24638
+"divisiones": 9,
+"letras": 24565
 },
 {
 "ley": "LGIMH",
@@ -2631,7 +2631,7 @@
 "faltan": [],
 "repetidos": [],
 "divisiones": 22,
-"letras": 40421
+"letras": 40423
 },
 {
 "ley": "LGIPD",
@@ -2642,7 +2642,7 @@
 "faltan": [],
 "repetidos": [],
 "divisiones": 21,
-"letras": 58187
+"letras": 58204
 },
 {
 "ley": "LGPSVD",
@@ -2652,8 +2652,8 @@
 "ultimo": 30,
 "faltan": [],
 "repetidos": [],
-"divisiones": 11,
-"letras": 26060
+"divisiones": 12,
+"letras": 25974
 },
 {
 "ley": "LGPGIR",
@@ -2664,7 +2664,7 @@
 "faltan": [],
 "repetidos": [],
 "divisiones": 26,
-"letras": 118321
+"letras": 118302
 },
 {
 "ley": "LGPIST",
@@ -2685,8 +2685,8 @@
 "ultimo": 43,
 "faltan": [],
 "repetidos": [],
-"divisiones": 19,
-"letras": 39810
+"divisiones": 20,
+"letras": 39702
 },
 {
 "ley": "LGPSEDMTP",
@@ -2697,7 +2697,7 @@
 "faltan": [],
 "repetidos": [],
 "divisiones": 31,
-"letras": 129290
+"letras": 129213
 },
 {
 "ley": "LGPSDMS",
@@ -2719,7 +2719,7 @@
 "faltan": [],
 "repetidos": [],
 "divisiones": 5,
-"letras": 18497
+"letras": 18500
 },
 {
 "ley": "LNEP",
@@ -2730,7 +2730,7 @@
 "faltan": [],
 "repetidos": [],
 "divisiones": 44,
-"letras": 196943
+"letras": 197104
 },
 {
 "ley": "LNED",
@@ -2741,7 +2741,7 @@
 "faltan": [],
 "repetidos": [],
 "divisiones": 41,
-"letras": 153229
+"letras": 153827
 },
 {
 "ley": "LNMASCMP",
@@ -2763,7 +2763,7 @@
 "faltan": [],
 "repetidos": [],
 "divisiones": 7,
-"letras": 19776
+"letras": 19824
 },
 {
 "ley": "LNSIJPA",
@@ -2774,7 +2774,7 @@
 "faltan": [],
 "repetidos": [],
 "divisiones": 75,
-"letras": 215379
+"letras": 215644
 },
 {
 "ley": "LNETB",
@@ -2784,8 +2784,8 @@
 "ultimo": 114,
 "faltan": [],
 "repetidos": [],
-"divisiones": 38,
-"letras": 88984
+"divisiones": 37,
+"letras": 88993
 },
 {
 "ley": "LNUF",
@@ -2796,7 +2796,7 @@
 "faltan": [],
 "repetidos": [],
 "divisiones": 11,
-"letras": 27527
+"letras": 27775
 },
 {
 "ley": "LOAPF",
@@ -2807,7 +2807,7 @@
 "faltan": [],
 "repetidos": [],
 "divisiones": 8,
-"letras": 204417
+"letras": 206879
 },
 {
 "ley": "LOAM",
@@ -2818,7 +2818,7 @@
 "faltan": [],
 "repetidos": [],
 "divisiones": 20,
-"letras": 61287
+"letras": 61571
 },
 {
 "ley": "LOPDC",
@@ -2840,7 +2840,7 @@
 "faltan": [],
 "repetidos": [],
 "divisiones": 33,
-"letras": 108665
+"letras": 108591
 },
 {
 "ley": "LOUAAAN",
@@ -2895,7 +2895,7 @@
 "faltan": [],
 "repetidos": [],
 "divisiones": 5,
-"letras": 34213
+"letras": 34561
 },
 {
 "ley": "LOSHF",
@@ -2906,7 +2906,7 @@
 "faltan": [],
 "repetidos": [],
 "divisiones": 6,
-"letras": 38588
+"letras": 38995
 },
 {
 "ley": "LOBB",
@@ -2917,7 +2917,7 @@
 "faltan": [],
 "repetidos": [],
 "divisiones": 7,
-"letras": 45856
+"letras": 45858
 },
 {
 "ley": "LOBNCE",
@@ -2928,7 +2928,7 @@
 "faltan": [],
 "repetidos": [],
 "divisiones": 5,
-"letras": 31011
+"letras": 31013
 },
 {
 "ley": "LOBNOSP",
@@ -2939,7 +2939,7 @@
 "faltan": [],
 "repetidos": [],
 "divisiones": 5,
-"letras": 32396
+"letras": 32399
 },
 {
 "ley": "LOBNEFAA",
@@ -2950,7 +2950,7 @@
 "faltan": [],
 "repetidos": [],
 "divisiones": 9,
-"letras": 34084
+"letras": 34085
 },
 {
 "ley": "LOCFCRL",
@@ -2971,8 +2971,8 @@
 "ultimo": 144,
 "faltan": [],
 "repetidos": [],
-"divisiones": 53,
-"letras": 156854
+"divisiones": 54,
+"letras": 156742
 },
 {
 "ley": "LOEFAM",
@@ -2983,7 +2983,7 @@
 "faltan": [],
 "repetidos": [],
 "divisiones": 37,
-"letras": 93121
+"letras": 94045
 },
 {
 "ley": "LOINAH",
@@ -3016,7 +3016,7 @@
 "faltan": [],
 "repetidos": [],
 "divisiones": 57,
-"letras": 260261
+"letras": 262148
 },
 {
 "ley": "LOSCM",
@@ -3037,8 +3037,8 @@
 "ultimo": 70,
 "faltan": [],
 "repetidos": [],
-"divisiones": 14,
-"letras": 90002
+"divisiones": 19,
+"letras": 89661
 },
 {
 "ley": "LCNP",
@@ -3051,7 +3051,7 @@
 "4"
 ],
 "divisiones": 0,
-"letras": 2291
+"letras": 2418
 },
 {
 "ley": "LDVUMA",
@@ -3062,7 +3062,7 @@
 "faltan": [],
 "repetidos": [],
 "divisiones": 0,
-"letras": 2100
+"letras": 2033
 },
 {
 "ley": "LDCMPME",
@@ -3073,7 +3073,7 @@
 "faltan": [],
 "repetidos": [],
 "divisiones": 1,
-"letras": 25335
+"letras": 25362
 },
 {
 "ley": "LDCPDCH",
@@ -3084,7 +3084,7 @@
 "faltan": [],
 "repetidos": [],
 "divisiones": 0,
-"letras": 8789
+"letras": 8817
 },
 {
 "ley": "LFIIEDB",
@@ -3094,8 +3094,8 @@
 "ultimo": 141,
 "faltan": [],
 "repetidos": [],
-"divisiones": 55,
-"letras": 109374
+"divisiones": 53,
+"letras": 108954
 },
 {
 "ley": "LUPDECR",
@@ -3117,7 +3117,7 @@
 "faltan": [],
 "repetidos": [],
 "divisiones": 5,
-"letras": 29271
+"letras": 29448
 },
 {
 "ley": "LCACSAM",
@@ -3128,7 +3128,7 @@
 "faltan": [],
 "repetidos": [],
 "divisiones": 3,
-"letras": 10976
+"letras": 10961
 },
 {
 "ley": "LCACSEFAM",
@@ -3149,8 +3149,8 @@
 "ultimo": 67,
 "faltan": [],
 "repetidos": [],
-"divisiones": 11,
-"letras": 32345
+"divisiones": 13,
+"letras": 32173
 },
 {
 "ley": "LTPCPIMCP",
@@ -3172,7 +3172,7 @@
 "faltan": [],
 "repetidos": [],
 "divisiones": 10,
-"letras": 104554
+"letras": 104751
 },
 {
 "ley": "LRASCAP",
@@ -3186,7 +3186,7 @@
 "78"
 ],
 "divisiones": 33,
-"letras": 259561
+"letras": 259595
 },
 {
 "ley": "LRAF",
@@ -3197,7 +3197,7 @@
 "faltan": [],
 "repetidos": [],
 "divisiones": 37,
-"letras": 292454
+"letras": 293588
 },
 {
 "ley": "LRITF",
@@ -3208,7 +3208,7 @@
 "faltan": [],
 "repetidos": [],
 "divisiones": 22,
-"letras": 224133
+"letras": 225314
 },
 {
 "ley": "LRSIC",
@@ -3219,7 +3219,7 @@
 "faltan": [],
 "repetidos": [],
 "divisiones": 13,
-"letras": 117229
+"letras": 117230
 },
 {
 "ley": "LMCCBDC",
@@ -3318,7 +3318,7 @@
 "faltan": [],
 "repetidos": [],
 "divisiones": 0,
-"letras": 4613
+"letras": 4745
 },
 {
 "ley": "LRFV_ART76",
@@ -3329,7 +3329,7 @@
 "faltan": [],
 "repetidos": [],
 "divisiones": 0,
-"letras": 5470
+"letras": 5284
 },
 {
 "ley": "LRART76_FRACVI",
@@ -3362,7 +3362,7 @@
 "faltan": [],
 "repetidos": [],
 "divisiones": 0,
-"letras": 2137
+"letras": 1953
 },
 {
 "ley": "LRFIYII_ART105",
@@ -3428,7 +3428,7 @@
 "faltan": [],
 "repetidos": [],
 "divisiones": 13,
-"letras": 64215
+"letras": 65184
 },
 {
 "ley": "LCAAA",
@@ -3450,7 +3450,7 @@
 "faltan": [],
 "repetidos": [],
 "divisiones": 14,
-"letras": 74262
+"letras": 74424
 },
 {
 "ley": "LEBHN",
@@ -3461,7 +3461,7 @@
 "faltan": [],
 "repetidos": [],
 "divisiones": 7,
-"letras": 34394
+"letras": 34261
 },
 {
 "ley": "LATIME",
@@ -3505,7 +3505,7 @@
 "faltan": [],
 "repetidos": [],
 "divisiones": 59,
-"letras": 600172
+"letras": 600355
 },
 {
 "ley": "PEF_2027",
@@ -3516,7 +3516,7 @@
 "faltan": [],
 "repetidos": [],
 "divisiones": 19,
-"letras": 135356
+"letras": 135414
 },
 {
 "ley": "PEF_2026",
@@ -3527,7 +3527,7 @@
 "faltan": [],
 "repetidos": [],
 "divisiones": 19,
-"letras": 128100
+"letras": 128155
 },
 {
 "ley": "REG_DIPUTADOS",
@@ -3537,8 +3537,8 @@
 "ultimo": 316,
 "faltan": [],
 "repetidos": [],
-"divisiones": 109,
-"letras": 232035
+"divisiones": 112,
+"letras": 231776
 },
 {
 "ley": "REG_SENADO",
@@ -3549,7 +3549,7 @@
 "faltan": [],
 "repetidos": [],
 "divisiones": 81,
-"letras": 204357
+"letras": 204322
 },
 {
 "ley": "RGIC",
@@ -3560,7 +3560,7 @@
 "faltan": [],
 "repetidos": [],
 "divisiones": 0,
-"letras": 74556
+"letras": 74612
 },
 {
 "ley": "LFC",

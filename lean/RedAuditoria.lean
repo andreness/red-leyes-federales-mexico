@@ -244,13 +244,13 @@ theorem red_rojas : ∀ l ∈ lotes, ∀ c ∈ l.2.lista, c.roja = true →
 
 /-- Los totales que muestra el mapa. -/
 theorem red_cuentas :
-    (lotes.map (fun l => totalCitas l.2 .valida)).sum = 26082 ∧
+    (lotes.map (fun l => totalCitas l.2 .valida)).sum = 26245 ∧
     (lotes.map (fun l => totalCitas l.2 .derogada)).sum = 553 ∧
-    (lotes.map (fun l => totalCitas l.2 .inexistente)).sum = 214 ∧
+    (lotes.map (fun l => totalCitas l.2 .inexistente)).sum = 198 ∧
     (lotes.map (fun l => totalCitas l.2 .ambigua)).sum = 0 ∧
-    (lotes.map (fun l => totalCitas l.2 .fuera)).sum = 1365 ∧
-    (lotes.map (fun l => totalRojas l.2)).sum = 442 ∧
-    (lotes.map (fun l => l.2.cuenta (fun _ => true))).sum = 28214 := by decide +kernel
+    (lotes.map (fun l => totalCitas l.2 .fuera)).sum = 1292 ∧
+    (lotes.map (fun l => totalRojas l.2)).sum = 443 ∧
+    (lotes.map (fun l => l.2.cuenta (fun _ => true))).sum = 28288 := by decide +kernel
 
 #print axioms red_ids_unicos
 #print axioms red_padres

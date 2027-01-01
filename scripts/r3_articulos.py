@@ -31,6 +31,9 @@ RE_DIV = re.compile(rf"^\s*(LIBRO|T[IÍ]TULO|CAP[IÍ]TULO|SECCI[OÓ]N|APARTADO)\
 NIVEL = {"libro": 1, "titulo": 2, "capitulo": 3, "seccion": 4, "apartado": 5}
 RE_NOTA = re.compile(r"^[(]?(?:Art[ií]culo|Fracci[oó]n|P[aá]rrafo|Inciso|Sub ?inciso|Apartado|Numeral|Base|Reforma|Fe de erratas|Denominaci[oó]n|Cap[ií]tulo|T[ií]tulo|Secci[oó]n|Libro|Encabezado|Tabla|Tarifa|Cuadro|Rubro|Ep[ií]grafe|Subsecci[oó]n|N[uú]mero|Punto|Anexo|Cantidad|Ver|Aclaraci[oó]n|Declarad|Definici[oó]n)"
                      r"[^\n]{0,400}?DOF[ -]*\d{2}-\d{2}-\d{4}", re.I)
+RE_NOTA2 = re.compile(r"(?:Multas?|Cuotas?|Montos?|Sumas?|Derogaci[oó]n del|Adici[oó]n del|Reforma al)\b[^\n]{0,400}?DOF[ -]*\d{2}-\d{2}-\d{4}", re.I)  # otras formas menos comunes
+RE_CORTE = re.compile(r"(?:[\wáéíóú]+ ){1,9}?(?:que |con |y )?(?:“?recupera su vigencia|declara(?:d[oa]s?|toria)).{0,300}?\bSCJN\b.{0,300}?\d{2}-\d{2}-\d{4}")  # invalidez o recuperación de vigencia por sentencia
+RE_CORTE1 = re.compile(r"\s*(?:[\wáéíóú]+ ){1,9}?(?:que |con |y )?(?:“?recupera su vigencia|declara(?:d[oa]s?|toria)).*\b(?:SCJN|inv[aá]lid[oa]s?|[Ii]nvalidez|vigencia)\b")
 RE_DEROG = re.compile(r"^(?:\W*(?:se\s+)?derog(?:a|an|ad[oa]s?)\b\W*)+$", re.I)
 RE_DER1 = re.compile(r"^\W*(?:se\s+)?derog(?:a|an|ad[oa]s?)\s*(?:[.)]|Nota)", re.I)
 ORDINALES = {x: i for i, x in enumerate("primero segundo tercero cuarto quinto sexto septimo octavo noveno decimo undecimo duodecimo".split(), 1)}
@@ -61,13 +64,13 @@ def lineas(texto):
     """Quita los encabezados y pies que se repiten en cada página. -> [(página, línea)]"""
     pags = texto.split("\f")
     veces = collections.Counter(l.strip() for p in pags for l in {re.sub(r"\s+", " ", x.strip()) for x in p.split("\n")[:9]} if l.strip())
-    rep = {l for l, n in veces.items() if n > max(3, len(pags) * .5)}
+    rep = {l for l, n in veces.items() if n > max(1, len(pags) * .5)}
     out = []
     for i, p in enumerate(pags, 1):
         L = p.split("\n")
         for j, l in enumerate(L):
             s = re.sub(r"\s+", " ", l.strip())
-            if (j < 9 and s in rep) or re.fullmatch(r"\d+ de \d+", s) or (j < 9 and re.match(r"(?:CÁMARA DE DIPUTADOS DEL H|Secretar[ií]a (?:General|de Servicios Parl)|[ÚU]ltima Reforma DOF|Nuev[oa] (?:Ley|C[oó]digo) DOF)", s)):
+            if (j < 9 and s in rep) or re.fullmatch(r"(?:P[aá]gina )?\d+ de \d+", s) or (j < 9 and re.match(r"(?:CÁMARA DE DIPUTADOS DEL H|Secretar[ií]a (?:General|de Servicios Parl)|[ÚU]ltima Reforma DOF|Nuev[oa] (?:Ley|C[oó]digo) DOF)", s)):
                 continue
             out.append((i, l.rstrip()))
         out.append((i, ""))
@@ -139,75 +142,135 @@ def encabezados(L):
             if (m := RE_PAL.match(l)) and llano(m.group(1)) in ORDINALES:
                 n = ORDINALES[llano(m.group(1))]
                 cands.append((i, n, str(n), m.end(), 1.0))
-    elegidos, vistos, dup = {}, set(), []
+    vistos, dup = {}, []
     for k in cadena(cands):
-        i, n, et, fin, _ = cands[k]
+        i, n, et, fin, peso = cands[k]
         if et in vistos:
             dup.append(et)
-            continue
-        vistos.add(et)
-        elegidos[i] = (et, fin)
+            if not (vistos[et][2] < .5 < peso):                       # «…a que se refiere el / Artículo 11 de la presente Ley» pierde ante «Artículo 11.-»
+                continue
+        vistos[et] = (i, fin, peso)
+    elegidos = {i: (et, fin) for et, (i, fin, _) in vistos.items()}
     return elegidos, dup
+
+
+def sangria(l):
+    return len(l) - len(l.lstrip())
+
+
+def es_nota(s):
+    return bool(RE_NOTA.match(s) or RE_NOTA2.match(s) or RE_CORTE.match(s))
+
+
+def empieza_nota(L, i, previa):
+    """¿En este renglón empieza una nota? Las largas traen la fecha del DOF uno o varios renglones después, todos pegados a la derecha."""
+    l = L[i][1]
+    if es_nota(l.strip()):
+        return True
+    return (sangria(l) - sangria(previa) >= 20 or bool(RE_CORTE1.match(l))) and es_nota(" ".join(x.strip() for _, x in L[i:i + 4]))
+
+
+def centradas(L):
+    """Líneas centradas en su página: la sangría de la izquierda es parecida al hueco de la derecha.
+
+    El ancho se mide solo con renglones que empiezan en el margen; las notas de reforma van pegadas a la derecha y lo falsean.
+    """
+    sang = [len(l) - len(l.lstrip()) if l.strip() else 0 for _, l in L]
+    izq, der = {}, {}
+    for (pag, l), a in zip(L, sang):
+        if l.strip():
+            izq[pag] = min(izq.get(pag, 999), a)
+    for (pag, l), a in zip(L, sang):
+        if l.strip() and a - izq[pag] < 8:
+            der[pag] = max(der.get(pag, 0), len(l.rstrip()))
+    normal = sorted(der.values())[len(der) // 2] if der else 100
+    out = set()
+    for i, ((pag, l), s) in enumerate(zip(L, sang)):
+        if l.strip():
+            a, b = s - izq[pag], max(der.get(pag, 0), normal) - len(l.rstrip())
+            if a >= 10 and b >= 8 and abs(a - b) <= max(10, .35 * (a + b)):
+                out.add(i)
+    return out
+
+
+def articulos(L):
+    """Como una, pero sin descartar texto: lo que parece un rótulo suelto se guarda aparte en «rotulos»."""
+    elegidos, _ = encabezados(L)
+    centro = centradas(L)
+    divs, arts, pila, act, bloque, pend = [], [], [], None, [], None
+
+    def cierra():
+        nonlocal bloque, pend
+        s = re.sub(r"\s+", " ", " ".join(l for _, l in bloque)).strip()
+        medio = bool(bloque) and all(i in centro for i, _ in bloque)
+        metido = min((sangria(l) for _, l in bloque if l.strip()), default=0)
+        bloque = []
+        if not s:
+            return
+        if act is not None and es_nota(s):
+            (act if pend is None else divs[pend])["notas"].append(s)  # después de un «Capítulo…» la nota es del capítulo, no del artículo anterior
+            return
+        d = RE_DIV.match(s)
+        if d and len(s) < 260 and not s.endswith((";", ",")) and (medio or d.group(1).isupper() or metido >= 10 and d.group(1)[0].isupper() and len(s) < 90):
+            niv = NIVEL[llano(d.group(1))]
+            while pila and divs[pila[-1]]["nivel"] >= niv:
+                pila.pop()
+            divs.append({"tipo": llano(d.group(1)), "como": d.group(1).capitalize(), "num": d.group(2), "nombre": d.group(3).strip(), "nivel": niv, "padre": pila[-1] if pila else -1, "notas": []})
+            pila.append(len(divs) - 1)
+            pend = pila[-1]
+            aparta()
+            return
+        if pend is not None and (medio or s.isupper()) and len(s) < 260 and not divs[pend]["nombre"]:
+            divs[pend]["nombre"] = s
+            return
+        if act is None:
+            return
+        rotulo = medio and act["p"] and len(s) < 200 and not re.search(r"[.;:,]$", s) and not re.match(r"\W*[Ss]e\s+deroga|\W*[Dd]eroga|[a-zñ\d]|[IVXLC]+\s?[.)\-–]|[A-Z]\s?[.)]", s)
+        if act["p"] and s[:1].islower() and not re.match(r"[a-zñ]\s?[).]|[ivx]+[).]", s) and not re.search(r"[.;:]$", act["p"][-1]):
+            act["p"][-1] += " " + s                                   # párrafo partido por el cambio de página
+            act["cola"] = 0
+        else:
+            act["p"].append(s)
+            act["cola"] = act["cola"] + 1 if rotulo else 0
+
+    def aparta():
+        """Los rótulos que quedaron justo antes de otro artículo o división no son texto del artículo anterior."""
+        if act is not None and act["cola"]:
+            n = len(act["p"]) - act["cola"]
+            act["rotulos"] += act["p"][n:]
+            act["p"], act["cola"] = act["p"][:n], 0
+
+    for i, (pag, l) in enumerate(L):
+        if i in elegidos:
+            cierra()
+            aparta()
+            et, fin = elegidos[i]
+            pend = None
+            act = {"et": et, "pag": pag, "div": pila[-1] if pila else -1, "p": [], "notas": [], "rotulos": [], "cola": 0}
+            arts.append(act)
+            if l[fin:].strip(" .-–"):
+                bloque = [(i, l[fin:])]
+            continue
+        if not l.strip():
+            cierra()
+            continue
+        if (RE_DIV.match(l) and i in centro) or (bloque and empieza_nota(L, i, bloque[-1][1])):
+            cierra()
+        elif bloque and sangria(bloque[-1][1]) - sangria(l) >= 20 and es_nota(" ".join(x.strip() for _, x in bloque)):
+            cierra()                                                  # la nota va pegada a la derecha; lo que sigue desde el margen ya es texto de la ley
+        bloque.append((i, l))
+    cierra()
+    aparta()
+    return divs, arts
 
 
 def una(ley):
     L = lineas((TXT / f"{ley}.a.txt").read_text("utf-8"))
     L = L[:corta_cuerpo(L)]
-    elegidos, dup = encabezados(L)
-    divs, arts, pila, act, bloque, pend = [], [], [], None, [], None
-
-    def cierra():
-        nonlocal bloque, pend
-        if not bloque:
-            return
-        s = re.sub(r"\s+", " ", " ".join(bloque)).strip()
-        centrado = min(len(b) - len(b.lstrip()) for b in bloque) > 12
-        bloque = []
-        if not s:
-            return
-        if RE_NOTA.match(s):
-            if act is not None:
-                act["notas"].append(s)
-            return
-        d = RE_DIV.match(s)
-        if d and len(s) < 260 and not s.rstrip().endswith((";", ",")) and (centrado or d.group(1).isupper() or d.group(1)[0].isupper() and len(s) < 60):
-            niv = NIVEL[llano(d.group(1))]
-            while pila and divs[pila[-1]]["nivel"] >= niv:
-                pila.pop()
-            divs.append({"tipo": llano(d.group(1)), "num": d.group(2), "nombre": d.group(3).strip(), "nivel": niv, "padre": pila[-1] if pila else -1})
-            pila.append(len(divs) - 1)
-            pend = pila[-1]
-            return
-        if pend is not None and (centrado or s.isupper()) and len(s) < 260 and not divs[pend]["nombre"]:
-            divs[pend]["nombre"] = s
-            return
-        if centrado and len(s) < 200 and not re.search(r"[.;:,]$", s) and not re.match(r"^\W*(?:se\s+)?deroga", s, re.I) and act is not None and act["p"]:
-            return                                                    # rótulo suelto entre artículos
-        if act is not None:
-            if act["p"] and s[:1].islower() and not re.match(r"[a-zñ]\s?[).]|[ivx]+[).]", s) and not re.search(r"[.;:]$", act["p"][-1]):
-                act["p"][-1] += " " + s                               # párrafo partido por el cambio de página
-            else:
-                act["p"].append(s)
-
-    for i, (pag, l) in enumerate(L):
-        if i in elegidos:
-            cierra()
-            et, fin = elegidos[i]
-            pend = None
-            act = {"et": et, "pag": pag, "div": pila[-1] if pila else -1, "p": [], "notas": []}
-            arts.append(act)
-            if l[fin:].strip(" .-–"):
-                bloque = [l[fin:]]
-            continue
-        if not l.strip():
-            cierra()
-            continue
-        if RE_DIV.match(l) and len(l) - len(l.lstrip()) > 12:
-            cierra()
-        elif bloque and RE_NOTA.match(l.strip()):
-            cierra()
-        bloque.append(l)
-    cierra()
+    _, dup = encabezados(L)
+    divs, arts = articulos(L)
+    divs = [{k: d[k] for k in ("tipo", "num", "nombre", "nivel", "padre")} for d in divs]
+    arts = [{k: a[k] for k in ("et", "pag", "div", "p", "notas")} for a in arts]
     for a in arts:
         t = " ".join(a["p"])
         # todo el texto es «(Se deroga)»; lo que sigue, si es breve, es una nota o el rótulo del capítulo también derogado

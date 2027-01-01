@@ -26,7 +26,7 @@ def main():
     if ac.ESTADO.exists():
         raise SystemExit("La base ya existe: usa actualizar.py")
     cat = {c["id"]: c for c in ac.r1.catalogo(ac.pide(ac.r1.BASE + "index.htm")[0].decode("cp1252", "replace"))}
-    est, dia = {"revisado": None, "historial_desde": fecha, "dof_hasta": fecha, "decretos": [], "por_revisar": {}, "errores": [], "leyes": {}}, str(dt.date.today())
+    est, dia = {"revisado": None, "historial_desde": fecha, "dof_hasta": fecha, "decretos": [], "por_revisar": {}, "errores": [], "leyes": {}}, str(dt.datetime.now(ac.ZoneInfo("America/Mexico_City")).date())
     with cf.ProcessPoolExecutor() as ex:
         for k, b, a, h in ex.map(una, [(k, hoy / f"{k}.pdf", antes / f"{k}.pdf") for k in cat]):
             b["nombre"] = cat[k]["nombre"]

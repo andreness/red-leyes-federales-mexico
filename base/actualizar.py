@@ -134,7 +134,8 @@ def procesa(c, cuerpo, reg, hoy, aceptar=False):
 
 def resumen(b):
     """Lo que estado.json guarda de cada ley. «decretos» son las fechas de los decretos que su texto ya integra."""
-    return {"reforma": b["reforma"], "articulos": len(b["articulos"]), "decretos": sorted({t["publicado"] for t in b["transitorios"] if t["publicado"]})}
+    return {"reforma": b["reforma"], "articulos": len(b["articulos"]), "decretos": sorted({t["publicado"] for t in b["transitorios"] if t["publicado"]}),
+            "corte": [a["et"] for a in b["articulos"] if a.get("corte")], "datos": hashlib.sha256((LEYES / f"{b['id']}.json").read_bytes()).hexdigest()}
 
 
 def refleja(v, x):

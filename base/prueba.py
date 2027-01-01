@@ -67,6 +67,25 @@ class Comparar(unittest.TestCase):
             ac.procesa({"id": "X", "nombre": "LEY X"}, b"<html>Mantenimiento</html>", {}, "2026-01-01")
 
 
+class Lectura(unittest.TestCase):
+    """Cortes que alguna vez salieron mal al leer el PDF."""
+    def lee(self, *lineas):
+        return {a["et"]: a for a in leer.r3.articulos([(1, l) for l in lineas])[1]}
+
+    def test_texto_pegado_a_una_nota(self):
+        a = self.lee("   Artículo 1.- Primer párrafo.", " " * 70 + "Párrafo reformado DOF 01-01-2020", "   Segundo párrafo.", "", "   Artículo 2.- Otro.", "", "   Artículo 3.- Otro.")["1"]
+        self.assertEqual((a["p"], a["notas"]), (["Primer párrafo.", "Segundo párrafo."], ["Párrafo reformado DOF 01-01-2020"]))
+
+    def test_nota_de_la_corte_en_dos_renglones(self):
+        a = self.lee("   Artículo 1.- Primer párrafo.", "  Párrafo declarado inválido por sentencia de la SCJN a Acción de Inconstitucionalidad notificada para efectos legales 19-04-2023 y publicada",
+                     " " * 90 + "DOF 05-09-2023", "   Segundo párrafo.", "", "   Artículo 2.- Otro.", "", "   Artículo 3.- Otro.")["1"]
+        self.assertEqual((a["p"], len(a["notas"])), (["Primer párrafo.", "Segundo párrafo."], 1))
+
+    def test_cita_al_principio_del_renglon_no_es_encabezado(self):
+        a = self.lee("   Artículo 1.- Según la documentación a que se refiere el", "Artículo 2 de la presente Ley.", "", "   Artículo 2.- El bueno.", "", "   Artículo 3.- Otro.")
+        self.assertEqual((a["1"]["p"], a["2"]["p"]), (["Según la documentación a que se refiere el Artículo 2 de la presente Ley."], ["El bueno."]))
+
+
 class Diario(unittest.TestCase):
     LEYES = [{"id": "LGS", "nombre": "LEY General de Salud"}, {"id": "LAmp", "nombre": "LEY de Amparo, Reglamentaria de los artículos 103 y 107 de la Constitución Política de los Estados Unidos Mexicanos"},
              {"id": "CPEUM", "nombre": "CONSTITUCIÓN Política de los Estados Unidos Mexicanos"}, {"id": "LFC", "nombre": "LEY Federal de Cinematografía"}]
@@ -117,7 +136,7 @@ Artículo 3.- (Se deroga).
 """
 
     def test_separa_articulos(self):
-        divs, A = leer.articulos([(1, l) for l in self.PAG.split("\n")])
+        divs, A = leer.r3.articulos([(1, l) for l in self.PAG.split("\n")])
         self.assertEqual([a["et"] for a in A], ["1", "2", "3"])
         self.assertEqual(A[1]["p"][1:], ["I. Tres días, y", "II. Cinco días."])
         self.assertEqual([leer.fecha_nota(a["notas"]) for a in A], [None, "2026-02-01", "2026-02-01"])
